@@ -1,0 +1,46 @@
+{
+  "A": {
+    "release_window_nm": 64.0,
+    "selectivity": 100.0,
+    "time_s": 14.0,
+    "rate_nm_s": 2.0,
+    "front_steps": 7,
+    "non_target_eligible_fronts": [],
+    "nominal_non_target_distance_nm": 0.28,
+    "before_sige_nm3": 184320,
+    "remaining_sige_nm3": 0,
+    "sige_removed_pct": 100.0,
+    "roi_remaining_sige_nm3": 0,
+    "roi_original_si_nm3": 122880,
+    "roi_retained_original_si_nm3": 122880,
+    "roi_original_si_retained_pct": 100.0,
+    "total_si_loss_nm3": 0,
+    "total_sio2_loss_nm3": 0,
+    "removed_voxels": 2880,
+    "release_warnings": [
+      "비대상 재료 손실은 1셀 미만입니다. 선택비 효과가 격자에서 분해되지 않을 수 있습니다."
+    ]
+  },
+  "B": {
+    "release_window_nm": 32.0,
+    "selectivity": 100.0,
+    "time_s": 14.0,
+    "rate_nm_s": 2.0,
+    "front_steps": 7,
+    "non_target_eligible_fronts": [],
+    "nominal_non_target_distance_nm": 0.28,
+    "before_sige_nm3": 184320,
+    "remaining_sige_nm3": 92160,
+    "sige_removed_pct": 50.0,
+    "roi_remaining_sige_nm3": 92160,
+    "roi_original_si_nm3": 122880,
+    "roi_retained_original_si_nm3": 122880,
+    "roi_original_si_retained_pct": 100.0,
+    "total_si_loss_nm3": 0,
+    "total_sio2_loss_nm3": 0,
+    "removed_voxels": 1440,
+    "release_warnings": [
+      "비대상 재료 손실은 1셀 미만입니다. 선택비 효과가 격자에서 분해되지 않을 수 있습니다."
+    ]
+  }
+}

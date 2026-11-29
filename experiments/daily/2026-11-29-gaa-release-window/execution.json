@@ -1,0 +1,34 @@
+{
+  "execution_id": "a95e9d64e1734a079a70e8b9db102321",
+  "server_job_id": null,
+  "id_kind": "Generated experiment ID; direct engine calls, not a server job ID",
+  "scheduled_at_kst": "2026-11-29T20:00:00+09:00",
+  "started_at_utc": "2026-11-29T11:00:34.974348+00:00",
+  "state": "COMPLETE",
+  "plan_sha256": "a9c23415501697186c806798e925de5255599e8c1d0fdeadbe51e39674c72224",
+  "versions": {
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "python": "3.12.2"
+  },
+  "historical_results_reused": false,
+  "runs": {
+    "A": {
+      "started_at_utc": "2026-11-29T11:00:34.975350+00:00",
+      "finished_at_utc": "2026-11-29T11:00:35.213659+00:00",
+      "run_hash": "d818c48cd2678599fb0674ffc7d904042e81eac98cf7c81490d770dd6b5a95b2",
+      "raw_sha256": "a56d9eb0270253a0d56821dc62c6fbeee34dd6cc4b63d8a1f0aafd177015e891",
+      "exact_replay": true,
+      "frames": 15
+    },
+    "B": {
+      "started_at_utc": "2026-11-29T11:00:35.217167+00:00",
+      "finished_at_utc": "2026-11-29T11:00:35.450508+00:00",
+      "run_hash": "4768a30c9e2a30ccbbe23e2d9704306c8f38617825fb7db05c1beeed7aedf202",
+      "raw_sha256": "f307fa5bc66acb04d8835c8317ae3985d3cf5ca9a794ecd4ca66fb6877989b1a",
+      "exact_replay": true,
+      "frames": 15
+    }
+  },
+  "finished_at_utc": "2026-11-29T11:00:35.649135+00:00"
+}

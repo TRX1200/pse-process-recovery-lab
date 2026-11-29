@@ -1,0 +1,165 @@
+{
+  "model": "fab",
+  "name": "GAA release-window comparison",
+  "domain": {
+    "nx": 48,
+    "ny": 36,
+    "nz": 48,
+    "dx": 4.0,
+    "substrate": 24.0,
+    "box": 8.0,
+    "active": 0.0
+  },
+  "steps": [
+    {
+      "op": "epitaxy",
+      "label": "SiGe 희생층 1",
+      "enabled": true,
+      "params": {
+        "material": "SiGe",
+        "thickness": 12.0
+      }
+    },
+    {
+      "op": "epitaxy",
+      "label": "Si 채널 1",
+      "enabled": true,
+      "params": {
+        "material": "Si",
+        "thickness": 8.0
+      }
+    },
+    {
+      "op": "epitaxy",
+      "label": "SiGe 희생층 2",
+      "enabled": true,
+      "params": {
+        "material": "SiGe",
+        "thickness": 12.0
+      }
+    },
+    {
+      "op": "epitaxy",
+      "label": "Si 채널 2",
+      "enabled": true,
+      "params": {
+        "material": "Si",
+        "thickness": 8.0
+      }
+    },
+    {
+      "op": "epitaxy",
+      "label": "SiGe 희생층 3",
+      "enabled": true,
+      "params": {
+        "material": "SiGe",
+        "thickness": 12.0
+      }
+    },
+    {
+      "op": "epitaxy",
+      "label": "Si 채널 3",
+      "enabled": true,
+      "params": {
+        "material": "Si",
+        "thickness": 8.0
+      }
+    },
+    {
+      "op": "mask",
+      "label": "Stack 외부 개구",
+      "enabled": true,
+      "params": {
+        "pattern": "lines",
+        "invert": "outside",
+        "cx": 0.0,
+        "cy": 0.0,
+        "width": 1000.0,
+        "length": 40.0,
+        "pitch": 64.0,
+        "count": 2
+      }
+    },
+    {
+      "op": "etch",
+      "label": "Stack mesa 정의",
+      "enabled": true,
+      "params": {
+        "material": "Si+SiGe",
+        "mode": "directional",
+        "rate": 4.0,
+        "time": 15.0,
+        "selectivity": 1000.0
+      }
+    },
+    {
+      "op": "mask",
+      "label": "S/D recess 개구",
+      "enabled": true,
+      "params": {
+        "pattern": "ends",
+        "invert": "inside",
+        "cx": 0.0,
+        "cy": 0.0,
+        "width": 64.0,
+        "length": 40.0,
+        "pitch": 64.0,
+        "count": 2
+      }
+    },
+    {
+      "op": "etch",
+      "label": "S/D recess",
+      "enabled": true,
+      "params": {
+        "material": "Si+SiGe",
+        "mode": "directional",
+        "rate": 4.0,
+        "time": 15.0,
+        "selectivity": 1000.0
+      }
+    },
+    {
+      "op": "fill",
+      "label": "이상적 Si S/D anchor",
+      "enabled": true,
+      "params": {
+        "material": "Si",
+        "height": 92.0
+      }
+    },
+    {
+      "op": "mask",
+      "label": "Release · gate 영역",
+      "enabled": true,
+      "params": {
+        "pattern": "rectangle",
+        "invert": "inside",
+        "cx": 0.0,
+        "cy": 0.0,
+        "width": 32.0,
+        "length": 1000.0,
+        "pitch": 64.0,
+        "count": 2
+      }
+    },
+    {
+      "op": "etch",
+      "label": "SiGe 채널 release",
+      "enabled": true,
+      "params": {
+        "material": "SiGe",
+        "mode": "isotropic",
+        "rate": 2.0,
+        "time": 14.0,
+        "selectivity": 100.0
+      }
+    },
+    {
+      "op": "measure",
+      "label": "Released nanosheets 검사",
+      "enabled": true,
+      "params": {}
+    }
+  ]
+}

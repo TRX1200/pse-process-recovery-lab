@@ -1,0 +1,3 @@
+case,release_window_nm,selectivity,time_s,rate_nm_s,front_steps,nominal_non_target_distance_nm,before_sige_nm3,remaining_sige_nm3,sige_removed_pct,roi_remaining_sige_nm3,roi_original_si_nm3,roi_retained_original_si_nm3,roi_original_si_retained_pct,total_si_loss_nm3,total_sio2_loss_nm3,removed_voxels
+A,64.0,100.0,14.0,2.0,7,0.28,184320,0,100.0,0,122880,122880,100.0,0,0,2880
+B,32.0,100.0,14.0,2.0,7,0.28,184320,92160,50.0,92160,122880,122880,100.0,0,0,1440

@@ -9,8 +9,8 @@
     "etch",
     "tsv_process_sequence"
   ],
-  "last_completed_date": "2026-11-27",
-  "next_topic": "gaa_free_process",
+  "last_completed_date": "2026-11-29",
+  "next_topic": "pecvd",
   "experiments": [
     {
       "id": "2026-11-16-rf-capacitor-step",
@@ -99,6 +99,17 @@
       "finished_at_utc": "2026-11-27T11:06:59.838061+00:00",
       "plan_sha256": "bb16628833677cea250fb09f9f1972b36c11c279eef5af4068da6e4f1246a9e9",
       "changed_parameter": "Die decap 10 to 30 nF at fixed VDD_DIE port; ESR/ESL and board/VRM/link fixed, 241 frequencies 0.1 to 3000 MHz"
+    },
+    {
+      "id": "2026-11-29-gaa-release-window",
+      "date": "2026-11-29",
+      "topic": "gaa_free_process",
+      "status": "completed",
+      "path": "2026-11-29-gaa-release-window/",
+      "execution_id": "a95e9d64e1734a079a70e8b9db102321",
+      "finished_at_utc": "2026-11-29T11:00:35.649135+00:00",
+      "plan_sha256": "a9c23415501697186c806798e925de5255599e8c1d0fdeadbe51e39674c72224",
+      "changed_parameter": "Release-mask X width 64 to 32 nm; fixed 14 s, 2 nm/s, selectivity 100, upstream stack and 4 nm material grid"
     }
   ]
 }

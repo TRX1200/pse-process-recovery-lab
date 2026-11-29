@@ -1,0 +1,320 @@
+{
+  "schema_version": 1,
+  "label": "Personal learning simulation; AI agent executed. Material-grid morphology, not wafer metrology or validated transistor TCAD.",
+  "experiment_id": "a95e9d64e1734a079a70e8b9db102321",
+  "execution": {
+    "execution_id": "a95e9d64e1734a079a70e8b9db102321",
+    "server_job_id": null,
+    "id_kind": "Generated experiment ID; direct engine calls, not a server job ID",
+    "scheduled_at_kst": "2026-11-29T20:00:00+09:00",
+    "started_at_utc": "2026-11-29T11:00:34.974348+00:00",
+    "state": "COMPLETE",
+    "plan_sha256": "a9c23415501697186c806798e925de5255599e8c1d0fdeadbe51e39674c72224",
+    "versions": {
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "python": "3.12.2"
+    },
+    "historical_results_reused": false,
+    "runs": {
+      "A": {
+        "started_at_utc": "2026-11-29T11:00:34.975350+00:00",
+        "finished_at_utc": "2026-11-29T11:00:35.213659+00:00",
+        "run_hash": "d818c48cd2678599fb0674ffc7d904042e81eac98cf7c81490d770dd6b5a95b2",
+        "raw_sha256": "a56d9eb0270253a0d56821dc62c6fbeee34dd6cc4b63d8a1f0aafd177015e891",
+        "exact_replay": true,
+        "frames": 15
+      },
+      "B": {
+        "started_at_utc": "2026-11-29T11:00:35.217167+00:00",
+        "finished_at_utc": "2026-11-29T11:00:35.450508+00:00",
+        "run_hash": "4768a30c9e2a30ccbbe23e2d9704306c8f38617825fb7db05c1beeed7aedf202",
+        "raw_sha256": "f307fa5bc66acb04d8835c8317ae3985d3cf5ca9a794ecd4ca66fb6877989b1a",
+        "exact_replay": true,
+        "frames": 15
+      }
+    },
+    "finished_at_utc": "2026-11-29T11:00:35.649135+00:00"
+  },
+  "scheduled_at_kst": "2026-11-29T20:00:00+09:00",
+  "prepared_at_utc": "2026-11-29T11:00:31.519896+00:00",
+  "packaged_at_utc": "2026-11-29T11:03:43.888717+00:00",
+  "numerics": {
+    "seed": null,
+    "randomness": "None; deterministic morphology",
+    "spatial_grid": {
+      "nx": 48,
+      "ny": 36,
+      "nz": 48,
+      "dx_nm": 4,
+      "extent_nm": [
+        192,
+        144,
+        192
+      ]
+    },
+    "axes": "C-order [x,y,z]; x/y centered at zero; z upward from zero",
+    "boundary": "Gas connected to the top through 6-neighbor void; no side inflow or periodic boundary",
+    "time_step": null,
+    "time_basis": "Process-stage snapshots, not an integrated time trajectory",
+    "front_count": "floor(2 nm/s * 14 s / 4 nm + 0.5) = 7",
+    "mask_semantics": "Every isotropic removal front is intersected with the XY mask extruded through all z. It is a hard numerical allowed region; not a physical top mask permitting undercut beneath it.",
+    "non_target_schedule": "Remove exposed non-target cells only when floor((i+1)/100)>floor(i/100); no such event in 7 fronts"
+  },
+  "source": {
+    "local_git_head": "e285f328500c5bafcacad4a200cb6dc1b37256f9",
+    "remote_main_before": "a3143ac51f4ac24cbd67a61a837006b1ce8f4e48",
+    "source_sha256": {
+      "fab_lab/__init__.py": "6d0823cdd4978fdf111dc0c301211f213e130ef4fb08e60d9058f609e3f9d5f5",
+      "fab_lab/engine.py": "e52f103e6bade4acf00843152f4123f581a07134271418089bc1bcf4df6b48a0",
+      "fab_lab/schema.py": "f67f54700a2dc21c701be327bb2c77894acb56539e3af5aae7d0160be76e9280",
+      "fab_lab/presets.py": "e90ebdf4e41490154f18adbbc2c0ae56b63e42ea2906d6672062de9f6549dcd0",
+      "fab_lab/electrical.py": "509bbdf236b4fbea8e44a0d8a4c379610ef3c7d51ed75cbe97785b6bb9e8c607"
+    },
+    "unchanged_local_source_after_execution": true,
+    "reproduction_authority": "Included source_snapshot"
+  },
+  "commands": {
+    "actual_run": ".venv/Scripts/python.exe exports/daily/2026-11-29-gaa-release-window/run_experiment.py",
+    "replay": "python run_experiment.py --out replay",
+    "plot": "python plot_results.py --data-dir replay"
+  },
+  "validation": {
+    "only_release_window_width_changed": "PASS",
+    "A_exact_full_replay": "PASS",
+    "A_request_preserved": "PASS",
+    "B_exact_full_replay": "PASS",
+    "B_request_preserved": "PASS",
+    "identical_frames_before_mask": "PASS",
+    "identical_pre_release_geometry": "PASS",
+    "distinct_release_masks": "PASS",
+    "nonempty_measurement_denominators": "PASS",
+    "A_rle_volume_accounting": "PASS",
+    "A_solid_cell_accounting": "PASS",
+    "A_saved_material_matches": "PASS",
+    "A_finite_saved_arrays": "PASS",
+    "A_no_dopants_added": "PASS",
+    "A_removal_only": "PASS",
+    "A_mask_protection": "PASS",
+    "A_metrology_does_not_change_grid": "PASS",
+    "A_layer_1_nonempty": "PASS",
+    "A_layer_2_nonempty": "PASS",
+    "A_layer_3_nonempty": "PASS",
+    "B_rle_volume_accounting": "PASS",
+    "B_solid_cell_accounting": "PASS",
+    "B_saved_material_matches": "PASS",
+    "B_finite_saved_arrays": "PASS",
+    "B_no_dopants_added": "PASS",
+    "B_removal_only": "PASS",
+    "B_mask_protection": "PASS",
+    "B_metrology_does_not_change_grid": "PASS",
+    "B_layer_1_nonempty": "PASS",
+    "B_layer_2_nonempty": "PASS",
+    "B_layer_3_nonempty": "PASS",
+    "zero_time_release": "PASS",
+    "planar_two_layer_removal": "PASS",
+    "source_snapshot_unchanged": "PASS",
+    "physical_calibration": "NOT_RUN",
+    "grid_convergence": "NOT_RUN",
+    "plasma_chemistry": "NOT_MODELED",
+    "mechanical_stability": "NOT_MODELED",
+    "device_electrical_prediction": "NOT_RUN",
+    "slab_sums_match_global_volume": "PASS",
+    "zero_residual_sige_inside_each_allowed_window": "PASS"
+  },
+  "unit_tests": {
+    "command": [
+      "D:\\GitHub-Portfolio\\pse-process-recovery-lab\\.venv\\Scripts\\python.exe",
+      "-m",
+      "unittest",
+      "fab_lab.tests.test_fab.FabModels.test_release_sensitivity_and_no_hidden_target_optimizer",
+      "fab_lab.tests.test_fab.FabModels.test_mask_and_directional_known_depth"
+    ],
+    "started_at_utc": "2026-11-29T11:01:31.001745+00:00",
+    "finished_at_utc": "2026-11-29T11:01:31.817783+00:00",
+    "returncode": 0,
+    "status": "PASS",
+    "stdout": "",
+    "stderr": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.285s\n\nOK\n"
+  },
+  "figure_review": {
+    "python": "3.12.14",
+    "numpy": "2.1.3",
+    "matplotlib": "3.11.0",
+    "pillow": "12.2.0",
+    "files": [
+      {
+        "file": "01_material_sections.png",
+        "pixels": [
+          2240,
+          1120
+        ],
+        "dpi": [
+          159.9946,
+          159.9946
+        ],
+        "mode": "RGBA",
+        "alpha_extrema": [
+          255,
+          255
+        ]
+      },
+      {
+        "file": "02_removal_and_residual.png",
+        "pixels": [
+          2240,
+          1120
+        ],
+        "dpi": [
+          159.9946,
+          159.9946
+        ],
+        "mode": "RGBA",
+        "alpha_extrema": [
+          255,
+          255
+        ]
+      }
+    ],
+    "transformations": "Nearest-neighbor original cells; explicit Z display crop; voxel-volume ratios; per-X slab sums shown as steps, no smoothing or uncertainty intervals.",
+    "visual_review": {
+      "status": "PASS",
+      "images": 2,
+      "review": "Both PNGs visually inspected: readable labels, common section scale, explicit crop and mask limits, zero-based volume/percentage axes, full X domain, no smoothing."
+    }
+  },
+  "historical_results_reused": false,
+  "optimization_performed": false,
+  "omitted_native_files": [],
+  "publication_status": "PREPARED; independent remote verification receipt stored locally",
+  "files": {
+    "data/A/final_state.npz": {
+      "bytes": 4744,
+      "sha256": "c9b037ded367aaba6ed10850b82c5edc2b9c62e2f1fafd5df17e35f835f34e38"
+    },
+    "data/A.json.gz": {
+      "bytes": 23671,
+      "sha256": "a56d9eb0270253a0d56821dc62c6fbeee34dd6cc4b63d8a1f0aafd177015e891"
+    },
+    "data/B/final_state.npz": {
+      "bytes": 4738,
+      "sha256": "373ae654605e7dada866d4992e93b5c9d20cd8e6fcc85f8607935a7212ab3b45"
+    },
+    "data/B.json.gz": {
+      "bytes": 23741,
+      "sha256": "f307fa5bc66acb04d8835c8317ae3985d3cf5ca9a794ecd4ca66fb6877989b1a"
+    },
+    "data/controls.json": {
+      "bytes": 3849,
+      "sha256": "c1725974cb996834d9bb234e43609d5535995d378f3e4a9440eaaa5c812fc311"
+    },
+    "data/layer_retention.csv": {
+      "bytes": 250,
+      "sha256": "f31e45d7561c5349551465a740d1a876dd57c47753c00cac7e4e36d48602da79"
+    },
+    "data/layer_retention.json": {
+      "bytes": 1016,
+      "sha256": "64df2895460a4f77a8bb16b57fdbfbaa43e448dc18bdc658fa8b6bb74a08765b"
+    },
+    "data/section_definition.json": {
+      "bytes": 79,
+      "sha256": "c49bba25dc1d470f22adb2c542a0fc07c9d2876aabf934a197ff94e71a56a543"
+    },
+    "data/sections.npz": {
+      "bytes": 2221,
+      "sha256": "649d51c9ae5b628c6a186592ae4e0d24d57d8b50bbbe6f119b75799de9ccfbb6"
+    },
+    "data/sige_by_x.csv": {
+      "bytes": 1803,
+      "sha256": "a9e19863446ad2d369117ecd848a12a5c65d99a217bc4e4e5c56c792a2fac04a"
+    },
+    "data/stage_metrics.csv": {
+      "bytes": 1950,
+      "sha256": "db573b651030672a4eb719a240ade289d4e170bb015b66b564089b4e4d7a66a9"
+    },
+    "data/summary.csv": {
+      "bytes": 461,
+      "sha256": "7277974893274c351c5650476eabb2a469292c2d62fef5d2aecb30e2cf8bee33"
+    },
+    "data/summary.json": {
+      "bytes": 1427,
+      "sha256": "6277fc07b955fc5933fd6557887d08ea1b380f9aa40c950fbb763c228883d89b"
+    },
+    "data/unit_test_record.json": {
+      "bytes": 606,
+      "sha256": "ebfb30de70b74bb12de7bbc12813ac4ef6f6594bafb29bd9d086c41266c66265"
+    },
+    "data/validation.json": {
+      "bytes": 1555,
+      "sha256": "45403962c4f6beb45e8a566f803a621a3fa04b1ae690c336f70e4adfdd30b9ef"
+    },
+    "data/zero_time.json.gz": {
+      "bytes": 23525,
+      "sha256": "410a74504f4f2b1a28a6b411a16c9904fffe486ec74d86950562eec5bf821d34"
+    },
+    "execution.json": {
+      "bytes": 1298,
+      "sha256": "afefc99f4c50adb4d2d6bbf78054267f5182443a59efc4d9339117413bf99fee"
+    },
+    "figures/01_material_sections.png": {
+      "bytes": 93196,
+      "sha256": "4a846c4436fed1506274cc9e9694ea0f874dbaa4e7c79914462e4728855556d4"
+    },
+    "figures/02_removal_and_residual.png": {
+      "bytes": 127970,
+      "sha256": "d068d9eaa54d612add5ae50242502b83db63b59f0dc5af6c033c7edd9baebc25"
+    },
+    "figures/image_metadata.json": {
+      "bytes": 823,
+      "sha256": "db349937979ef3629b474c3d244c376fc88deba619f0e9da2f9f876fcab68fb5"
+    },
+    "inputs/A.json": {
+      "bytes": 3359,
+      "sha256": "cae47b3ab6da84c5a0567a205249195686b93a6fe6fa203e1c907d9b3bb3c041"
+    },
+    "inputs/B.json": {
+      "bytes": 3359,
+      "sha256": "de2e96c7c869c447c6ec3152d13126e7688e0459f812a1e373131ccfe12430b3"
+    },
+    "plan.json": {
+      "bytes": 12076,
+      "sha256": "a9c23415501697186c806798e925de5255599e8c1d0fdeadbe51e39674c72224"
+    },
+    "plot_results.py": {
+      "bytes": 5456,
+      "sha256": "752148d73ef9778cff5cc24bbb69cf162bd91c880cb158c70d57cc888ddcf650"
+    },
+    "README.md": {
+      "bytes": 8683,
+      "sha256": "73f9899a4b70b1737691d19ccff9804b66f791295bae65b2255138ab40018e03"
+    },
+    "requirements.txt": {
+      "bytes": 29,
+      "sha256": "57e74730633249faccf68cf27f4ffd05df5bffb1245dee9b36acce5e4c48019f"
+    },
+    "run_experiment.py": {
+      "bytes": 10471,
+      "sha256": "1f652b22a8a7a1c92b4d8a6124f94837159db18202c09f88f86e8a7e658059a3"
+    },
+    "source_snapshot/fab_lab/__init__.py": {
+      "bytes": 72,
+      "sha256": "6d0823cdd4978fdf111dc0c301211f213e130ef4fb08e60d9058f609e3f9d5f5"
+    },
+    "source_snapshot/fab_lab/electrical.py": {
+      "bytes": 5757,
+      "sha256": "509bbdf236b4fbea8e44a0d8a4c379610ef3c7d51ed75cbe97785b6bb9e8c607"
+    },
+    "source_snapshot/fab_lab/engine.py": {
+      "bytes": 14680,
+      "sha256": "e52f103e6bade4acf00843152f4123f581a07134271418089bc1bcf4df6b48a0"
+    },
+    "source_snapshot/fab_lab/presets.py": {
+      "bytes": 4072,
+      "sha256": "e90ebdf4e41490154f18adbbc2c0ae56b63e42ea2906d6672062de9f6549dcd0"
+    },
+    "source_snapshot/fab_lab/schema.py": {
+      "bytes": 10149,
+      "sha256": "f67f54700a2dc21c701be327bb2c77894acb56539e3af5aae7d0160be76e9280"
+    }
+  }
+}

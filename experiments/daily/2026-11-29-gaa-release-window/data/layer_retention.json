@@ -1,0 +1,56 @@
+[
+  {
+    "case": "A",
+    "sheet": 1,
+    "z_low_nm": 44,
+    "z_high_nm": 52,
+    "original_si_nm3": 40960,
+    "retained_si_nm3": 40960,
+    "retained_pct": 100.0
+  },
+  {
+    "case": "A",
+    "sheet": 2,
+    "z_low_nm": 64,
+    "z_high_nm": 72,
+    "original_si_nm3": 40960,
+    "retained_si_nm3": 40960,
+    "retained_pct": 100.0
+  },
+  {
+    "case": "A",
+    "sheet": 3,
+    "z_low_nm": 84,
+    "z_high_nm": 92,
+    "original_si_nm3": 40960,
+    "retained_si_nm3": 40960,
+    "retained_pct": 100.0
+  },
+  {
+    "case": "B",
+    "sheet": 1,
+    "z_low_nm": 44,
+    "z_high_nm": 52,
+    "original_si_nm3": 40960,
+    "retained_si_nm3": 40960,
+    "retained_pct": 100.0
+  },
+  {
+    "case": "B",
+    "sheet": 2,
+    "z_low_nm": 64,
+    "z_high_nm": 72,
+    "original_si_nm3": 40960,
+    "retained_si_nm3": 40960,
+    "retained_pct": 100.0
+  },
+  {
+    "case": "B",
+    "sheet": 3,
+    "z_low_nm": 84,
+    "z_high_nm": 92,
+    "original_si_nm3": 40960,
+    "retained_si_nm3": 40960,
+    "retained_pct": 100.0
+  }
+]
