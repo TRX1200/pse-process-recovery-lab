@@ -1,0 +1,446 @@
+{
+  "schema_version": 1,
+  "label": "Personal learning simulation; AI agent executed; not equipment or wafer data",
+  "experiment_id": "f5fbe994ba03406781b55babbb694d97",
+  "id_kind": "Generated experiment ID; direct engine call, not server job ID",
+  "execution": {
+    "execution_id": "f5fbe994ba03406781b55babbb694d97",
+    "id_kind": "Generated experiment ID; direct engine call, not server job ID",
+    "started_at_utc": "2026-11-30T11:03:09.754942+00:00",
+    "scheduled_at_kst": "2026-11-30T20:00:00+09:00",
+    "plan_sha256": "e6c9accc622952bee0efa670ad38c56f011aee82d1da5c471ea695927ef98fc6",
+    "historical_results_reused": false,
+    "versions": {
+      "ViennaPS": "4.6.2",
+      "ViennaLS": "5.8.5",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "python": "3.12.2",
+      "platform": "Windows-11-10.0.22631-SP0"
+    },
+    "runs": {
+      "A": {
+        "started_at_utc": "2026-11-30T11:03:09.803974+00:00",
+        "finished_at_utc": "2026-11-30T11:03:10.669132+00:00",
+        "run_hash": "011058d9495a4c6d2059dfac503a09f50ed3d1bdd435e7fd3c12642f0e367077",
+        "elapsed_s": 0.7779329000040889,
+        "frames": 6,
+        "raw_sha256": "572de58611d4fcfc669b44eeb9b83770c755024c8bc30684e4402efbf63e581b"
+      },
+      "B": {
+        "started_at_utc": "2026-11-30T11:03:10.673641+00:00",
+        "finished_at_utc": "2026-11-30T11:03:11.366583+00:00",
+        "run_hash": "b9f3fb24d3012f6d1e80fd0b1774a107366c36e1d08d2c502d80f13e6708d0b6",
+        "elapsed_s": 0.6176108999934513,
+        "frames": 6,
+        "raw_sha256": "63082b2b683b932960729742916f2a2f72038292aa7c5204422d99f3e6371e33"
+      },
+      "A_replay": {
+        "started_at_utc": "2026-11-30T11:03:11.374602+00:00",
+        "finished_at_utc": "2026-11-30T11:03:12.071873+00:00",
+        "run_hash": "011058d9495a4c6d2059dfac503a09f50ed3d1bdd435e7fd3c12642f0e367077",
+        "elapsed_s": 0.6197901999985334,
+        "frames": 6,
+        "raw_sha256": "f3313d7e9b10e402ee8aa89ddf852506f6488d98a797554236a11e6e4fec51ff"
+      },
+      "zero_rates": {
+        "started_at_utc": "2026-11-30T11:03:12.077876+00:00",
+        "finished_at_utc": "2026-11-30T11:03:12.190423+00:00",
+        "run_hash": "a9c7e3c2a846cdfce8a3a19e5b8db15f6e931c1e0e6c300c06727aca8063a503",
+        "elapsed_s": 0.03815759999270085,
+        "frames": 6,
+        "raw_sha256": "6d92b30dd67e20e1f9dc99ad54005e78ec0a7d4aaa07c53bf187511fa06b261d"
+      }
+    },
+    "state": "COMPLETE",
+    "finished_at_utc": "2026-11-30T11:03:12.232935+00:00"
+  },
+  "prepared_at_utc": "2026-11-30T11:03:08.545906+00:00",
+  "scheduled_at_kst": "2026-11-30T20:00:00+09:00",
+  "packaged_at_utc": "2026-11-30T11:06:24.341813+00:00",
+  "source": {
+    "local_git_head": "e285f328500c5bafcacad4a200cb6dc1b37256f9",
+    "remote_main_before": "ab0208308bb1bc2356d824019e3ff78177e2835c",
+    "source_sha256": {
+      "native_lab/__init__.py": "5c806f1d84e7b51cf2d29236e10ca26f5b2c5fbdeb0a753fb8186b5619e4670e",
+      "native_lab/engine.py": "26c759e045bc4ad493a9f354d6ffbdd3748bb3b544ba78e7a2ed7e097fdb08b2",
+      "native_lab/geometry.py": "37dc441f3fb01ab14cc8269680e583c4996b72622590aae3754f911dca168355",
+      "native_lab/profiles.py": "46ba582df52eb1be461967b9d337dc07ea7b8e4a730465acea2cf86343fb80f4",
+      "native_lab/schema.py": "0d4629213c79c6c6ec864ac71e8af47dcf291d74b08348e190ea3a3f72d8cc40",
+      "rf_lab/__init__.py": "7e0d112be31bdb3657bbb6500b6a684f0bba438199b129cd53d6f5dd3ffc33c9",
+      "rf_lab/coupled.py": "0c2c6e34d7ef1d0d049df945585b7ec8c087d242c8e14ce7df755eda5396c656",
+      "rf_lab/model.py": "cbaa7ff772eb444d7265ef98467f7a694a6cad07bf3e5146e1dce3dff0db79bd",
+      "sim_app/__init__.py": "cb515026bd72c6c69750254861f4dd3ef70724928957ea47ebbe9ce7608b7c45",
+      "sim_app/models/__init__.py": "af0e23181ab6bc8c4530efa41c4bdb67c62b6afa8a7044411b0de226ad0c5a74",
+      "sim_app/models/etch.py": "23688d95be31e510f22914d549c10f5c37b86f629cc83af25e3acc1ca0cbfa3d",
+      "studio_lab/__init__.py": "0aca986e3b3e1feb0e174eed2b0f9397a41e304ad8ca8607338c90101be78781",
+      "studio_lab/engine.py": "239264ba5b88a982329b24383dca726b95f718987f610ae49b8334cdc48c99b1",
+      "studio_lab/schema.py": "e09c64e5cd2fbf732aaa6d99f9e43124d5fa764ce4f29bcb098724f976410c00"
+    },
+    "unchanged_from_local_source_after_execution": true,
+    "reproduction_authority": "Included source_snapshot, not remote commit alone"
+  },
+  "commands": {
+    "actual_run": ".venv/Scripts/python.exe exports/daily/2026-11-30-pecvd-ion-assistance/run_experiment.py",
+    "replay": "python run_experiment.py --out replay",
+    "plot": "python plot_results.py --data-dir replay"
+  },
+  "numerics": {
+    "grid_nm": 20,
+    "seed": 42,
+    "seed_rule": "42 + process frame index (0..3)",
+    "rays_per_point": 100,
+    "output_interval_s": 5,
+    "threads": 1,
+    "internal_time_step": "Adaptive CFL ratio 0.4999; individual steps not exposed",
+    "boundaries": "reflective x/y, infinite z",
+    "coordinates": "x,y horizontal; z up; output nm and s, native um and s",
+    "domain_xy_nm": [
+      600,
+      400
+    ],
+    "initial_trench_width_depth_nm": [
+      200,
+      200
+    ]
+  },
+  "validation": {
+    "only_ion_rate_changed": "PASS",
+    "exact_frame_replay": "PASS",
+    "identical_initial_geometry": "PASS",
+    "zero_rates_stationary": "PASS",
+    "known_plane_probe": "PASS",
+    "finite_arrays_and_probes": "PASS",
+    "triangle_indices_in_bounds": "PASS",
+    "output_timebase": "PASS",
+    "original_substrate_mesh_preserved": "PASS",
+    "snapshot_hashes_unchanged": "PASS",
+    "physical_calibration": "NOT_RUN",
+    "mesh_convergence": "NOT_RUN",
+    "seed_ensemble": "NOT_RUN",
+    "chamber_chemistry_validation": "NOT_RUN",
+    "electrical_device_validation": "NOT_RUN"
+  },
+  "unit_tests": {
+    "command": [
+      "D:\\GitHub-Portfolio\\pse-process-recovery-lab\\.venv\\Scripts\\python.exe",
+      "-m",
+      "unittest",
+      "studio_lab.tests.test_studio.SchemaTests.test_nonfinite_unknown_and_grid_budget",
+      "studio_lab.tests.test_studio.SchemaTests.test_vertical_probe_triangle_plane"
+    ],
+    "started_at_utc": "2026-11-30T11:03:50.155499+00:00",
+    "finished_at_utc": "2026-11-30T11:03:51.441529+00:00",
+    "status": "PASS",
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.000s\n\nOK\n"
+  },
+  "historical_results_reused": false,
+  "optimization_performed": false,
+  "figure_review": {
+    "metadata": {
+      "label": "Personal learning simulation; agent executed; not wafer/equipment measurements",
+      "data": "data/A.json.gz and data/B.json.gz",
+      "smoothing": "none",
+      "line_segments": "Connect saved samples for visual guidance, not extra solver time steps",
+      "figures": [
+        {
+          "file": "01_surface_sections.png",
+          "description": "Same central cut at Y=0: initial/A/B highest intersections and their vertical advances. 81 saved sample positions; not a film thickness map.",
+          "size_inches": [
+            12.0,
+            5.5
+          ],
+          "dpi": 180
+        },
+        {
+          "file": "02_probe_time_series.png",
+          "description": "Top surface advance and bottom-center advance across saved time frames, same Y limits and no fabricated uncertainty. Read full values from time_series.csv.",
+          "size_inches": [
+            12.0,
+            5.5
+          ],
+          "dpi": 180
+        },
+        {
+          "file": "03_native_surfaces.png",
+          "description": "Actual final SiO2 outer surface triangle meshes. Color is absolute Z, not film thickness or physical roughness. Shared dimensions and orthographic camera; sidewalls can occlude other faces.",
+          "size_inches": [
+            12.0,
+            6.0
+          ],
+          "dpi": 180
+        }
+      ],
+      "versions": {
+        "python": "3.12.14",
+        "numpy": "2.1.3",
+        "matplotlib": "3.11.0"
+      }
+    },
+    "audit": {
+      "pillow": "12.2.0",
+      "images": [
+        {
+          "file": "01_surface_sections.png",
+          "pixels": [
+            2160,
+            990
+          ],
+          "dpi": [
+            180.00979999999998,
+            180.00979999999998
+          ],
+          "mode": "RGBA",
+          "alpha_extrema": [
+            255,
+            255
+          ]
+        },
+        {
+          "file": "02_probe_time_series.png",
+          "pixels": [
+            2160,
+            990
+          ],
+          "dpi": [
+            180.00979999999998,
+            180.00979999999998
+          ],
+          "mode": "RGBA",
+          "alpha_extrema": [
+            255,
+            255
+          ]
+        },
+        {
+          "file": "03_native_surfaces.png",
+          "pixels": [
+            2160,
+            1080
+          ],
+          "dpi": [
+            180.00979999999998,
+            180.00979999999998
+          ],
+          "mode": "RGBA",
+          "alpha_extrema": [
+            255,
+            255
+          ]
+        }
+      ],
+      "visual_review": "PASS: reviewed all final PNGs; moved edge annotation clear of data, preserved full sections and shared axes, all final native triangles retained."
+    }
+  },
+  "publication_status": "PREPARED; publication verification recorded separately after upload",
+  "omitted_native_files": {
+    "native_outputs/A/final_levelset_layer0.lvst": {
+      "bytes": 19052,
+      "sha256": "65d661dc058cda669a885b3c66a747d3700eb240584ed7ace78e84b4806bbf81"
+    },
+    "native_outputs/A/final_levelset_layer1.lvst": {
+      "bytes": 18919,
+      "sha256": "de5a8d924ddc781cfc9326a619ec41d5e528c39ac1d65081b03d5e4ec03a9de4"
+    },
+    "native_outputs/A/final_surface.vtp": {
+      "bytes": 71447,
+      "sha256": "5cc3a733abb96b1b1f41b6cb495e88188506350faad7c3948814ffd42b6f0ad0"
+    },
+    "native_outputs/A_replay/final_levelset_layer0.lvst": {
+      "bytes": 19052,
+      "sha256": "65d661dc058cda669a885b3c66a747d3700eb240584ed7ace78e84b4806bbf81"
+    },
+    "native_outputs/A_replay/final_levelset_layer1.lvst": {
+      "bytes": 18919,
+      "sha256": "de5a8d924ddc781cfc9326a619ec41d5e528c39ac1d65081b03d5e4ec03a9de4"
+    },
+    "native_outputs/A_replay/final_surface.vtp": {
+      "bytes": 71447,
+      "sha256": "5cc3a733abb96b1b1f41b6cb495e88188506350faad7c3948814ffd42b6f0ad0"
+    },
+    "native_outputs/B/final_levelset_layer0.lvst": {
+      "bytes": 19052,
+      "sha256": "65d661dc058cda669a885b3c66a747d3700eb240584ed7ace78e84b4806bbf81"
+    },
+    "native_outputs/B/final_levelset_layer1.lvst": {
+      "bytes": 19071,
+      "sha256": "efb079edd17efd2a679a9dc586129361117442b0dec1dc0f5d7eddfb5b8e9680"
+    },
+    "native_outputs/B/final_surface.vtp": {
+      "bytes": 72695,
+      "sha256": "e92cd0a9f2efbb8d7b2be9b3fe7bc2d7078b335b6d5fe09b10bc85584ffabc13"
+    },
+    "native_outputs/zero_rates/final_levelset_layer0.lvst": {
+      "bytes": 19052,
+      "sha256": "65d661dc058cda669a885b3c66a747d3700eb240584ed7ace78e84b4806bbf81"
+    },
+    "native_outputs/zero_rates/final_levelset_layer1.lvst": {
+      "bytes": 19052,
+      "sha256": "65d661dc058cda669a885b3c66a747d3700eb240584ed7ace78e84b4806bbf81"
+    },
+    "native_outputs/zero_rates/final_surface.vtp": {
+      "bytes": 19799,
+      "sha256": "60d99baf0d735d016fd677aec5a5b87a537f9c2b8fe049156a95223b27161832"
+    }
+  },
+  "files": {
+    "data/A.json.gz": {
+      "bytes": 139105,
+      "sha256": "572de58611d4fcfc669b44eeb9b83770c755024c8bc30684e4402efbf63e581b"
+    },
+    "data/A_replay.json.gz": {
+      "bytes": 139105,
+      "sha256": "f3313d7e9b10e402ee8aa89ddf852506f6488d98a797554236a11e6e4fec51ff"
+    },
+    "data/B.json.gz": {
+      "bytes": 140560,
+      "sha256": "63082b2b683b932960729742916f2a2f72038292aa7c5204422d99f3e6371e33"
+    },
+    "data/sections.csv": {
+      "bytes": 17417,
+      "sha256": "349c840f9a9fb0eac1505527881f891d03880c12e8e0b6c3d9216922e7421abb"
+    },
+    "data/summary.csv": {
+      "bytes": 638,
+      "sha256": "3011d626b3aa41a145ad3826922df1e161d288fb519fe08fee6fb11e2430ac7a"
+    },
+    "data/summary.json": {
+      "bytes": 1646,
+      "sha256": "b2c703e7459a4228ff3df792305c369ae31bf7a6aa7d75e4b8ed9bd32c094b38"
+    },
+    "data/time_series.csv": {
+      "bytes": 2844,
+      "sha256": "e24e75c17cd1a0695050386d81352f5fc136e954926329d3bc5908db6c9745e1"
+    },
+    "data/unit_test_record.json": {
+      "bytes": 602,
+      "sha256": "d9fffde3a5f7e3f8cc75aabf1708cb4dffbe10b5a570bb3596c1fa494c045894"
+    },
+    "data/validation.json": {
+      "bytes": 574,
+      "sha256": "970eaddc006f86f7252c086ee7411a1e6456611d4f6b1f12ab78cd6f88fa0335"
+    },
+    "data/zero_rates.json.gz": {
+      "bytes": 114601,
+      "sha256": "6d92b30dd67e20e1f9dc99ad54005e78ec0a7d4aaa07c53bf187511fa06b261d"
+    },
+    "execution.json": {
+      "bytes": 2193,
+      "sha256": "c3c04824b81237e6e3a8a6c15e9b820073ecd663e78d9258a2a024778c63afcd"
+    },
+    "figures/01_surface_sections.png": {
+      "bytes": 183792,
+      "sha256": "bbd1e8b402de54c26f5fa94dda553c636f6f4ceaee56fb91e433f6e7f82e3111"
+    },
+    "figures/02_probe_time_series.png": {
+      "bytes": 177665,
+      "sha256": "1c87e8d7796409092dd0a3974b4041b85be6cddeca2d0d58b7dbdd68f594a608"
+    },
+    "figures/03_native_surfaces.png": {
+      "bytes": 571976,
+      "sha256": "33dd8b975289267c9ffb4c8dad9199f1718de20abde5adca3c29a3a5172b3b49"
+    },
+    "figures/figure_metadata.json": {
+      "bytes": 1357,
+      "sha256": "f01654e78b0b11736b9800579007dc1232faedb4c5a0ed6adfd81bf035ee256e"
+    },
+    "figures/image_audit.json": {
+      "bytes": 1062,
+      "sha256": "186ec0fd0daf16a155e85e2133503bea006cbdb305ba9d7bb0a99bf416fa44ce"
+    },
+    "inputs/A.json": {
+      "bytes": 1128,
+      "sha256": "dba3e9420365f0572ccbbb2c52abce5b5ba241c5fc6f6e3137048af5992d5996"
+    },
+    "inputs/A_replay.json": {
+      "bytes": 1128,
+      "sha256": "dba3e9420365f0572ccbbb2c52abce5b5ba241c5fc6f6e3137048af5992d5996"
+    },
+    "inputs/B.json": {
+      "bytes": 1128,
+      "sha256": "59e76986684301ccd7eb61d1c7f3c57879c5ec21d192cbf697022e77a0ff6647"
+    },
+    "inputs/zero_rates.json": {
+      "bytes": 1128,
+      "sha256": "cb975e396705ec0a14774b110078d5961661e45f7661e720224d91a8949cee8a"
+    },
+    "plan.json": {
+      "bytes": 9446,
+      "sha256": "e6c9accc622952bee0efa670ad38c56f011aee82d1da5c471ea695927ef98fc6"
+    },
+    "plot_results.py": {
+      "bytes": 7194,
+      "sha256": "4a002d0416c83a3576d2721308da33c66ab9a34c8c01393086d5e5b4965134f6"
+    },
+    "README.md": {
+      "bytes": 9191,
+      "sha256": "d99e89952723375874aa2ef91ea37b0e4b08a8121361bf7437f576461616d8e6"
+    },
+    "requirements.txt": {
+      "bytes": 63,
+      "sha256": "d280c673a87456980534fdb6521326f58158c665e7b7ee753c0209ea706dd403"
+    },
+    "run_experiment.py": {
+      "bytes": 6757,
+      "sha256": "bfe8bae9e1f52d774896d14dd84b2d086a24ac300904a0e5c437aa9fa809dc41"
+    },
+    "source_snapshot/native_lab/__init__.py": {
+      "bytes": 83,
+      "sha256": "5c806f1d84e7b51cf2d29236e10ca26f5b2c5fbdeb0a753fb8186b5619e4670e"
+    },
+    "source_snapshot/native_lab/engine.py": {
+      "bytes": 13018,
+      "sha256": "26c759e045bc4ad493a9f354d6ffbdd3748bb3b544ba78e7a2ed7e097fdb08b2"
+    },
+    "source_snapshot/native_lab/geometry.py": {
+      "bytes": 3756,
+      "sha256": "37dc441f3fb01ab14cc8269680e583c4996b72622590aae3754f911dca168355"
+    },
+    "source_snapshot/native_lab/profiles.py": {
+      "bytes": 2870,
+      "sha256": "46ba582df52eb1be461967b9d337dc07ea7b8e4a730465acea2cf86343fb80f4"
+    },
+    "source_snapshot/native_lab/schema.py": {
+      "bytes": 9641,
+      "sha256": "0d4629213c79c6c6ec864ac71e8af47dcf291d74b08348e190ea3a3f72d8cc40"
+    },
+    "source_snapshot/rf_lab/__init__.py": {
+      "bytes": 96,
+      "sha256": "7e0d112be31bdb3657bbb6500b6a684f0bba438199b129cd53d6f5dd3ffc33c9"
+    },
+    "source_snapshot/rf_lab/coupled.py": {
+      "bytes": 9223,
+      "sha256": "0c2c6e34d7ef1d0d049df945585b7ec8c087d242c8e14ce7df755eda5396c656"
+    },
+    "source_snapshot/rf_lab/model.py": {
+      "bytes": 10964,
+      "sha256": "cbaa7ff772eb444d7265ef98467f7a694a6cad07bf3e5146e1dce3dff0db79bd"
+    },
+    "source_snapshot/sim_app/__init__.py": {
+      "bytes": 71,
+      "sha256": "cb515026bd72c6c69750254861f4dd3ef70724928957ea47ebbe9ce7608b7c45"
+    },
+    "source_snapshot/sim_app/models/__init__.py": {
+      "bytes": 68,
+      "sha256": "af0e23181ab6bc8c4530efa41c4bdb67c62b6afa8a7044411b0de226ad0c5a74"
+    },
+    "source_snapshot/sim_app/models/etch.py": {
+      "bytes": 25750,
+      "sha256": "23688d95be31e510f22914d549c10f5c37b86f629cc83af25e3acc1ca0cbfa3d"
+    },
+    "source_snapshot/studio_lab/__init__.py": {
+      "bytes": 111,
+      "sha256": "0aca986e3b3e1feb0e174eed2b0f9397a41e304ad8ca8607338c90101be78781"
+    },
+    "source_snapshot/studio_lab/engine.py": {
+      "bytes": 11103,
+      "sha256": "239264ba5b88a982329b24383dca726b95f718987f610ae49b8334cdc48c99b1"
+    },
+    "source_snapshot/studio_lab/schema.py": {
+      "bytes": 6382,
+      "sha256": "e09c64e5cd2fbf732aaa6d99f9e43124d5fa764ce4f29bcb098724f976410c00"
+    }
+  }
+}

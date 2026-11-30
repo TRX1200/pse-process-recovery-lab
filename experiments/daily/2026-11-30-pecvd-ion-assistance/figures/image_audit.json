@@ -1,0 +1,54 @@
+{
+  "pillow": "12.2.0",
+  "images": [
+    {
+      "file": "01_surface_sections.png",
+      "pixels": [
+        2160,
+        990
+      ],
+      "dpi": [
+        180.00979999999998,
+        180.00979999999998
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        255,
+        255
+      ]
+    },
+    {
+      "file": "02_probe_time_series.png",
+      "pixels": [
+        2160,
+        990
+      ],
+      "dpi": [
+        180.00979999999998,
+        180.00979999999998
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        255,
+        255
+      ]
+    },
+    {
+      "file": "03_native_surfaces.png",
+      "pixels": [
+        2160,
+        1080
+      ],
+      "dpi": [
+        180.00979999999998,
+        180.00979999999998
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        255,
+        255
+      ]
+    }
+  ],
+  "visual_review": "PASS: reviewed all final PNGs; moved edge annotation clear of data, preserved full sections and shared axes, all final native triangles retained."
+}

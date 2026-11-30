@@ -9,8 +9,8 @@
     "etch",
     "tsv_process_sequence"
   ],
-  "last_completed_date": "2026-11-29",
-  "next_topic": "pecvd",
+  "last_completed_date": "2026-11-30",
+  "next_topic": "etch",
   "experiments": [
     {
       "id": "2026-11-16-rf-capacitor-step",
@@ -110,6 +110,17 @@
       "finished_at_utc": "2026-11-29T11:00:35.649135+00:00",
       "plan_sha256": "a9c23415501697186c806798e925de5255599e8c1d0fdeadbe51e39674c72224",
       "changed_parameter": "Release-mask X width 64 to 32 nm; fixed 14 s, 2 nm/s, selectivity 100, upstream stack and 4 nm material grid"
+    },
+    {
+      "id": "2026-11-30-pecvd-ion-assistance",
+      "date": "2026-11-30",
+      "topic": "pecvd",
+      "status": "completed",
+      "path": "2026-11-30-pecvd-ion-assistance/",
+      "execution_id": "f5fbe994ba03406781b55babbb694d97",
+      "finished_at_utc": "2026-11-30T11:03:12.232935+00:00",
+      "plan_sha256": "e6c9accc622952bee0efa670ad38c56f011aee82d1da5c471ea695927ef98fc6",
+      "changed_parameter": "Ion-assisted growth coefficient 0.3 to 0.6 nm/s; fixed radical coefficient 0.8 nm/s, 20 s, 20 nm grid, seed 42 and RF coupling off"
     }
   ]
 }
