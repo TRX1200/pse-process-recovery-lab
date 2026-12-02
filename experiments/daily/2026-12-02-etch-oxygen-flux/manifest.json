@@ -1,0 +1,401 @@
+{
+  "schema_version": 1,
+  "label": "Personal learning simulation; agent executed; not equipment or wafer data",
+  "experiment_id": "1febf9e1a8204e66bf1108f59cebeeab",
+  "id_kind": "Generated experiment ID; direct engine call, not server job ID",
+  "scheduled_at_kst": "2026-12-02T20:00:00+09:00",
+  "heartbeat_at_utc": "2026-12-02T10:59:15.707Z",
+  "started_at_utc": "2026-12-02T11:01:17.593382+00:00",
+  "finished_at_utc": "2026-12-02T11:02:21.332380+00:00",
+  "prepared_at_utc": "2026-12-02T11:01:09.087870+00:00",
+  "packaged_at_utc": "2026-12-02T11:04:38.022097+00:00",
+  "source": {
+    "local_git_head": "e285f328500c5bafcacad4a200cb6dc1b37256f9",
+    "remote_main_before": "3131c27a8cc20e1f36cab293626821bd4d44c97f",
+    "source_sha256": {
+      "native_lab/__init__.py": "5c806f1d84e7b51cf2d29236e10ca26f5b2c5fbdeb0a753fb8186b5619e4670e",
+      "native_lab/engine.py": "26c759e045bc4ad493a9f354d6ffbdd3748bb3b544ba78e7a2ed7e097fdb08b2",
+      "native_lab/geometry.py": "37dc441f3fb01ab14cc8269680e583c4996b72622590aae3754f911dca168355",
+      "native_lab/profiles.py": "46ba582df52eb1be461967b9d337dc07ea7b8e4a730465acea2cf86343fb80f4",
+      "native_lab/schema.py": "0d4629213c79c6c6ec864ac71e8af47dcf291d74b08348e190ea3a3f72d8cc40",
+      "rf_lab/__init__.py": "7e0d112be31bdb3657bbb6500b6a684f0bba438199b129cd53d6f5dd3ffc33c9",
+      "rf_lab/coupled.py": "0c2c6e34d7ef1d0d049df945585b7ec8c087d242c8e14ce7df755eda5396c656",
+      "rf_lab/model.py": "cbaa7ff772eb444d7265ef98467f7a694a6cad07bf3e5146e1dce3dff0db79bd",
+      "sim_app/__init__.py": "cb515026bd72c6c69750254861f4dd3ef70724928957ea47ebbe9ce7608b7c45",
+      "sim_app/models/__init__.py": "af0e23181ab6bc8c4530efa41c4bdb67c62b6afa8a7044411b0de226ad0c5a74",
+      "sim_app/models/etch.py": "23688d95be31e510f22914d549c10f5c37b86f629cc83af25e3acc1ca0cbfa3d",
+      "studio_lab/__init__.py": "0aca986e3b3e1feb0e174eed2b0f9397a41e304ad8ca8607338c90101be78781",
+      "studio_lab/engine.py": "239264ba5b88a982329b24383dca726b95f718987f610ae49b8334cdc48c99b1",
+      "studio_lab/schema.py": "e09c64e5cd2fbf732aaa6d99f9e43124d5fa764ce4f29bcb098724f976410c00"
+    },
+    "unchanged_from_local_source_after_execution": true,
+    "reproduction_authority": "Included source_snapshot; not remote Git SHA alone"
+  },
+  "commands": {
+    "actual_run": ".venv/Scripts/python.exe exports/daily/2026-12-02-etch-oxygen-flux/run_experiment.py",
+    "replay": "python run_experiment.py --out replay",
+    "plot": "python plot_results.py --data-dir replay"
+  },
+  "execution": {
+    "execution_id": "1febf9e1a8204e66bf1108f59cebeeab",
+    "id_kind": "Generated experiment ID; direct engine call, not server job ID",
+    "started_at_utc": "2026-12-02T11:01:17.593382+00:00",
+    "scheduled_at_kst": "2026-12-02T20:00:00+09:00",
+    "plan_sha256": "2c33d3ba018ae6fcf3d85b1bce603824f2a5fae57c78d5231644809790bfcc29",
+    "historical_results_reused": false,
+    "versions": {
+      "ViennaPS": "4.6.2",
+      "ViennaLS": "5.8.5",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "python": "3.12.2",
+      "platform": "Windows-11-10.0.22631-SP0"
+    },
+    "runs": {
+      "A": {
+        "started_at_utc": "2026-12-02T11:01:17.643934+00:00",
+        "finished_at_utc": "2026-12-02T11:01:38.987834+00:00",
+        "run_hash": "79f0247435d26640d573135eb7ccc342e29f410dff5d55ad115fc2f870ef9b4e",
+        "elapsed_s": 21.244830699986778,
+        "frames": 5,
+        "raw_sha256": "e8b22ddd87e35e99ccc0a9b647768b9b0805829cd8c704ff19fafe3467f49ecd"
+      },
+      "B": {
+        "started_at_utc": "2026-12-02T11:01:38.992834+00:00",
+        "finished_at_utc": "2026-12-02T11:02:00.038362+00:00",
+        "run_hash": "eea5c7b0d0c99a7920ed82427f59102bf7c952e6506811c74158045712b75081",
+        "elapsed_s": 20.97710850002477,
+        "frames": 5,
+        "raw_sha256": "c87f1d8da05cd8bafc2ed7a0afe09039ace6304569dfd42c56960b6e81a45eb4"
+      },
+      "A_replay": {
+        "started_at_utc": "2026-12-02T11:02:00.043363+00:00",
+        "finished_at_utc": "2026-12-02T11:02:21.167130+00:00",
+        "run_hash": "79f0247435d26640d573135eb7ccc342e29f410dff5d55ad115fc2f870ef9b4e",
+        "elapsed_s": 21.057819599984214,
+        "frames": 5,
+        "raw_sha256": "14b2081e81cf1e131e39b39b83ae0e8cf92dc114aae6911f73a3c6e57970e402"
+      },
+      "zero_time": {
+        "started_at_utc": "2026-12-02T11:02:21.175131+00:00",
+        "finished_at_utc": "2026-12-02T11:02:21.285380+00:00",
+        "run_hash": "e74ec5e90e19a75399cb8c6638662a116f798fa9bb9ad4749e4e9b5986dfd84b",
+        "elapsed_s": 0.037556499999482185,
+        "frames": 5,
+        "raw_sha256": "f2c62c91e504cb25fa8bc4f5fb92dcf58c195e4b24f545f31acc87d97dd3869f"
+      }
+    },
+    "state": "COMPLETE",
+    "finished_at_utc": "2026-12-02T11:02:21.332380+00:00"
+  },
+  "numerics": {
+    "grid_nm": 20,
+    "seed": 42,
+    "seed_rule": "42 + process frame index",
+    "rays_per_point": 100,
+    "output_interval_s": 1,
+    "threads": 1,
+    "internal_time_step": "adaptive CFL ratio 0.4999; individual internal steps not exported",
+    "boundaries": "reflective x/y, infinite z",
+    "coordinates": "x,y horizontal; z up; nm, s",
+    "ion_energy_sigma_ev": 10,
+    "coverage_tolerance": 0.0001,
+    "coverage_max_iterations": 30
+  },
+  "validation": {
+    "only_oxygen_flux_changed": "PASS",
+    "exact_frame_replay": "PASS",
+    "identical_initial_geometry": "PASS",
+    "zero_time_stationary": "PASS",
+    "known_plane_probe": "PASS",
+    "finite_arrays_sections_and_probes": "PASS",
+    "triangle_indices_in_bounds": "PASS",
+    "output_timebase": "PASS",
+    "incident_flux_unit_conversion": "PASS",
+    "snapshot_hashes_unchanged": "PASS",
+    "physical_calibration": "NOT_RUN",
+    "mesh_convergence": "NOT_RUN",
+    "seed_ensemble": "NOT_RUN",
+    "chamber_chemistry_validation": "NOT_RUN",
+    "coverage_solver_residual_history": "NOT_EXPORTED",
+    "electrical_device_validation": "NOT_RUN"
+  },
+  "unit_tests": {
+    "command": [
+      "D:\\GitHub-Portfolio\\pse-process-recovery-lab\\.venv\\Scripts\\python.exe",
+      "-m",
+      "unittest",
+      "studio_lab.tests.test_studio.SchemaTests.test_vertical_probe_triangle_plane",
+      "studio_lab.tests.test_studio.SchemaTests.test_flux_units_and_manual_values_preserved"
+    ],
+    "started_at_utc": "2026-12-02T11:01:45.730309+00:00",
+    "finished_at_utc": "2026-12-02T11:01:46.975156+00:00",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.005s\n\nOK\n",
+    "status": "PASS",
+    "source": "Fresh subprocess execution on 2026-12-02; not a reused test result"
+  },
+  "historical_results_reused": false,
+  "optimization_performed": false,
+  "figure_review": {
+    "visual_review": "PASS",
+    "reviewed_at_utc": "2026-12-02T11:04:37.903078+00:00",
+    "method": "All three PNGs opened via view_image; figures 02 and 03 reopened after explicit flux units were added",
+    "observed": "Legible labels and units, no observed clipping, A/B redundant line and marker encoding, shared temporal Y limits and 3D height scales, all native triangles retained",
+    "limits": "Screen review, not accessibility certification or physical model validation; 3D occlusion disclosed; numerical data provided",
+    "files": [
+      {
+        "file": "01_surface_sections.png",
+        "pixels": [
+          2160,
+          1044
+        ],
+        "dpi": [
+          180.00979999999998,
+          180.00979999999998
+        ],
+        "mode": "RGBA",
+        "opaque": true,
+        "sha256": "defbac529f321c465a99b1615ef2e7c798459b381b5c337418f70069f6cc2908"
+      },
+      {
+        "file": "02_probe_time_series.png",
+        "pixels": [
+          2160,
+          1044
+        ],
+        "dpi": [
+          180.00979999999998,
+          180.00979999999998
+        ],
+        "mode": "RGBA",
+        "opaque": true,
+        "sha256": "537f50f22d1175bf1a26b302fd197840f2a5a07f8918526f68fcf52013d6e5da"
+      },
+      {
+        "file": "03_native_surfaces.png",
+        "pixels": [
+          2160,
+          1080
+        ],
+        "dpi": [
+          180.00979999999998,
+          180.00979999999998
+        ],
+        "mode": "RGBA",
+        "opaque": true,
+        "sha256": "79369a393d477c72ff044b4778b6ff750aeab3b5837c9b9c709469048471cb71"
+      }
+    ]
+  },
+  "publication_status": "PREPARED; remote publication receipt stored separately after verification",
+  "omitted_native_files": {
+    "native_outputs/A/final_levelset_layer0.lvst": {
+      "bytes": 15665,
+      "sha256": "5ec8613b7f3c6d322d11d07a6bc3299f0190f07aa910c582734b17f45cb3f1c8"
+    },
+    "native_outputs/A/final_levelset_layer1.lvst": {
+      "bytes": 57294,
+      "sha256": "4189a613e463c38b42b90bf1cb411ca505866e44f79405d455e47d73f4cb1615"
+    },
+    "native_outputs/A/final_surface.vtp": {
+      "bytes": 45067,
+      "sha256": "80a027e82bb051c8c9904829bf81f74fe4bdd9976d556657e173fa110736f5d0"
+    },
+    "native_outputs/A_replay/final_levelset_layer0.lvst": {
+      "bytes": 15665,
+      "sha256": "5ec8613b7f3c6d322d11d07a6bc3299f0190f07aa910c582734b17f45cb3f1c8"
+    },
+    "native_outputs/A_replay/final_levelset_layer1.lvst": {
+      "bytes": 57294,
+      "sha256": "4189a613e463c38b42b90bf1cb411ca505866e44f79405d455e47d73f4cb1615"
+    },
+    "native_outputs/A_replay/final_surface.vtp": {
+      "bytes": 45067,
+      "sha256": "80a027e82bb051c8c9904829bf81f74fe4bdd9976d556657e173fa110736f5d0"
+    },
+    "native_outputs/B/final_levelset_layer0.lvst": {
+      "bytes": 15665,
+      "sha256": "58cfc5486fad133d19c29df5b091204ec1ca9e9ac633bc3a4fe9626f074493f5"
+    },
+    "native_outputs/B/final_levelset_layer1.lvst": {
+      "bytes": 54270,
+      "sha256": "6e8d2d8a85e01244aace1e8d5b9279ec990f410bf0aca62e84d65a24274dda73"
+    },
+    "native_outputs/B/final_surface.vtp": {
+      "bytes": 42615,
+      "sha256": "511f727b7c2ac9ed541676eede353a3cab35bcc1a7ce0d1a861831b15b88e446"
+    },
+    "native_outputs/zero_time/final_levelset_layer0.lvst": {
+      "bytes": 15665,
+      "sha256": "b0d28ba35767896ac7ef541734eae6ebb633b0aded552e24e260c6e9ea3f102f"
+    },
+    "native_outputs/zero_time/final_levelset_layer1.lvst": {
+      "bytes": 12599,
+      "sha256": "6ff8931df2b137684bd19c62b58760469688a0ffaaa3b35d625cd098f93eb8c0"
+    },
+    "native_outputs/zero_time/final_surface.vtp": {
+      "bytes": 22071,
+      "sha256": "91c0f68c53504b62d3fc4f585664f38f0a327a4b29c0ee760bead7d16cf3a775"
+    }
+  },
+  "files": {
+    "data/A.json.gz": {
+      "bytes": 103956,
+      "sha256": "e8b22ddd87e35e99ccc0a9b647768b9b0805829cd8c704ff19fafe3467f49ecd"
+    },
+    "data/A_replay.json.gz": {
+      "bytes": 103955,
+      "sha256": "14b2081e81cf1e131e39b39b83ae0e8cf92dc114aae6911f73a3c6e57970e402"
+    },
+    "data/B.json.gz": {
+      "bytes": 102969,
+      "sha256": "c87f1d8da05cd8bafc2ed7a0afe09039ace6304569dfd42c56960b6e81a45eb4"
+    },
+    "data/sections.csv": {
+      "bytes": 19281,
+      "sha256": "3d498ddff0efbc345efbfdddb608321e390b0e0b4bdbae61f93b17e4649ddeb5"
+    },
+    "data/summary.csv": {
+      "bytes": 514,
+      "sha256": "df2b77c7d060ef994a1464ad300e82494376cb6ba5153277b797b80545224b11"
+    },
+    "data/summary.json": {
+      "bytes": 1452,
+      "sha256": "c5ecb8b5caf0b8ae5ee9d50bfa3c5aafb7f076d153d5b3cc70395080e8dbf88b"
+    },
+    "data/time_series.csv": {
+      "bytes": 1662,
+      "sha256": "417900c86519c5bb534390c6efef272d5e820a4d7a76bfd700746865e360d954"
+    },
+    "data/unit_test_record.json": {
+      "bytes": 689,
+      "sha256": "2fcc8639069881f8bbaf2f515468121b276e6fff247481be7c462f02dc96b10d"
+    },
+    "data/validation.json": {
+      "bytes": 636,
+      "sha256": "0a38cf05eb7a47d84e33f705c676c3dafdf0743c0d99e58157e9989319533461"
+    },
+    "data/zero_time.json.gz": {
+      "bytes": 87834,
+      "sha256": "f2c62c91e504cb25fa8bc4f5fb92dcf58c195e4b24f545f31acc87d97dd3869f"
+    },
+    "execution.json": {
+      "bytes": 2192,
+      "sha256": "81931451d7eac6c78b87f882e08ce342fb68702171e7187da5d5983c44486ecf"
+    },
+    "figures/01_surface_sections.png": {
+      "bytes": 178768,
+      "sha256": "defbac529f321c465a99b1615ef2e7c798459b381b5c337418f70069f6cc2908"
+    },
+    "figures/02_probe_time_series.png": {
+      "bytes": 179327,
+      "sha256": "537f50f22d1175bf1a26b302fd197840f2a5a07f8918526f68fcf52013d6e5da"
+    },
+    "figures/03_native_surfaces.png": {
+      "bytes": 477966,
+      "sha256": "79369a393d477c72ff044b4778b6ff750aeab3b5837c9b9c709469048471cb71"
+    },
+    "figures/figure_metadata.json": {
+      "bytes": 1703,
+      "sha256": "0a4670e6cae6bdb307e2d637b42cd7ce8f8a7fb9d6531c12e31a79d178198787"
+    },
+    "figures/image_audit.json": {
+      "bytes": 1534,
+      "sha256": "d1e0bc3e8ad1e9f325f2147070596db3209eb43a6c1d7923a389a3dade0abbb1"
+    },
+    "inputs/A.json": {
+      "bytes": 1127,
+      "sha256": "74ee374f902b1f8f44d909ff3fcb6c7f1947c428aa3901816c1f5fd024fb8c72"
+    },
+    "inputs/A_replay.json": {
+      "bytes": 1127,
+      "sha256": "74ee374f902b1f8f44d909ff3fcb6c7f1947c428aa3901816c1f5fd024fb8c72"
+    },
+    "inputs/B.json": {
+      "bytes": 1128,
+      "sha256": "612edd03fb94e1c02fcb60dd713224c0d170914e6a2b0e706ce71aa40789dda1"
+    },
+    "inputs/zero_time.json": {
+      "bytes": 1127,
+      "sha256": "1ef3e0d5cecbe060a01f86103ad11a5300d8e7c7bf61d4208917a583165ea82a"
+    },
+    "plan.json": {
+      "bytes": 9742,
+      "sha256": "2c33d3ba018ae6fcf3d85b1bce603824f2a5fae57c78d5231644809790bfcc29"
+    },
+    "plot_results.py": {
+      "bytes": 8122,
+      "sha256": "43b922b4ddcade5590ad833a420b372fbee66fc7f77728e5ade03ac1473a8b85"
+    },
+    "README.md": {
+      "bytes": 7996,
+      "sha256": "000db74cb3c148d4631d493c62b2fec21b13de89cf43eec0238068d2f7c64a1f"
+    },
+    "requirements.txt": {
+      "bytes": 63,
+      "sha256": "d280c673a87456980534fdb6521326f58158c665e7b7ee753c0209ea706dd403"
+    },
+    "run_experiment.py": {
+      "bytes": 7322,
+      "sha256": "d412fdb0b2654c408acfa5fba895b9ffabce4c9e26ffbfc5a95ff6585ea2c677"
+    },
+    "source_snapshot/native_lab/__init__.py": {
+      "bytes": 83,
+      "sha256": "5c806f1d84e7b51cf2d29236e10ca26f5b2c5fbdeb0a753fb8186b5619e4670e"
+    },
+    "source_snapshot/native_lab/engine.py": {
+      "bytes": 13018,
+      "sha256": "26c759e045bc4ad493a9f354d6ffbdd3748bb3b544ba78e7a2ed7e097fdb08b2"
+    },
+    "source_snapshot/native_lab/geometry.py": {
+      "bytes": 3756,
+      "sha256": "37dc441f3fb01ab14cc8269680e583c4996b72622590aae3754f911dca168355"
+    },
+    "source_snapshot/native_lab/profiles.py": {
+      "bytes": 2870,
+      "sha256": "46ba582df52eb1be461967b9d337dc07ea7b8e4a730465acea2cf86343fb80f4"
+    },
+    "source_snapshot/native_lab/schema.py": {
+      "bytes": 9641,
+      "sha256": "0d4629213c79c6c6ec864ac71e8af47dcf291d74b08348e190ea3a3f72d8cc40"
+    },
+    "source_snapshot/rf_lab/__init__.py": {
+      "bytes": 96,
+      "sha256": "7e0d112be31bdb3657bbb6500b6a684f0bba438199b129cd53d6f5dd3ffc33c9"
+    },
+    "source_snapshot/rf_lab/coupled.py": {
+      "bytes": 9223,
+      "sha256": "0c2c6e34d7ef1d0d049df945585b7ec8c087d242c8e14ce7df755eda5396c656"
+    },
+    "source_snapshot/rf_lab/model.py": {
+      "bytes": 10964,
+      "sha256": "cbaa7ff772eb444d7265ef98467f7a694a6cad07bf3e5146e1dce3dff0db79bd"
+    },
+    "source_snapshot/sim_app/__init__.py": {
+      "bytes": 71,
+      "sha256": "cb515026bd72c6c69750254861f4dd3ef70724928957ea47ebbe9ce7608b7c45"
+    },
+    "source_snapshot/sim_app/models/__init__.py": {
+      "bytes": 68,
+      "sha256": "af0e23181ab6bc8c4530efa41c4bdb67c62b6afa8a7044411b0de226ad0c5a74"
+    },
+    "source_snapshot/sim_app/models/etch.py": {
+      "bytes": 25750,
+      "sha256": "23688d95be31e510f22914d549c10f5c37b86f629cc83af25e3acc1ca0cbfa3d"
+    },
+    "source_snapshot/studio_lab/__init__.py": {
+      "bytes": 111,
+      "sha256": "0aca986e3b3e1feb0e174eed2b0f9397a41e304ad8ca8607338c90101be78781"
+    },
+    "source_snapshot/studio_lab/engine.py": {
+      "bytes": 11103,
+      "sha256": "239264ba5b88a982329b24383dca726b95f718987f610ae49b8334cdc48c99b1"
+    },
+    "source_snapshot/studio_lab/schema.py": {
+      "bytes": 6382,
+      "sha256": "e09c64e5cd2fbf732aaa6d99f9e43124d5fa764ce4f29bcb098724f976410c00"
+    }
+  }
+}

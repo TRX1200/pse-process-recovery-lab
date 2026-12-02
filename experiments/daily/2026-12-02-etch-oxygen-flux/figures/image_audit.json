@@ -1,0 +1,51 @@
+{
+  "visual_review": "PASS",
+  "reviewed_at_utc": "2026-12-02T11:04:37.903078+00:00",
+  "method": "All three PNGs opened via view_image; figures 02 and 03 reopened after explicit flux units were added",
+  "observed": "Legible labels and units, no observed clipping, A/B redundant line and marker encoding, shared temporal Y limits and 3D height scales, all native triangles retained",
+  "limits": "Screen review, not accessibility certification or physical model validation; 3D occlusion disclosed; numerical data provided",
+  "files": [
+    {
+      "file": "01_surface_sections.png",
+      "pixels": [
+        2160,
+        1044
+      ],
+      "dpi": [
+        180.00979999999998,
+        180.00979999999998
+      ],
+      "mode": "RGBA",
+      "opaque": true,
+      "sha256": "defbac529f321c465a99b1615ef2e7c798459b381b5c337418f70069f6cc2908"
+    },
+    {
+      "file": "02_probe_time_series.png",
+      "pixels": [
+        2160,
+        1044
+      ],
+      "dpi": [
+        180.00979999999998,
+        180.00979999999998
+      ],
+      "mode": "RGBA",
+      "opaque": true,
+      "sha256": "537f50f22d1175bf1a26b302fd197840f2a5a07f8918526f68fcf52013d6e5da"
+    },
+    {
+      "file": "03_native_surfaces.png",
+      "pixels": [
+        2160,
+        1080
+      ],
+      "dpi": [
+        180.00979999999998,
+        180.00979999999998
+      ],
+      "mode": "RGBA",
+      "opaque": true,
+      "sha256": "79369a393d477c72ff044b4778b6ff750aeab3b5837c9b9c709469048471cb71"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "command": [
+    "D:\\GitHub-Portfolio\\pse-process-recovery-lab\\.venv\\Scripts\\python.exe",
+    "-m",
+    "unittest",
+    "studio_lab.tests.test_studio.SchemaTests.test_vertical_probe_triangle_plane",
+    "studio_lab.tests.test_studio.SchemaTests.test_flux_units_and_manual_values_preserved"
+  ],
+  "started_at_utc": "2026-12-02T11:01:45.730309+00:00",
+  "finished_at_utc": "2026-12-02T11:01:46.975156+00:00",
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.005s\n\nOK\n",
+  "status": "PASS",
+  "source": "Fresh subprocess execution on 2026-12-02; not a reused test result"
+}

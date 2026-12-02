@@ -9,8 +9,8 @@
     "etch",
     "tsv_process_sequence"
   ],
-  "last_completed_date": "2026-11-30",
-  "next_topic": "etch",
+  "last_completed_date": "2026-12-02",
+  "next_topic": "tsv_process_sequence",
   "experiments": [
     {
       "id": "2026-11-16-rf-capacitor-step",
@@ -121,6 +121,17 @@
       "finished_at_utc": "2026-11-30T11:03:12.232935+00:00",
       "plan_sha256": "e6c9accc622952bee0efa670ad38c56f011aee82d1da5c471ea695927ef98fc6",
       "changed_parameter": "Ion-assisted growth coefficient 0.3 to 0.6 nm/s; fixed radical coefficient 0.8 nm/s, 20 s, 20 nm grid, seed 42 and RF coupling off"
+    },
+    {
+      "id": "2026-12-02-etch-oxygen-flux",
+      "date": "2026-12-02",
+      "topic": "etch",
+      "status": "completed",
+      "path": "2026-12-02-etch-oxygen-flux/",
+      "execution_id": "1febf9e1a8204e66bf1108f59cebeeab",
+      "finished_at_utc": "2026-12-02T11:02:21.332380+00:00",
+      "plan_sha256": "2c33d3ba018ae6fcf3d85b1bce603824f2a5fae57c78d5231644809790bfcc29",
+      "changed_parameter": "O passivation flux 80 to 160 x 1e15 cm^-2 s^-1; fixed 100 eV, 4 s, ion/F flux, 20 nm grid and seed 42"
     }
   ]
 }
