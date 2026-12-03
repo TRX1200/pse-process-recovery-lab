@@ -9,8 +9,8 @@
     "etch",
     "tsv_process_sequence"
   ],
-  "last_completed_date": "2026-12-02",
-  "next_topic": "tsv_process_sequence",
+  "last_completed_date": "2026-12-03",
+  "next_topic": "rf_impedance_matching",
   "experiments": [
     {
       "id": "2026-11-16-rf-capacitor-step",
@@ -132,6 +132,17 @@
       "finished_at_utc": "2026-12-02T11:02:21.332380+00:00",
       "plan_sha256": "2c33d3ba018ae6fcf3d85b1bce603824f2a5fae57c78d5231644809790bfcc29",
       "changed_parameter": "O passivation flux 80 to 160 x 1e15 cm^-2 s^-1; fixed 100 eV, 4 s, ion/F flux, 20 nm grid and seed 42"
+    },
+    {
+      "id": "2026-12-03-tsv-bond-gap",
+      "date": "2026-12-03",
+      "topic": "tsv_process_sequence",
+      "status": "completed",
+      "path": "2026-12-03-tsv-bond-gap/",
+      "execution_id": "f429d29356b341f2a97344ab649d9787",
+      "finished_at_utc": "2026-12-03T11:00:19.372784+00:00",
+      "plan_sha256": "03c12dce2f4a30d8f78f8954e38ab8b3b813a4740656b77018b94359cf0961c6",
+      "changed_parameter": "Bond-layer thickness 4 to 10 um; fixed zero XY offset, material grid and Cu resistivity"
     }
   ]
 }

@@ -1,0 +1,42 @@
+{
+  "execution_id": "f429d29356b341f2a97344ab649d9787",
+  "server_job_id": null,
+  "id_kind": "Generated experiment ID; direct engine calls, not a server job ID",
+  "started_at_utc": "2026-12-03T11:00:19.047953+00:00",
+  "scheduled_at_kst": "2026-12-03T20:00:00+09:00",
+  "plan_sha256": "03c12dce2f4a30d8f78f8954e38ab8b3b813a4740656b77018b94359cf0961c6",
+  "versions": {
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "python": "3.12.2"
+  },
+  "historical_results_reused": false,
+  "runs": {
+    "A": {
+      "started_at_utc": "2026-12-03T11:00:19.049034+00:00",
+      "finished_at_utc": "2026-12-03T11:00:19.121388+00:00",
+      "run_hash": "bfc07689e90d7e2c42838652281c75a9c50070497c2859f9aa055152e4cd59f8",
+      "frames": 11,
+      "raw_sha256": "0ad5463f46843c32b8a925c3cc448bc2a0351c94317ae7314a3e8c893d5f98d3",
+      "replay": {
+        "started_at_utc": "2026-12-03T11:00:19.126585+00:00",
+        "finished_at_utc": "2026-12-03T11:00:19.174806+00:00",
+        "exact_full_result_match": true
+      }
+    },
+    "B": {
+      "started_at_utc": "2026-12-03T11:00:19.174806+00:00",
+      "finished_at_utc": "2026-12-03T11:00:19.247823+00:00",
+      "run_hash": "884154c1beb2591af8dbd79597155839ba0a466158421d94922b41a8c0dd7f19",
+      "frames": 11,
+      "raw_sha256": "416a5aa1314d0f7821d609a14fa2a48d3f3834fbcac5b71cf88841de145a9328",
+      "replay": {
+        "started_at_utc": "2026-12-03T11:00:19.250822+00:00",
+        "finished_at_utc": "2026-12-03T11:00:19.298856+00:00",
+        "exact_full_result_match": true
+      }
+    }
+  },
+  "state": "COMPLETE",
+  "finished_at_utc": "2026-12-03T11:00:19.372784+00:00"
+}
