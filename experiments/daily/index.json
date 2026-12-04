@@ -9,8 +9,8 @@
     "etch",
     "tsv_process_sequence"
   ],
-  "last_completed_date": "2026-12-03",
-  "next_topic": "rf_impedance_matching",
+  "last_completed_date": "2026-12-04",
+  "next_topic": "ate_si_pi",
   "experiments": [
     {
       "id": "2026-11-16-rf-capacitor-step",
@@ -143,6 +143,17 @@
       "finished_at_utc": "2026-12-03T11:00:19.372784+00:00",
       "plan_sha256": "03c12dce2f4a30d8f78f8954e38ab8b3b813a4740656b77018b94359cf0961c6",
       "changed_parameter": "Bond-layer thickness 4 to 10 um; fixed zero XY offset, material grid and Cu resistivity"
+    },
+    {
+      "id": "2026-12-04-rf-collision-frequency",
+      "date": "2026-12-04",
+      "topic": "rf_impedance_matching",
+      "status": "completed",
+      "path": "2026-12-04-rf-collision-frequency/",
+      "execution_id": "26e06c6cad6c4cebb36284cf7182b3a0",
+      "finished_at_utc": "2026-12-04T11:00:59.167700+00:00",
+      "plan_sha256": "8fa06dc48732af16f28c0241745a8821ccc6ab2abb0bd12f7a87300d1019763b",
+      "changed_parameter": "Effective electron collision frequency 2e8 to 4e8 s^-1; fixed matching C/L, density and 13.56 MHz operating point"
     }
   ]
 }

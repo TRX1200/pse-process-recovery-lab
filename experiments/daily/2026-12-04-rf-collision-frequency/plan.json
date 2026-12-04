@@ -1,0 +1,115 @@
+{
+  "id": "2026-12-04-rf-collision-frequency",
+  "date_kst": "2026-12-04",
+  "topic": "rf_impedance_matching",
+  "label": "Personal learning simulation; AI agent executed; prescribed equivalent load; no measured plasma or equipment data",
+  "scheduled_at_kst": "2026-12-04T20:00:00+09:00",
+  "heartbeat_at_utc": "2026-12-04T10:59:31.999Z",
+  "prepared_at_utc": "2026-12-04T11:00:58.388655+00:00",
+  "question": "At fixed RF frequency, matching components and density, how does increasing effective electron collision frequency redistribute the incident power?",
+  "hypothesis": "At fixed electron density, geometry and sheath, R_b follows nu while L_b and C_sh are fixed. Reflected and absorbed powers also depend on network impedance and branch current; neither power is assumed to double.",
+  "changed_parameter": "collision_1e8_s",
+  "values_per_s": {
+    "A": 200000000.0,
+    "B": 400000000.0
+  },
+  "cases": {
+    "A": {
+      "frequency_mhz": 13.56,
+      "forward_w": 300.0,
+      "cp_pf": 500.0,
+      "cs_pf": 120.0,
+      "coil_uh": 2.0,
+      "coil_q": 100.0,
+      "capacitor_q": 1000.0,
+      "density_1e15_m3": 20.0,
+      "collision_1e8_s": 2.0,
+      "bulk_mm": 30.0,
+      "area_cm2": 200.0,
+      "sheath_total_mm": 1.0,
+      "cable_m": 0.5,
+      "velocity_factor": 0.7,
+      "density_ratio": 0.5,
+      "voltage_limit_v": 1000.0,
+      "current_limit_a": 10.0
+    },
+    "B": {
+      "frequency_mhz": 13.56,
+      "forward_w": 300.0,
+      "cp_pf": 500.0,
+      "cs_pf": 120.0,
+      "coil_uh": 2.0,
+      "coil_q": 100.0,
+      "capacitor_q": 1000.0,
+      "density_1e15_m3": 20.0,
+      "collision_1e8_s": 4.0,
+      "bulk_mm": 30.0,
+      "area_cm2": 200.0,
+      "sheath_total_mm": 1.0,
+      "cable_m": 0.5,
+      "velocity_factor": 0.7,
+      "density_ratio": 0.5,
+      "voltage_limit_v": 1000.0,
+      "current_limit_a": 10.0
+    }
+  },
+  "primary_metrics_at_mhz": 13.56,
+  "primary_metrics": [
+    "bulk_r_ohm",
+    "z_load",
+    "z_generator",
+    "reflected_pct",
+    "reflected_w",
+    "bulk_w",
+    "coil_loss_w",
+    "capacitor_loss_w",
+    "coil_current_rms_a"
+  ],
+  "frequency_grid": {
+    "center_mhz": 13.56,
+    "offset_step_mhz": 0.05,
+    "offset_integer_min": -100,
+    "offset_integer_max": 100,
+    "count": 201,
+    "start_mhz": 8.56,
+    "stop_mhz": 18.56
+  },
+  "numerics": {
+    "spatial_grid": null,
+    "seed": null,
+    "randomness": "None; deterministic equivalent circuit",
+    "time_step": null,
+    "time_basis": "Independent steady-state phasor calculations",
+    "convention": "exp(+j omega t); RMS voltage and current; SI internal units",
+    "reference": "50 ohm generator plane and lossless 50 ohm feed",
+    "boundary": "Uniform prescribed R-L bulk and fixed two-sheath equivalent C"
+  },
+  "metric_definition": "Primary comparison at 13.56 MHz. Other samples only illustrate the predeclared band.",
+  "unused_schema_fields": [
+    "density_ratio",
+    "voltage_limit_v",
+    "current_limit_a"
+  ],
+  "auxiliary_checks": [
+    "Exact A/B frequency sweep replay",
+    "Zero and half forward power",
+    "Lossless feed invariance",
+    "R_b=nu L_b, fixed reactance, independent I_rms squared times R_b",
+    "RF unit tests"
+  ],
+  "prior_review": "Previous published RF experiments varied Cp and density. Nov 25 local-only experiment varied coil L. No previous standalone collision-frequency A/B found in daily exports.",
+  "historical_results_reused": false,
+  "optimization_performed": false,
+  "local_git_head": "e285f328500c5bafcacad4a200cb6dc1b37256f9",
+  "remote_main_before": "b3d46d13d412eae7993c114deae91c874b77ba3a",
+  "source_sha256": {
+    "rf_lab/__init__.py": "7e0d112be31bdb3657bbb6500b6a684f0bba438199b129cd53d6f5dd3ffc33c9",
+    "rf_lab/model.py": "cbaa7ff772eb444d7265ef98467f7a694a6cad07bf3e5146e1dce3dff0db79bd"
+  },
+  "source_authority": "Included exact copies of the local model modules used by the runner",
+  "versions": {
+    "numpy": "2.5.3",
+    "scipy": "1.18.1"
+  },
+  "run_command": ".venv/Scripts/python.exe exports/daily/2026-12-04-rf-collision-frequency/run_experiment.py"
+}

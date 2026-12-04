@@ -1,0 +1,299 @@
+{
+  "schema_version": 1,
+  "label": "Personal learning simulation; AI agent executed; prescribed equivalent load; no measured plasma or equipment data",
+  "experiment_id": "26e06c6cad6c4cebb36284cf7182b3a0",
+  "id_kind": "Generated experiment ID; direct point() calls, not a server job ID",
+  "scheduled_at_kst": "2026-12-04T20:00:00+09:00",
+  "heartbeat_at_utc": "2026-12-04T10:59:31.999Z",
+  "prepared_at_utc": "2026-12-04T11:00:58.388655+00:00",
+  "started_at_utc": "2026-12-04T11:00:59.062338+00:00",
+  "finished_at_utc": "2026-12-04T11:00:59.167700+00:00",
+  "packaged_at_utc": "2026-12-04T11:03:12.771747+00:00",
+  "execution": {
+    "execution_id": "26e06c6cad6c4cebb36284cf7182b3a0",
+    "server_job_id": null,
+    "id_kind": "Generated experiment ID; direct point() calls, not a server job ID",
+    "scheduled_at_kst": "2026-12-04T20:00:00+09:00",
+    "started_at_utc": "2026-12-04T11:00:59.062338+00:00",
+    "plan_sha256": "8fa06dc48732af16f28c0241745a8821ccc6ab2abb0bd12f7a87300d1019763b",
+    "versions": {
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "python": "3.12.2"
+    },
+    "historical_results_reused": false,
+    "state": "COMPLETE",
+    "runs": {
+      "A": {
+        "started_at_utc": "2026-12-04T11:00:59.064339+00:00",
+        "finished_at_utc": "2026-12-04T11:00:59.105696+00:00",
+        "config_sha256": "b9e2fac4ac1f8c921baf5252e363c25a5035983a1a43b8e16b363f69fbe854d9",
+        "raw_sha256": "bd98dd70f0916fa6dbae5ae4d18a72930743ab9d6bbb2e49f89704e04bf5312a",
+        "frequency_points": 201,
+        "exact_replay": true
+      },
+      "B": {
+        "started_at_utc": "2026-12-04T11:00:59.111698+00:00",
+        "finished_at_utc": "2026-12-04T11:00:59.145698+00:00",
+        "config_sha256": "c982fefb476b551aaace35c5be057d845b83b56aaef34fe49b97c5553067eb3d",
+        "raw_sha256": "eff7d71aade3cbd9eccd96ebd658c8b3f65b0484b86d28e8329453f23ab5b342",
+        "frequency_points": 201,
+        "exact_replay": true
+      }
+    },
+    "finished_at_utc": "2026-12-04T11:00:59.167700+00:00"
+  },
+  "source": {
+    "git_head": "e285f328500c5bafcacad4a200cb6dc1b37256f9",
+    "remote_main_before": "b3d46d13d412eae7993c114deae91c874b77ba3a",
+    "sha256": {
+      "rf_lab/__init__.py": "7e0d112be31bdb3657bbb6500b6a684f0bba438199b129cd53d6f5dd3ffc33c9",
+      "rf_lab/model.py": "cbaa7ff772eb444d7265ef98467f7a694a6cad07bf3e5146e1dce3dff0db79bd"
+    },
+    "reproduction_authority": "Exact local module snapshot"
+  },
+  "commands": {
+    "run": ".venv/Scripts/python.exe exports/daily/2026-12-04-rf-collision-frequency/run_experiment.py",
+    "replay": "python run_experiment.py --out replay",
+    "plot": "python plot_results.py --data-dir replay",
+    "unit_tests": [
+      "python",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "rf_lab/tests",
+      "-p",
+      "test_model.py",
+      "-v"
+    ]
+  },
+  "numerics": {
+    "spatial_grid": null,
+    "seed": null,
+    "randomness": "None; deterministic equivalent circuit",
+    "time_step": null,
+    "time_basis": "Independent steady-state phasor calculations",
+    "convention": "exp(+j omega t); RMS voltage and current; SI internal units",
+    "reference": "50 ohm generator plane and lossless 50 ohm feed",
+    "boundary": "Uniform prescribed R-L bulk and fixed two-sheath equivalent C"
+  },
+  "frequency_grid": {
+    "center_mhz": 13.56,
+    "offset_step_mhz": 0.05,
+    "offset_integer_min": -100,
+    "offset_integer_max": 100,
+    "count": 201,
+    "start_mhz": 8.56,
+    "stop_mhz": 18.56
+  },
+  "validation": {
+    "only_collision_frequency_changed": "PASS",
+    "frequency_grid": "PASS",
+    "A_operating_point_in_band": "PASS",
+    "A_exact_replay": "PASS",
+    "A_finite_values": "PASS",
+    "A_passivity": "PASS",
+    "A_power_balance": "PASS",
+    "A_amplitude_power_conversion": "PASS",
+    "A_zero_power": "PASS",
+    "A_power_scaling": "PASS",
+    "A_lossless_line_invariance": "PASS",
+    "B_operating_point_in_band": "PASS",
+    "B_exact_replay": "PASS",
+    "B_finite_values": "PASS",
+    "B_passivity": "PASS",
+    "B_power_balance": "PASS",
+    "B_amplitude_power_conversion": "PASS",
+    "B_zero_power": "PASS",
+    "B_power_scaling": "PASS",
+    "B_lossless_line_invariance": "PASS",
+    "collision_scales_R_and_preserves_load_reactance": "PASS",
+    "A_bulk_R_si_units": "PASS",
+    "A_bulk_power_from_current": "PASS",
+    "B_bulk_R_si_units": "PASS",
+    "B_bulk_power_from_current": "PASS",
+    "snapshot_hashes_unchanged": "PASS",
+    "max_abs_power_residual_w": 2.09277040141842e-13,
+    "physical_calibration": "NOT_RUN",
+    "frequency_grid_refinement": "NOT_RUN",
+    "plasma_self_consistency": "NOT_MODELED",
+    "component_parasitics_and_temperature": "NOT_MODELED",
+    "process_outcome": "NOT_MODELED"
+  },
+  "unit_tests": {
+    "command": [
+      "python",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "rf_lab/tests",
+      "-p",
+      "test_model.py",
+      "-v"
+    ],
+    "started_at_utc": "2026-12-04T11:01:28.395163+00:00",
+    "finished_at_utc": "2026-12-04T11:01:29.424718+00:00",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "test_analytical_database_reconciles_latest_run (test_model.RFTests.test_analytical_database_reconciles_latest_run) ... ok\ntest_density_and_sheath_scaling (test_model.RFTests.test_density_and_sheath_scaling) ... ok\ntest_independent_nodal_solution (test_model.RFTests.test_independent_nodal_solution) ... ok\ntest_lossless_line_rotates_phase_only (test_model.RFTests.test_lossless_line_rotates_phase_only) ... ok\ntest_near_lossless_components_and_finite_q_loss (test_model.RFTests.test_near_lossless_components_and_finite_q_loss) ... ok\ntest_passivity_power_balance_over_seeded_inputs (test_model.RFTests.test_passivity_power_balance_over_seeded_inputs) ... ok\ntest_public_validation (test_model.RFTests.test_public_validation) ... ok\ntest_tuner_and_load_change_are_distinct (test_model.RFTests.test_tuner_and_load_change_are_distinct) ... ok\ntest_zero_power_and_fixed_load_scaling (test_model.RFTests.test_zero_power_and_fixed_load_scaling) ... ok\n\n----------------------------------------------------------------------\nRan 9 tests in 0.321s\n\nOK\n",
+    "status": "PASS"
+  },
+  "figures": {
+    "python": "3.12.14",
+    "numpy": "2.1.3",
+    "matplotlib": "3.11.0",
+    "files": [
+      {
+        "file": "01_frequency_response.png",
+        "pixels": [
+          2160,
+          1080
+        ],
+        "mode": "RGBA",
+        "dpi": [
+          180.00979999999998,
+          180.00979999999998
+        ],
+        "alpha_extrema": [
+          255,
+          255
+        ]
+      },
+      {
+        "file": "02_power_budget.png",
+        "pixels": [
+          2160,
+          1080
+        ],
+        "mode": "RGBA",
+        "dpi": [
+          180.00979999999998,
+          180.00979999999998
+        ],
+        "alpha_extrema": [
+          255,
+          255
+        ]
+      },
+      {
+        "file": "03_load_and_current.png",
+        "pixels": [
+          2160,
+          1080
+        ],
+        "mode": "RGBA",
+        "dpi": [
+          180.00979999999998,
+          180.00979999999998
+        ],
+        "alpha_extrema": [
+          255,
+          255
+        ]
+      }
+    ],
+    "transformations": "No smoothing, clipping, interpolation or added uncertainty; lines join computed frequency samples.",
+    "visual_review": "PASS",
+    "review_note": "Opened all three final plots. Checked labels, axes, markers, line styles, captions, and clipping. Reopened power budget after improving on-bar label contrast.",
+    "reviewed_sha256": {
+      "01_frequency_response.png": "05af0b15da72443ed3444aa7ff8162e98fac458a492bb725b1b9cc282c61c2c2",
+      "02_power_budget.png": "79b7f07bdc01f50024280c5b1819a3ad0c87c6c3883ba1d79b48a2a92ecf8d13",
+      "03_load_and_current.png": "a231ea6d221cd059f84ffbbfdd09b6c028890f51cdc5cd709cc7a24af0e9852a"
+    }
+  },
+  "historical_results_reused": false,
+  "optimization_performed": false,
+  "omitted_native_artifacts": [],
+  "files": {
+    "README.md": {
+      "bytes": 4701,
+      "sha256": "a77c762a46cdc3f7c85f6dfb55d2365ef74c29afe391252909c3d44d7a398c86"
+    },
+    "execution.json": {
+      "bytes": 1331,
+      "sha256": "cb3046c3e3fd0c036ef47624fca67ff899e029d17e1b2f0586b47f3e910fad6c"
+    },
+    "plan.json": {
+      "bytes": 4185,
+      "sha256": "8fa06dc48732af16f28c0241745a8821ccc6ab2abb0bd12f7a87300d1019763b"
+    },
+    "plot_results.py": {
+      "bytes": 5558,
+      "sha256": "fadd1145ceb7ba79f4280126eac97fcc04266fbb12c7ff5c807fa009ccaec94d"
+    },
+    "requirements.txt": {
+      "bytes": 29,
+      "sha256": "57e74730633249faccf68cf27f4ffd05df5bffb1245dee9b36acce5e4c48019f"
+    },
+    "run_experiment.py": {
+      "bytes": 7907,
+      "sha256": "faae75b61ebaa57f6949d19fc37edf61ba591caf7253b26c33831cea972a16d4"
+    },
+    "inputs/A.json": {
+      "bytes": 411,
+      "sha256": "c4b43674aaa8e0e717b8e4d0ec8bd748ee977b96f66af3d92643f5c38b6a4cd9"
+    },
+    "inputs/B.json": {
+      "bytes": 411,
+      "sha256": "4ad95d438795114116e5b4761f2570cb0d8b670a5b053f743f0a637a7e3b60b8"
+    },
+    "data/A.json.gz": {
+      "bytes": 61831,
+      "sha256": "bd98dd70f0916fa6dbae5ae4d18a72930743ab9d6bbb2e49f89704e04bf5312a"
+    },
+    "data/B.json.gz": {
+      "bytes": 61808,
+      "sha256": "eff7d71aade3cbd9eccd96ebd658c8b3f65b0484b86d28e8329453f23ab5b342"
+    },
+    "data/controls.json": {
+      "bytes": 8273,
+      "sha256": "4c38ee00a51ec955d5799375188cfd180a7c5e93ec83f22cfeeae74f23c25266"
+    },
+    "data/frequency_sweep.csv": {
+      "bytes": 256539,
+      "sha256": "b0d3ef1e57677bd525562b33ac46d10cb71976714500fb83a122c4c356c3601b"
+    },
+    "data/operating_points.csv": {
+      "bytes": 1808,
+      "sha256": "8f68385b1a7879a40007e2bae7958fedc4a594e4e3cd6b76e4c400b6f81c3b61"
+    },
+    "data/summary.json": {
+      "bytes": 3590,
+      "sha256": "1a7ac47dffd50417e50c14ed1828628920bf827f0bc03101f9881607cf5121e3"
+    },
+    "data/unit_test_record.json": {
+      "bytes": 1407,
+      "sha256": "b6393ae30cc37c8f9fcee4301ca2117f5b635b9d5f9a1f8a84d66851df317f23"
+    },
+    "data/validation.json": {
+      "bytes": 1158,
+      "sha256": "f6a41d4528328eaa2528351aeddd5193186e8c2b87ea928544a5e77c9bcb3b64"
+    },
+    "figures/01_frequency_response.png": {
+      "bytes": 178698,
+      "sha256": "05af0b15da72443ed3444aa7ff8162e98fac458a492bb725b1b9cc282c61c2c2"
+    },
+    "figures/02_power_budget.png": {
+      "bytes": 90565,
+      "sha256": "79b7f07bdc01f50024280c5b1819a3ad0c87c6c3883ba1d79b48a2a92ecf8d13"
+    },
+    "figures/03_load_and_current.png": {
+      "bytes": 120398,
+      "sha256": "a231ea6d221cd059f84ffbbfdd09b6c028890f51cdc5cd709cc7a24af0e9852a"
+    },
+    "figures/image_metadata.json": {
+      "bytes": 1065,
+      "sha256": "ed0dbba9208b59d77283e0d3c0ac48d7418619c4acc493df0f115edc69903226"
+    },
+    "source_snapshot/rf_lab/__init__.py": {
+      "bytes": 96,
+      "sha256": "7e0d112be31bdb3657bbb6500b6a684f0bba438199b129cd53d6f5dd3ffc33c9"
+    },
+    "source_snapshot/rf_lab/model.py": {
+      "bytes": 10964,
+      "sha256": "cbaa7ff772eb444d7265ef98467f7a694a6cad07bf3e5146e1dce3dff0db79bd"
+    }
+  }
+}
