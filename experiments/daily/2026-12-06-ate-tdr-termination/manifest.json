@@ -1,0 +1,282 @@
+{
+  "label": "Personal learning simulation; AI execution of an independent ideal TDR fixture",
+  "schema_version": 1,
+  "experiment_id": "69d05a67794e4f688d49bb17c97c8291",
+  "id_kind": "Generated direct-execution ID",
+  "scheduled_at_kst": "2026-12-06T20:00:00+09:00",
+  "actual_execution_date_kst": "2026-12-07",
+  "heartbeat_at_utc": "2026-12-06T15:36:23.185Z",
+  "timing_interpretation": "Most recent elapsed 20:00 KST slot missing from the published daily index. Current dispatch arrived after midnight KST.",
+  "execution": {
+    "execution_id": "69d05a67794e4f688d49bb17c97c8291",
+    "server_job_id": null,
+    "id_kind": "Generated direct-execution ID",
+    "started_at_utc": "2026-12-06T15:38:37.079237+00:00",
+    "scheduled_at_kst": "2026-12-06T20:00:00+09:00",
+    "plan_sha256": "1bb34436dfc28211929d29784cea0fab8efc85e3ee4eed0c1720946f90adf94f",
+    "versions": {
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "python": "3.12.2",
+      "platform": "Windows-11-10.0.22631-SP0"
+    },
+    "historical_results_reused": false,
+    "runs": {
+      "A": {
+        "started_at_utc": "2026-12-06T15:38:37.122666+00:00",
+        "finished_at_utc": "2026-12-06T15:38:37.124666+00:00",
+        "config_sha256": "1ee3a151338e8d95efc1182e3f9a5ae275b93a29cd8a18d380576191eab792ed",
+        "raw_sha256": "fda257c95333bf0042ca6be341ff7f101609b7fabb4759e3eeace5d19a89a3d7"
+      },
+      "B": {
+        "started_at_utc": "2026-12-06T15:38:37.152275+00:00",
+        "finished_at_utc": "2026-12-06T15:38:37.153279+00:00",
+        "config_sha256": "88487e8b45528d1e24a8abec3ccc1f8ed92d656a913b93904945c01e99f38ece",
+        "raw_sha256": "a80e46a5b195039f49ecd4d8b914ced9ad6ea53d9e01e018a8793ed5619e810a"
+      }
+    },
+    "state": "COMPLETE",
+    "finished_at_utc": "2026-12-06T15:38:37.174978+00:00"
+  },
+  "numerics": {
+    "dt_ns": 0.002,
+    "samples": 1601,
+    "observation_ns": 3.2,
+    "spatial_grid": null,
+    "time_basis": "Ideal step and two lossless propagating voltage-wave segments",
+    "segment_delay_rule": "Nearest integer sample, at least one sample",
+    "trace_reference": "50 ohm instrument plane; instantaneous apparent impedance in ohms",
+    "seed_input": 42,
+    "randomness": "No random sampling in TDR. Seed is validated but unused."
+  },
+  "fixture": {
+    "port": "DQ0_TX",
+    "length_mm": [
+      24,
+      8
+    ],
+    "velocity_mm_ns": 160,
+    "line_impedance_ohm": [
+      50,
+      65
+    ],
+    "source_resistance_ohm": 50,
+    "source_step_v": 2,
+    "incident_step_v": 1,
+    "initial_wave": "Zero before step"
+  },
+  "commands": {
+    "run": ".venv/Scripts/python.exe exports/daily/2026-12-06-ate-tdr-termination/run_experiment.py",
+    "replay": "python run_experiment.py --out replay",
+    "plot": "python plot_results.py --data-dir replay",
+    "unit_test": [
+      "python",
+      "-m",
+      "unittest",
+      "fab_lab.tests.test_practice.PracticeTests.test_matched_line_and_local_echo",
+      "-v"
+    ]
+  },
+  "source": {
+    "local_git_head": "e285f328500c5bafcacad4a200cb6dc1b37256f9",
+    "remote_main_before": "0060ab10485cba79b5dab067857cc23194504011",
+    "reproduction_authority": "Exact local source snapshot independent of the dirty worktree",
+    "sha256": {
+      "fab_lab/__init__.py": "6d0823cdd4978fdf111dc0c301211f213e130ef4fb08e60d9058f609e3f9d5f5",
+      "fab_lab/ate.py": "61d4bfc23b0c987c6096768f213bd54f5c3d7730cf3f6e9ca67ff6399f3c6cc2",
+      "rf_lab/__init__.py": "7e0d112be31bdb3657bbb6500b6a684f0bba438199b129cd53d6f5dd3ffc33c9",
+      "rf_lab/practice.py": "36c7c0a7a8deaa62b038e3f2fdacdc459dc27043c2b244b73b8645dde3a80b51",
+      "rf_lab/model.py": "cbaa7ff772eb444d7265ef98467f7a694a6cad07bf3e5146e1dce3dff0db79bd"
+    }
+  },
+  "validation": {
+    "source_hashes": "PASS",
+    "environment": "PASS",
+    "only_termination_changed": "PASS",
+    "fixture_declared_dimensions": "PASS",
+    "source_matched_to_first_line": "PASS",
+    "A_exact_replay": "PASS",
+    "A_normalized_input": "PASS",
+    "A_axis": "PASS",
+    "A_reported_events": "PASS",
+    "A_finite_and_passive": "PASS",
+    "A_independent_echo_series": "PASS",
+    "A_last_sample_matches_dc_load": "PASS",
+    "B_exact_replay": "PASS",
+    "B_normalized_input": "PASS",
+    "B_axis": "PASS",
+    "B_reported_events": "PASS",
+    "B_finite_and_passive": "PASS",
+    "B_independent_echo_series": "PASS",
+    "B_last_sample_matches_dc_load": "PASS",
+    "flat_50_ohm_control": "PASS",
+    "seed_invariance": "PASS",
+    "no_early_termination_influence": "PASS",
+    "opposite_first_echo_sign": "PASS",
+    "physical_calibration": "NOT_RUN",
+    "sample_spacing_sensitivity": "NOT_RUN",
+    "extracted_channel": "NOT_MODELED",
+    "instrument_bandwidth": "NOT_MODELED"
+  },
+  "tests": {
+    "command": [
+      "python",
+      "-m",
+      "unittest",
+      "fab_lab.tests.test_practice.PracticeTests.test_matched_line_and_local_echo",
+      "-v"
+    ],
+    "started_at_utc": "2026-12-06T15:39:29.362961+00:00",
+    "finished_at_utc": "2026-12-06T15:39:30.250676+00:00",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "test_matched_line_and_local_echo (fab_lab.tests.test_practice.PracticeTests.test_matched_line_and_local_echo) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.008s\n\nOK\n",
+    "status": "PASS"
+  },
+  "figures": {
+    "label": "Personal learning simulation",
+    "versions": {
+      "python": "3.12.14",
+      "numpy": "2.1.3",
+      "matplotlib": "3.11.0",
+      "pillow": "12.2.0"
+    },
+    "figures": [
+      {
+        "file": "01_tdr_traces.png",
+        "description": "Full and cropped views of the same stored apparent-impedance samples and identical vertical limits.",
+        "pixels": [
+          2160,
+          1080
+        ],
+        "mode": "RGBA",
+        "dpi": [
+          180.00979999999998,
+          180.00979999999998
+        ],
+        "opaque": true,
+        "sha256": "e24244281bcb9564d79250df74b8964e99199c16cc4c4624e3c6b9b4de37c7d9"
+      },
+      {
+        "file": "02_echo_polarity.png",
+        "description": "Observed reflection tracks and signed change at the first termination return, using the saved CSV and summary.",
+        "pixels": [
+          2160,
+          1080
+        ],
+        "mode": "RGBA",
+        "dpi": [
+          180.00979999999998,
+          180.00979999999998
+        ],
+        "opaque": true,
+        "sha256": "50f010cb82b63980577560c3b739bb7e6f97971f09790b35cf562068ceea646e"
+      }
+    ],
+    "sources": [
+      "data/traces.csv",
+      "data/summary.json"
+    ],
+    "transforms": "ρ was saved from (Zapp−50)/(Zapp+50); stairs hold saved samples only.",
+    "visual_review": "PASS",
+    "review_note": "Both PNGs opened and inspected for matched vertical limits in the trace views, event labels, units, signed bar baseline, legibility and clipping."
+  },
+  "historical_results_reused": false,
+  "optimization_performed": false,
+  "omitted_native_artifacts": [],
+  "packaged_at_utc": "2026-12-06T15:41:04.728491+00:00",
+  "files": {
+    "README.md": {
+      "bytes": 4495,
+      "sha256": "db36313d4cfcd08f43e5c91d8f03258b6e09a79364ed4613bbd79249fdb6affc"
+    },
+    "plan.json": {
+      "bytes": 4090,
+      "sha256": "1bb34436dfc28211929d29784cea0fab8efc85e3ee4eed0c1720946f90adf94f"
+    },
+    "execution.json": {
+      "bytes": 1222,
+      "sha256": "4cad0e0e7fc12acffb7273f99d1886f5b2efb05b40faceac23b7a3edd1a9fbd4"
+    },
+    "run_experiment.py": {
+      "bytes": 7200,
+      "sha256": "2f4a5894caf21068ce4c709dd7ce7e8e1f53476434a328c4fbb97f049b9dcb84"
+    },
+    "plot_results.py": {
+      "bytes": 5733,
+      "sha256": "bc6ef92f9aa4dd9b3249abcca919a4ab2aa8c6f0f75aee3fd7ec9fb494658609"
+    },
+    "requirements.txt": {
+      "bytes": 29,
+      "sha256": "57e74730633249faccf68cf27f4ffd05df5bffb1245dee9b36acce5e4c48019f"
+    },
+    "inputs/A.json": {
+      "bytes": 220,
+      "sha256": "8a8a11cc30e7acbbcbcef854157fb650184530ef29535346530321ecbd3f8064"
+    },
+    "inputs/B.json": {
+      "bytes": 220,
+      "sha256": "d029838db894d959fbc494200d6774316743c9259a467302ebff6255d9bfa494"
+    },
+    "data/A.json.gz": {
+      "bytes": 3927,
+      "sha256": "fda257c95333bf0042ca6be341ff7f101609b7fabb4759e3eeace5d19a89a3d7"
+    },
+    "data/B.json.gz": {
+      "bytes": 3916,
+      "sha256": "a80e46a5b195039f49ecd4d8b914ced9ad6ea53d9e01e018a8793ed5619e810a"
+    },
+    "data/traces.csv": {
+      "bytes": 144226,
+      "sha256": "dcb1ddcf2788d01d5eb20f3209fd5a8485be84436288451daf531ceaf099f951"
+    },
+    "data/summary.csv": {
+      "bytes": 488,
+      "sha256": "a0fdd4fb43abf50b9830329b3e7607af932cef0f2bbd077b74c0caec39470631"
+    },
+    "data/summary.json": {
+      "bytes": 1037,
+      "sha256": "ed37955f22566e074e2a4ec06fd74bc2b8f90d80adbed4ac30f138403af2a1e2"
+    },
+    "data/validation.json": {
+      "bytes": 933,
+      "sha256": "e5f115ea60b8aa07e4640fe95fd69edb48b8e79fa73e0de0b7d9a0ff7e49ccc5"
+    },
+    "data/unit_test_record.json": {
+      "bytes": 570,
+      "sha256": "df065e90949656321d8b8e4d3319e606ac1081a8584168d52bfeaf330a3b94ae"
+    },
+    "figures/01_tdr_traces.png": {
+      "bytes": 151982,
+      "sha256": "e24244281bcb9564d79250df74b8964e99199c16cc4c4624e3c6b9b4de37c7d9"
+    },
+    "figures/02_echo_polarity.png": {
+      "bytes": 123966,
+      "sha256": "50f010cb82b63980577560c3b739bb7e6f97971f09790b35cf562068ceea646e"
+    },
+    "figures/figure_metadata.json": {
+      "bytes": 1267,
+      "sha256": "a38d47e0f4dd65ea67074bb14c1a8fddf95550e401afe4b4af09a96514c7eb26"
+    },
+    "source_snapshot/fab_lab/__init__.py": {
+      "bytes": 72,
+      "sha256": "6d0823cdd4978fdf111dc0c301211f213e130ef4fb08e60d9058f609e3f9d5f5"
+    },
+    "source_snapshot/fab_lab/ate.py": {
+      "bytes": 5450,
+      "sha256": "61d4bfc23b0c987c6096768f213bd54f5c3d7730cf3f6e9ca67ff6399f3c6cc2"
+    },
+    "source_snapshot/rf_lab/__init__.py": {
+      "bytes": 96,
+      "sha256": "7e0d112be31bdb3657bbb6500b6a684f0bba438199b129cd53d6f5dd3ffc33c9"
+    },
+    "source_snapshot/rf_lab/practice.py": {
+      "bytes": 3696,
+      "sha256": "36c7c0a7a8deaa62b038e3f2fdacdc459dc27043c2b244b73b8645dde3a80b51"
+    },
+    "source_snapshot/rf_lab/model.py": {
+      "bytes": 10964,
+      "sha256": "cbaa7ff772eb444d7265ef98467f7a694a6cad07bf3e5146e1dce3dff0db79bd"
+    }
+  }
+}

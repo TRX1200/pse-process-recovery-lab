@@ -1,0 +1,15 @@
+{
+  "command": [
+    "python",
+    "-m",
+    "unittest",
+    "fab_lab.tests.test_practice.PracticeTests.test_matched_line_and_local_echo",
+    "-v"
+  ],
+  "started_at_utc": "2026-12-06T15:39:29.362961+00:00",
+  "finished_at_utc": "2026-12-06T15:39:30.250676+00:00",
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "test_matched_line_and_local_echo (fab_lab.tests.test_practice.PracticeTests.test_matched_line_and_local_echo) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.008s\n\nOK\n",
+  "status": "PASS"
+}

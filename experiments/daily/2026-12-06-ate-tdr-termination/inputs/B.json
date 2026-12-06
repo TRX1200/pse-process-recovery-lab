@@ -1,0 +1,13 @@
+{
+  "port": "DQ0_TX",
+  "mode": "tdr",
+  "package_z": 65,
+  "load_ohm": 75,
+  "seed": 42,
+  "rate_gbps": 8,
+  "jitter_ui": 0.04,
+  "rise_ps": 35,
+  "strobe_ui": 0.5,
+  "threshold_v": 0.5,
+  "decap_nf": 10
+}

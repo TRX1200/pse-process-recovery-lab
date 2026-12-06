@@ -1,0 +1,33 @@
+{
+  "A": {
+    "load_ohm": 50,
+    "local_load_gamma": -0.13043478260869565,
+    "initial_ohm": 50.0,
+    "junction_round_trip_ns": 0.3,
+    "junction_ohm": 64.99999999999999,
+    "load_round_trip_ns": 0.4,
+    "before_first_end_echo_ohm": 64.99999999999999,
+    "first_end_echo_ohm": 50.222405271828656,
+    "first_end_echo_delta_rho": -0.12821566532423767,
+    "last_sample_ohm": 50.0,
+    "max_abs_rho_error": 1.2181170226552252e-16
+  },
+  "B": {
+    "load_ohm": 75,
+    "local_load_gamma": 0.07142857142857142,
+    "initial_ohm": 50.0,
+    "junction_round_trip_ns": 0.3,
+    "junction_ohm": 64.99999999999999,
+    "load_round_trip_ns": 0.4,
+    "before_first_end_echo_ohm": 64.99999999999999,
+    "first_end_echo_ohm": 75.10135135135134,
+    "first_end_echo_delta_rho": 0.07021334053470163,
+    "last_sample_ohm": 75.0,
+    "max_abs_rho_error": 1.1102230246251565e-16
+  },
+  "comparison": {
+    "first_difference_ns": 0.4,
+    "gap_in_apparent_ohm_at_first_end_echo": 24.878946079522684,
+    "last_sample_difference_ohm": 25.0
+  }
+}

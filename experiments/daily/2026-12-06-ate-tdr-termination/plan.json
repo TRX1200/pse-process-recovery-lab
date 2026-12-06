@@ -1,0 +1,114 @@
+{
+  "id": "2026-12-06-ate-tdr-termination",
+  "topic": "ate_si_pi",
+  "date_kst": "2026-12-06",
+  "time_authority": "Most recent elapsed 20:00 KST slot missing from the published daily index. Current dispatch arrived after midnight KST.",
+  "label": "Personal learning simulation; AI execution of an independent ideal TDR fixture",
+  "scheduled_at_kst": "2026-12-06T20:00:00+09:00",
+  "heartbeat_at_utc": "2026-12-06T15:36:23.185Z",
+  "prepared_at_utc": "2026-12-06T15:38:32.691450+00:00",
+  "question": "How does changing only the far-end resistance change near-end TDR and when can its influence first be observed?",
+  "hypothesis": "The two traces should coincide before the far-end round trip. Relative to the 65-ohm package line, changing termination from 50 to 75 ohm should reverse the sign of the first end-return step.",
+  "changed_parameter": "load_ohm",
+  "values_ohm": {
+    "A": 50,
+    "B": 75
+  },
+  "cases": {
+    "A": {
+      "port": "DQ0_TX",
+      "mode": "tdr",
+      "package_z": 65,
+      "load_ohm": 50,
+      "seed": 42,
+      "rate_gbps": 8,
+      "jitter_ui": 0.04,
+      "rise_ps": 35,
+      "strobe_ui": 0.5,
+      "threshold_v": 0.5,
+      "decap_nf": 10
+    },
+    "B": {
+      "port": "DQ0_TX",
+      "mode": "tdr",
+      "package_z": 65,
+      "load_ohm": 75,
+      "seed": 42,
+      "rate_gbps": 8,
+      "jitter_ui": 0.04,
+      "rise_ps": 35,
+      "strobe_ui": 0.5,
+      "threshold_v": 0.5,
+      "decap_nf": 10
+    }
+  },
+  "fixture": {
+    "port": "DQ0_TX",
+    "length_mm": [
+      24,
+      8
+    ],
+    "velocity_mm_ns": 160,
+    "line_impedance_ohm": [
+      50,
+      65
+    ],
+    "source_resistance_ohm": 50,
+    "source_step_v": 2,
+    "incident_step_v": 1,
+    "initial_wave": "Zero before step"
+  },
+  "numerics": {
+    "dt_ns": 0.002,
+    "samples": 1601,
+    "observation_ns": 3.2,
+    "spatial_grid": null,
+    "time_basis": "Ideal step and two lossless propagating voltage-wave segments",
+    "segment_delay_rule": "Nearest integer sample, at least one sample",
+    "trace_reference": "50 ohm instrument plane; instantaneous apparent impedance in ohms",
+    "seed_input": 42,
+    "randomness": "No random sampling in TDR. Seed is validated but unused."
+  },
+  "inactive_inputs": [
+    "seed",
+    "rate_gbps",
+    "jitter_ui",
+    "rise_ps",
+    "strobe_ui",
+    "threshold_v",
+    "decap_nf"
+  ],
+  "primary_metrics": [
+    "first_junction_round_trip_ns",
+    "first_AB_difference_ns",
+    "first_end_echo_delta_rho",
+    "apparent_impedance_before_and_at_first_end_echo_ohm",
+    "last_sample_ohm"
+  ],
+  "controls": [
+    "Exact A/B replay",
+    "Known flat 50 ohm through line",
+    "Seed-only invariance",
+    "Independent geometric series of echoes over every sample",
+    "Time grid and causality",
+    "Final DC load and finite passive reflection"
+  ],
+  "prior_review": "Previous daily ATE comparisons used Eye rise time and die decoupling in PDN. Existing TDR tests include 50 and 100 ohm controls, but no prior published daily 50-to-75 ohm A/B was found.",
+  "historical_results_reused": false,
+  "optimization_performed": false,
+  "local_git_head": "e285f328500c5bafcacad4a200cb6dc1b37256f9",
+  "remote_main_before": "0060ab10485cba79b5dab067857cc23194504011",
+  "source_sha256": {
+    "fab_lab/__init__.py": "6d0823cdd4978fdf111dc0c301211f213e130ef4fb08e60d9058f609e3f9d5f5",
+    "fab_lab/ate.py": "61d4bfc23b0c987c6096768f213bd54f5c3d7730cf3f6e9ca67ff6399f3c6cc2",
+    "rf_lab/__init__.py": "7e0d112be31bdb3657bbb6500b6a684f0bba438199b129cd53d6f5dd3ffc33c9",
+    "rf_lab/practice.py": "36c7c0a7a8deaa62b038e3f2fdacdc459dc27043c2b244b73b8645dde3a80b51",
+    "rf_lab/model.py": "cbaa7ff772eb444d7265ef98467f7a694a6cad07bf3e5146e1dce3dff0db79bd"
+  },
+  "source_authority": "Exact local source snapshot independent of the dirty worktree",
+  "versions": {
+    "numpy": "2.5.3",
+    "scipy": "1.18.1"
+  },
+  "run_command": ".venv/Scripts/python.exe exports/daily/2026-12-06-ate-tdr-termination/run_experiment.py"
+}
