@@ -1,0 +1,123 @@
+{
+  "A": {
+    "cycles": 40,
+    "nominal_hfo2_thickness_nm": 3.926737444445063,
+    "coating_rounds": 1,
+    "released": {
+      "hfo2_nm3": 0.0,
+      "tin_nm3": 0.0,
+      "void_nm3": 12288.0,
+      "si_nm3": 0.0,
+      "sige_nm3": 0.0,
+      "top_accessible_void_nm3": 12288.0,
+      "center_void_height_nm": [
+        12.0,
+        12.0
+      ],
+      "center_tin_height_nm": [
+        0.0,
+        0.0
+      ]
+    },
+    "hfo2": {
+      "hfo2_nm3": 8192.0,
+      "tin_nm3": 0.0,
+      "void_nm3": 4096.0,
+      "si_nm3": 0.0,
+      "sige_nm3": 0.0,
+      "top_accessible_void_nm3": 4096.0,
+      "center_void_height_nm": [
+        4.0,
+        4.0
+      ],
+      "center_tin_height_nm": [
+        0.0,
+        0.0
+      ]
+    },
+    "tin": {
+      "hfo2_nm3": 8192.0,
+      "tin_nm3": 4096.0,
+      "void_nm3": 0.0,
+      "si_nm3": 0.0,
+      "sige_nm3": 0.0,
+      "top_accessible_void_nm3": 0.0,
+      "center_void_height_nm": [
+        0.0,
+        0.0
+      ],
+      "center_tin_height_nm": [
+        4.0,
+        4.0
+      ]
+    }
+  },
+  "B": {
+    "cycles": 80,
+    "nominal_hfo2_thickness_nm": 7.853474888890126,
+    "coating_rounds": 2,
+    "released": {
+      "hfo2_nm3": 0.0,
+      "tin_nm3": 0.0,
+      "void_nm3": 12288.0,
+      "si_nm3": 0.0,
+      "sige_nm3": 0.0,
+      "top_accessible_void_nm3": 12288.0,
+      "center_void_height_nm": [
+        12.0,
+        12.0
+      ],
+      "center_tin_height_nm": [
+        0.0,
+        0.0
+      ]
+    },
+    "hfo2": {
+      "hfo2_nm3": 12288.0,
+      "tin_nm3": 0.0,
+      "void_nm3": 0.0,
+      "si_nm3": 0.0,
+      "sige_nm3": 0.0,
+      "top_accessible_void_nm3": 0.0,
+      "center_void_height_nm": [
+        0.0,
+        0.0
+      ],
+      "center_tin_height_nm": [
+        0.0,
+        0.0
+      ]
+    },
+    "tin": {
+      "hfo2_nm3": 12288.0,
+      "tin_nm3": 0.0,
+      "void_nm3": 0.0,
+      "si_nm3": 0.0,
+      "sige_nm3": 0.0,
+      "top_accessible_void_nm3": 0.0,
+      "center_void_height_nm": [
+        0.0,
+        0.0
+      ],
+      "center_tin_height_nm": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "measurement": {
+    "roi_volume_nm3": 12288.0,
+    "center_slice_x_nm": 2.0,
+    "center_y_nm": 30.0,
+    "gap_bands_nm": [
+      [
+        52,
+        64
+      ],
+      [
+        72,
+        84
+      ]
+    ]
+  }
+}

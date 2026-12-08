@@ -1,0 +1,43 @@
+{
+  "label": "Personal learning simulation",
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.1.3",
+    "matplotlib": "3.11.0",
+    "pillow": "12.2.0"
+  },
+  "files": [
+    {
+      "file": "01_gaa_sections.png",
+      "description": "Section pairs from stored material voxels. Shared extents and equal physical axes.",
+      "pixels": [
+        2070,
+        1440
+      ],
+      "dpi": [
+        180.00979999999998,
+        180.00979999999998
+      ],
+      "opaque": true,
+      "sha256": "a1bc7754b65bc47e912254a253bc472b5ac118f57043e417fccc29be9a67a58a"
+    },
+    {
+      "file": "02_gap_materials.png",
+      "description": "Zero-baseline stacks use measured HfO2, TiN and void volumes from the two fixed inner gap bands.",
+      "pixels": [
+        2070,
+        1044
+      ],
+      "dpi": [
+        180.00979999999998,
+        180.00979999999998
+      ],
+      "opaque": true,
+      "sha256": "1484dd6f2cee6e9e3a072e755b130b0a29755b409fc5663db278bb3c8e9bbcd8"
+    }
+  ],
+  "sources": [
+    "data/sections.npz",
+    "data/summary.json"
+  ]
+}

@@ -1,0 +1,37 @@
+case,index,operation,label,Si_nm3,SiGe_nm3,HfO2_nm3,TiN_nm3
+A,0,wafer,초기 wafer / SOI,663552.0,0.0,0.0,0.0
+A,1,epitaxy,SiGe 희생층 1,663552.0,331776.0,0.0,0.0
+A,2,epitaxy,Si 채널 1,884736.0,331776.0,0.0,0.0
+A,3,epitaxy,SiGe 희생층 2,884736.0,663552.0,0.0,0.0
+A,4,epitaxy,Si 채널 2,1105920.0,663552.0,0.0,0.0
+A,5,epitaxy,SiGe 희생층 3,1105920.0,995328.0,0.0,0.0
+A,6,epitaxy,Si 채널 3,1327104.0,995328.0,0.0,0.0
+A,7,mask,Stack 외부 개구,1327104.0,995328.0,0.0,0.0
+A,8,etch,Stack mesa 정의,1032192.0,552960.0,0.0,0.0
+A,9,mask,S/D recess 개구,1032192.0,552960.0,0.0,0.0
+A,10,etch,S/D recess,786432.0,184320.0,0.0,0.0
+A,11,fill,이상적 Si S/D anchor,1400832.0,184320.0,0.0,0.0
+A,12,mask,Release · gate 영역,1400832.0,184320.0,0.0,0.0
+A,13,etch,SiGe 채널 release,1400832.0,0.0,0.0,0.0
+A,14,measure,Released nanosheets 검사,1400832.0,0.0,0.0,0.0
+A,15,mask,마스크 해제,1400832.0,0.0,0.0,0.0
+A,16,deposit,Gate dielectric · HfO₂,1400832.0,0.0,380416.0,0.0
+A,17,deposit,Gate metal · TiN,1400832.0,0.0,380416.0,583168.0
+B,0,wafer,초기 wafer / SOI,663552.0,0.0,0.0,0.0
+B,1,epitaxy,SiGe 희생층 1,663552.0,331776.0,0.0,0.0
+B,2,epitaxy,Si 채널 1,884736.0,331776.0,0.0,0.0
+B,3,epitaxy,SiGe 희생층 2,884736.0,663552.0,0.0,0.0
+B,4,epitaxy,Si 채널 2,1105920.0,663552.0,0.0,0.0
+B,5,epitaxy,SiGe 희생층 3,1105920.0,995328.0,0.0,0.0
+B,6,epitaxy,Si 채널 3,1327104.0,995328.0,0.0,0.0
+B,7,mask,Stack 외부 개구,1327104.0,995328.0,0.0,0.0
+B,8,etch,Stack mesa 정의,1032192.0,552960.0,0.0,0.0
+B,9,mask,S/D recess 개구,1032192.0,552960.0,0.0,0.0
+B,10,etch,S/D recess,786432.0,184320.0,0.0,0.0
+B,11,fill,이상적 Si S/D anchor,1400832.0,184320.0,0.0,0.0
+B,12,mask,Release · gate 영역,1400832.0,184320.0,0.0,0.0
+B,13,etch,SiGe 채널 release,1400832.0,0.0,0.0,0.0
+B,14,measure,Released nanosheets 검사,1400832.0,0.0,0.0,0.0
+B,15,mask,마스크 해제,1400832.0,0.0,0.0,0.0
+B,16,deposit,Gate dielectric · HfO₂,1400832.0,0.0,701440.0,0.0
+B,17,deposit,Gate metal · TiN,1400832.0,0.0,701440.0,440320.0

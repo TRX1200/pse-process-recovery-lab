@@ -1,0 +1,436 @@
+{
+  "label": "Personal learning simulation; AI executed. Geometry from an ideal material grid.",
+  "schema_version": 1,
+  "experiment_id": "3693824f0df041a0800335eb076abaca",
+  "id_kind": "Generated direct-execution ID",
+  "scheduled_at_kst": "2026-12-08T20:00:00+09:00",
+  "heartbeat_at_utc": "2026-12-08T11:00:37.060Z",
+  "execution": {
+    "execution_id": "3693824f0df041a0800335eb076abaca",
+    "server_job_id": null,
+    "id_kind": "Generated direct-execution ID",
+    "plan_sha256": "70ca7ecb0a831adb99041645723e393babadfd5bb969b97991c081d0873a467c",
+    "started_at_utc": "2026-12-08T11:03:47.761791+00:00",
+    "scheduled_at_kst": "2026-12-08T20:00:00+09:00",
+    "versions": {
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "python": "3.12.2",
+      "platform": "Windows-11-10.0.22631-SP0"
+    },
+    "state": "COMPLETE",
+    "historical_results_reused": false,
+    "runs": {
+      "A": {
+        "started_at_utc": "2026-12-08T11:03:47.794655+00:00",
+        "finished_at_utc": "2026-12-08T11:03:47.884687+00:00",
+        "config_run_hash": "98ba27918c9156bf1a4b4104ff44b2c51cc63a77eacf02fdba8d54ccf09815ec",
+        "raw_sha256": "1bc1645c1d134a79d4ba0e903b8dcbf379804c6457b51e440cb3c905daeab898",
+        "frames": 18
+      },
+      "B": {
+        "started_at_utc": "2026-12-08T11:03:48.100241+00:00",
+        "finished_at_utc": "2026-12-08T11:03:48.189755+00:00",
+        "config_run_hash": "a1b13f28afba19a1fe8e88748fa250b0e27a4179e2b59387f5889ec77042332b",
+        "raw_sha256": "c1c94cfa16780ed135324553153a613a592f74ba99bc0b0723c91911e560526b",
+        "frames": 18
+      }
+    },
+    "finished_at_utc": "2026-12-08T11:03:48.428139+00:00"
+  },
+  "numerics": {
+    "seed": null,
+    "randomness": "None; deterministic material-grid updates",
+    "spatial_grid_nm": 4,
+    "shape": [
+      48,
+      36,
+      48
+    ],
+    "extent_nm": [
+      192,
+      144,
+      192
+    ],
+    "array_order": "C order X,Y,Z; x/y centered, z up",
+    "time_step": null,
+    "time_basis": "Stage snapshots, not transient integration",
+    "growth_rule": "h = N GPC (1 - exp(-k E)); nearest whole 4 nm coating rounds",
+    "boundary": "Top connected void using six face neighbors; no side inlet; each round updates access before adding solid"
+  },
+  "roi": {
+    "x_abs_lt_nm": 16,
+    "y_abs_lt_nm": 8,
+    "z_bands_nm": [
+      [
+        52,
+        64
+      ],
+      [
+        72,
+        84
+      ]
+    ],
+    "center_column_xy_nm": [
+      2,
+      30
+    ],
+    "definition": "Positive-Y lane centered at +32 nm from the input mask. Y=30 nm is the lower-Y voxel in the equal-distance tie. Other region bounds are unchanged.",
+    "y_center_nm": 32
+  },
+  "source": {
+    "local_git_head": "e285f328500c5bafcacad4a200cb6dc1b37256f9",
+    "remote_main_before": "41d7ab09eb61d40ce81ba7e1f06755da232e607e",
+    "sha256": {
+      "fab_lab/__init__.py": "6d0823cdd4978fdf111dc0c301211f213e130ef4fb08e60d9058f609e3f9d5f5",
+      "fab_lab/engine.py": "e52f103e6bade4acf00843152f4123f581a07134271418089bc1bcf4df6b48a0",
+      "fab_lab/schema.py": "f67f54700a2dc21c701be327bb2c77894acb56539e3af5aae7d0160be76e9280",
+      "fab_lab/presets.py": "e90ebdf4e41490154f18adbbc2c0ae56b63e42ea2906d6672062de9f6549dcd0",
+      "fab_lab/electrical.py": "509bbdf236b4fbea8e44a0d8a4c379610ef3c7d51ed75cbe97785b6bb9e8c607"
+    },
+    "reproduction_authority": "Reproduce with the exact bundled local Fab Flow module hashes"
+  },
+  "commands": {
+    "run": ".venv/Scripts/python.exe exports/daily/2026-12-08-gaa-dielectric-cycles/run_experiment.py",
+    "replay": "python run_experiment.py --out replay",
+    "plot": "python plot_results.py --data-dir replay",
+    "unit_test": [
+      "python",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "fab_lab/tests",
+      "-p",
+      "test_fab.py",
+      "-v"
+    ]
+  },
+  "validation": {
+    "source_hashes": "PASS",
+    "pinned_environment": "PASS",
+    "only_HfO2_cycles_changed": "PASS",
+    "declared_domain": "PASS",
+    "declared_center_column": "PASS",
+    "A_exact_replay": "PASS",
+    "A_normalized_input": "PASS",
+    "A_frame_0_volume_and_finiteness": "PASS",
+    "A_frame_1_volume_and_finiteness": "PASS",
+    "A_frame_2_volume_and_finiteness": "PASS",
+    "A_frame_3_volume_and_finiteness": "PASS",
+    "A_frame_4_volume_and_finiteness": "PASS",
+    "A_frame_5_volume_and_finiteness": "PASS",
+    "A_frame_6_volume_and_finiteness": "PASS",
+    "A_frame_7_volume_and_finiteness": "PASS",
+    "A_frame_8_volume_and_finiteness": "PASS",
+    "A_frame_9_volume_and_finiteness": "PASS",
+    "A_frame_10_volume_and_finiteness": "PASS",
+    "A_frame_11_volume_and_finiteness": "PASS",
+    "A_frame_12_volume_and_finiteness": "PASS",
+    "A_frame_13_volume_and_finiteness": "PASS",
+    "A_frame_14_volume_and_finiteness": "PASS",
+    "A_frame_15_volume_and_finiteness": "PASS",
+    "A_frame_16_volume_and_finiteness": "PASS",
+    "A_frame_17_volume_and_finiteness": "PASS",
+    "A_saved_final_matches": "PASS",
+    "A_known_coat_growth": "PASS",
+    "A_planar_grid_control": "PASS",
+    "A_original_gap_geometry": "PASS",
+    "A_hfo2_only_void_to_coating": "PASS",
+    "A_tin_only_void_to_coating": "PASS",
+    "A_released_roi_volume": "PASS",
+    "A_hfo2_roi_volume": "PASS",
+    "A_tin_roi_volume": "PASS",
+    "B_exact_replay": "PASS",
+    "B_normalized_input": "PASS",
+    "B_frame_0_volume_and_finiteness": "PASS",
+    "B_frame_1_volume_and_finiteness": "PASS",
+    "B_frame_2_volume_and_finiteness": "PASS",
+    "B_frame_3_volume_and_finiteness": "PASS",
+    "B_frame_4_volume_and_finiteness": "PASS",
+    "B_frame_5_volume_and_finiteness": "PASS",
+    "B_frame_6_volume_and_finiteness": "PASS",
+    "B_frame_7_volume_and_finiteness": "PASS",
+    "B_frame_8_volume_and_finiteness": "PASS",
+    "B_frame_9_volume_and_finiteness": "PASS",
+    "B_frame_10_volume_and_finiteness": "PASS",
+    "B_frame_11_volume_and_finiteness": "PASS",
+    "B_frame_12_volume_and_finiteness": "PASS",
+    "B_frame_13_volume_and_finiteness": "PASS",
+    "B_frame_14_volume_and_finiteness": "PASS",
+    "B_frame_15_volume_and_finiteness": "PASS",
+    "B_frame_16_volume_and_finiteness": "PASS",
+    "B_frame_17_volume_and_finiteness": "PASS",
+    "B_saved_final_matches": "PASS",
+    "B_known_coat_growth": "PASS",
+    "B_planar_grid_control": "PASS",
+    "B_original_gap_geometry": "PASS",
+    "B_hfo2_only_void_to_coating": "PASS",
+    "B_tin_only_void_to_coating": "PASS",
+    "B_released_roi_volume": "PASS",
+    "B_hfo2_roi_volume": "PASS",
+    "B_tin_roi_volume": "PASS",
+    "identical_pre_deposition_frames": "PASS",
+    "source_after_execution": "PASS",
+    "physical_calibration": "NOT_RUN",
+    "grid_convergence": "NOT_RUN",
+    "device_electrical": "NOT_MODELED",
+    "precursor_transport": "NOT_MODELED"
+  },
+  "tests": {
+    "command": [
+      "python",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "fab_lab/tests",
+      "-p",
+      "test_fab.py",
+      "-v"
+    ],
+    "started_at_utc": "2026-12-08T11:04:36.058267+00:00",
+    "finished_at_utc": "2026-12-08T11:04:38.322599+00:00",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "test_anneal_zero_d_and_dose_conservation (test_fab.FabModels.test_anneal_zero_d_and_dose_conservation) ... ok\ntest_bond_alignment_changes_connectivity (test_fab.FabModels.test_bond_alignment_changes_connectivity) ... ok\ntest_copper_known_resistance_and_open (test_fab.FabModels.test_copper_known_resistance_and_open) ... ok\ntest_diffusion_conserves_dose_nonnegative_no_flux (test_fab.FabModels.test_diffusion_conserves_dose_nonnegative_no_flux) ... ok\ntest_fault_injection_changes_logic_checks (test_fab.FabModels.test_fault_injection_changes_logic_checks) ... ok\ntest_flat_coating_grid_refinement_same_physical_domain (test_fab.FabModels.test_flat_coating_grid_refinement_same_physical_domain) ... ok\ntest_flat_coating_known_thickness_and_substrate_preserved (test_fab.FabModels.test_flat_coating_known_thickness_and_substrate_preserved) ... ok\ntest_gaa_channel_sections_are_anchored_geometry_not_electrical_fit (test_fab.FabModels.test_gaa_channel_sections_are_anchored_geometry_not_electrical_fit) ... ok\ntest_gaussian_dose_integral_and_no_dielectric_transport (test_fab.FabModels.test_gaussian_dose_integral_and_no_dielectric_transport) ... ok\ntest_initial_domain_and_zero_effects (test_fab.FabModels.test_initial_domain_and_zero_effects) ... ok\ntest_mask_and_directional_known_depth (test_fab.FabModels.test_mask_and_directional_known_depth) ... ok\ntest_mos_known_limits (test_fab.FabModels.test_mos_known_limits) ... ok\ntest_oxidation_matches_analytic_planar_growth (test_fab.FabModels.test_oxidation_matches_analytic_planar_growth) ... ok\ntest_presets_deterministic_saved_state_and_disabled_step (test_fab.FabModels.test_presets_deterministic_saved_state_and_disabled_step) ... ok\ntest_release_sensitivity_and_no_hidden_target_optimizer (test_fab.FabModels.test_release_sensitivity_and_no_hidden_target_optimizer) ... ok\ntest_schema_rejects_nan_unknown_and_excluded_processes (test_fab.FabModels.test_schema_rejects_nan_unknown_and_excluded_processes) ... ok\ntest_sealed_void_is_not_coated (test_fab.FabModels.test_sealed_void_is_not_coated) ... ok\ntest_stop_material_blocks_directional_etch (test_fab.FabModels.test_stop_material_blocks_directional_etch) ... ok\n\n----------------------------------------------------------------------\nRan 18 tests in 1.728s\n\nOK\n",
+    "status": "PASS"
+  },
+  "figures": {
+    "label": "Personal learning simulation",
+    "versions": {
+      "python": "3.12.14",
+      "numpy": "2.1.3",
+      "matplotlib": "3.11.0",
+      "pillow": "12.2.0"
+    },
+    "files": [
+      {
+        "file": "01_gaa_sections.png",
+        "description": "Section pairs from stored material voxels. Shared extents and equal physical axes.",
+        "pixels": [
+          2070,
+          1440
+        ],
+        "dpi": [
+          180.00979999999998,
+          180.00979999999998
+        ],
+        "opaque": true,
+        "sha256": "a1bc7754b65bc47e912254a253bc472b5ac118f57043e417fccc29be9a67a58a"
+      },
+      {
+        "file": "02_gap_materials.png",
+        "description": "Zero-baseline stacks use measured HfO2, TiN and void volumes from the two fixed inner gap bands.",
+        "pixels": [
+          2070,
+          1044
+        ],
+        "dpi": [
+          180.00979999999998,
+          180.00979999999998
+        ],
+        "opaque": true,
+        "sha256": "1484dd6f2cee6e9e3a072e755b130b0a29755b409fc5663db278bb3c8e9bbcd8"
+      }
+    ],
+    "sources": [
+      "data/sections.npz",
+      "data/summary.json"
+    ],
+    "visual_review": "PASS",
+    "review_note": "Both figures opened and inspected for consistent scale, axes, legends, labels and clipping."
+  },
+  "initial_attempt": {
+    "status": "FAILED_VALIDATION",
+    "case": "A",
+    "test": "A_original_gap_geometry",
+    "prior_execution": {
+      "execution_id": "9bf37680b0a848bfa0d9a0df3636df1a",
+      "server_job_id": null,
+      "id_kind": "Generated direct-execution ID",
+      "plan_sha256": "ac9c847b3e451d1334f78329ea74a60d144b334623fb303da3219c6895979518",
+      "started_at_utc": "2026-12-08T11:02:49.345332+00:00",
+      "scheduled_at_kst": "2026-12-08T20:00:00+09:00",
+      "versions": {
+        "numpy": "2.5.3",
+        "scipy": "1.18.1",
+        "python": "3.12.2",
+        "platform": "Windows-11-10.0.22631-SP0"
+      },
+      "state": "FAILED",
+      "historical_results_reused": false,
+      "runs": {
+        "A": {
+          "started_at_utc": "2026-12-08T11:02:49.382349+00:00",
+          "finished_at_utc": "2026-12-08T11:02:49.470860+00:00",
+          "config_run_hash": "98ba27918c9156bf1a4b4104ff44b2c51cc63a77eacf02fdba8d54ccf09815ec",
+          "raw_sha256": "1bc1645c1d134a79d4ba0e903b8dcbf379804c6457b51e440cb3c905daeab898",
+          "frames": 18
+        }
+      },
+      "finished_at_utc": "2026-12-08T11:02:49.693557+00:00",
+      "error": "AssertionError: A_original_gap_geometry"
+    },
+    "old_probe_nm": [
+      2,
+      2
+    ],
+    "corrected_probe_nm": [
+      2,
+      30
+    ],
+    "upstream_mask_lane_centers_nm": [
+      -32,
+      32
+    ],
+    "raw_archived_locally": true,
+    "solver_inputs_changed": false,
+    "scope": "Measurement harness correction; fresh A/B replay with the same frozen solver inputs"
+  },
+  "initial_attempt_archive_local_only": [
+    {
+      "path": "data/A/final_state.npz",
+      "bytes": 4698,
+      "sha256": "2bcb458b16d2f868ace7ce10159dcc50f53236465c85954018db429fa1fa2348"
+    },
+    {
+      "path": "data/A.json.gz",
+      "bytes": 29806,
+      "sha256": "1bc1645c1d134a79d4ba0e903b8dcbf379804c6457b51e440cb3c905daeab898"
+    },
+    {
+      "path": "data/validation.json",
+      "bytes": 1183,
+      "sha256": "34dcfefe326987a342b1d3c814b274ced9b31b4ae2fa0d21d175b6299761a8ac"
+    },
+    {
+      "path": "execution.json",
+      "bytes": 979,
+      "sha256": "5d2cd22183bf2ecb1f05c1d1b859e38cc9cfc5b443341cb168a8d61b76975e99"
+    },
+    {
+      "path": "plan.json",
+      "bytes": 13722,
+      "sha256": "ac9c847b3e451d1334f78329ea74a60d144b334623fb303da3219c6895979518"
+    },
+    {
+      "path": "run_experiment.py",
+      "bytes": 9381,
+      "sha256": "215ec0e0d682fbc10c0d02f3627390b9ac22029f61c5b2485b6570f2b1e8f756"
+    }
+  ],
+  "historical_results_reused": false,
+  "optimization_performed": false,
+  "packaged_at_utc": "2026-12-08T11:06:15.823081+00:00",
+  "files": {
+    "README.md": {
+      "bytes": 4483,
+      "sha256": "1e209cdc0ee3bb9c853b1dfc03a207d773fc0276ecf99551d4b064665b1ade60"
+    },
+    "plan.json": {
+      "bytes": 14323,
+      "sha256": "70ca7ecb0a831adb99041645723e393babadfd5bb969b97991c081d0873a467c"
+    },
+    "execution.json": {
+      "bytes": 1266,
+      "sha256": "62f255d637db315ab5e40c8bf6f9b880f2a015ee55be0a4e526c509479c25ea4"
+    },
+    "initial_attempt.json": {
+      "bytes": 1493,
+      "sha256": "587cd50c4f3754b2632ebae34940aa7306b0ecbbc928f6b551c76d29677045d4"
+    },
+    "run_experiment.py": {
+      "bytes": 9498,
+      "sha256": "785a9edbf713aa3457c0c4587b949036f7a65e7f839c46c654c63399d1503c67"
+    },
+    "plot_results.py": {
+      "bytes": 6031,
+      "sha256": "4d929a9270873eeb07ec163d43b4f18dc107145a6ffd7038f4472f8a8631d41c"
+    },
+    "requirements.txt": {
+      "bytes": 29,
+      "sha256": "57e74730633249faccf68cf27f4ffd05df5bffb1245dee9b36acce5e4c48019f"
+    },
+    "inputs/A.json": {
+      "bytes": 4184,
+      "sha256": "7ea0bccbff2e2a9b4805412e15fd3274cfd9b60047e52d75f1b6597cfbd7df61"
+    },
+    "inputs/B.json": {
+      "bytes": 4184,
+      "sha256": "22cf9d7109f8265629e1cb7aa84b92d4a2de010eee0f9c16af86ec6bcb933c69"
+    },
+    "data/A.json.gz": {
+      "bytes": 29806,
+      "sha256": "1bc1645c1d134a79d4ba0e903b8dcbf379804c6457b51e440cb3c905daeab898"
+    },
+    "data/B.json.gz": {
+      "bytes": 29513,
+      "sha256": "c1c94cfa16780ed135324553153a613a592f74ba99bc0b0723c91911e560526b"
+    },
+    "data/A/final_state.npz": {
+      "bytes": 4698,
+      "sha256": "2bcb458b16d2f868ace7ce10159dcc50f53236465c85954018db429fa1fa2348"
+    },
+    "data/B/final_state.npz": {
+      "bytes": 4796,
+      "sha256": "37688f71c3ffdeb186582c461d8b6ff0a4a945d94ba413d521b45ffe08013639"
+    },
+    "data/sections.npz": {
+      "bytes": 2361,
+      "sha256": "a0cc2be4ae55f31006cde109733ea7b15dc8c381527a9251b334dddd11d727ea"
+    },
+    "data/summary.json": {
+      "bytes": 2303,
+      "sha256": "2747ffe020b6acaff7c57127c37e59dc33515229af5cc0d699d3492cd4b13e58"
+    },
+    "data/roi_by_stage.csv": {
+      "bytes": 497,
+      "sha256": "b393dcdf12e0ad5d3191613eb32524af6419d4dbdca202aa695a9bb69f2b56f3"
+    },
+    "data/stage_metrics.csv": {
+      "bytes": 2081,
+      "sha256": "b8b203fb5ae0657fe4682f3121540ebfb8d868e9249772f787770a286949c01e"
+    },
+    "data/validation.json": {
+      "bytes": 2784,
+      "sha256": "6c52c9bf405c586c08957bfda1ed08c31893a849f4c81d56a472c679fa4944b5"
+    },
+    "data/unit_test_record.json": {
+      "bytes": 2640,
+      "sha256": "0040ba974c7e65e20370a73484f46c26fbec70fa805b632812bd0da7bd899831"
+    },
+    "figures/01_gaa_sections.png": {
+      "bytes": 117629,
+      "sha256": "a1bc7754b65bc47e912254a253bc472b5ac118f57043e417fccc29be9a67a58a"
+    },
+    "figures/02_gap_materials.png": {
+      "bytes": 115980,
+      "sha256": "1484dd6f2cee6e9e3a072e755b130b0a29755b409fc5663db278bb3c8e9bbcd8"
+    },
+    "figures/figure_metadata.json": {
+      "bytes": 1097,
+      "sha256": "8a32a628459bab55316f7b1b536793d0f6db7668250a6e8288df683858850876"
+    },
+    "source_snapshot/fab_lab/__init__.py": {
+      "bytes": 72,
+      "sha256": "6d0823cdd4978fdf111dc0c301211f213e130ef4fb08e60d9058f609e3f9d5f5"
+    },
+    "source_snapshot/fab_lab/engine.py": {
+      "bytes": 14680,
+      "sha256": "e52f103e6bade4acf00843152f4123f581a07134271418089bc1bcf4df6b48a0"
+    },
+    "source_snapshot/fab_lab/schema.py": {
+      "bytes": 10149,
+      "sha256": "f67f54700a2dc21c701be327bb2c77894acb56539e3af5aae7d0160be76e9280"
+    },
+    "source_snapshot/fab_lab/presets.py": {
+      "bytes": 4072,
+      "sha256": "e90ebdf4e41490154f18adbbc2c0ae56b63e42ea2906d6672062de9f6549dcd0"
+    },
+    "source_snapshot/fab_lab/electrical.py": {
+      "bytes": 5757,
+      "sha256": "509bbdf236b4fbea8e44a0d8a4c379610ef3c7d51ed75cbe97785b6bb9e8c607"
+    }
+  }
+}

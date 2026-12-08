@@ -9,8 +9,8 @@
     "etch",
     "tsv_process_sequence"
   ],
-  "last_completed_date": "2026-12-06",
-  "next_topic": "gaa_free_process",
+  "last_completed_date": "2026-12-08",
+  "next_topic": "pecvd",
   "experiments": [
     {
       "id": "2026-11-16-rf-capacitor-step",
@@ -166,6 +166,17 @@
       "finished_at_utc": "2026-12-06T15:38:37.174978+00:00",
       "plan_sha256": "1bb34436dfc28211929d29784cea0fab8efc85e3ee4eed0c1720946f90adf94f",
       "changed_parameter": "TDR far-end termination 50 to 75 ohm on DQ0_TX; 50/65-ohm two-line fixture fixed"
+    },
+    {
+      "id": "2026-12-08-gaa-dielectric-cycles",
+      "date": "2026-12-08",
+      "topic": "gaa_free_process",
+      "status": "completed",
+      "path": "2026-12-08-gaa-dielectric-cycles/",
+      "execution_id": "3693824f0df041a0800335eb076abaca",
+      "finished_at_utc": "2026-12-08T11:03:48.428139+00:00",
+      "plan_sha256": "70ca7ecb0a831adb99041645723e393babadfd5bb969b97991c081d0873a467c",
+      "changed_parameter": "GAA HfO2 cycles 40 to 80; fixed release, TiN coating and 4 nm material grid"
     }
   ]
 }

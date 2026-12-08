@@ -1,0 +1,47 @@
+{
+  "status": "FAILED_VALIDATION",
+  "case": "A",
+  "test": "A_original_gap_geometry",
+  "prior_execution": {
+    "execution_id": "9bf37680b0a848bfa0d9a0df3636df1a",
+    "server_job_id": null,
+    "id_kind": "Generated direct-execution ID",
+    "plan_sha256": "ac9c847b3e451d1334f78329ea74a60d144b334623fb303da3219c6895979518",
+    "started_at_utc": "2026-12-08T11:02:49.345332+00:00",
+    "scheduled_at_kst": "2026-12-08T20:00:00+09:00",
+    "versions": {
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "python": "3.12.2",
+      "platform": "Windows-11-10.0.22631-SP0"
+    },
+    "state": "FAILED",
+    "historical_results_reused": false,
+    "runs": {
+      "A": {
+        "started_at_utc": "2026-12-08T11:02:49.382349+00:00",
+        "finished_at_utc": "2026-12-08T11:02:49.470860+00:00",
+        "config_run_hash": "98ba27918c9156bf1a4b4104ff44b2c51cc63a77eacf02fdba8d54ccf09815ec",
+        "raw_sha256": "1bc1645c1d134a79d4ba0e903b8dcbf379804c6457b51e440cb3c905daeab898",
+        "frames": 18
+      }
+    },
+    "finished_at_utc": "2026-12-08T11:02:49.693557+00:00",
+    "error": "AssertionError: A_original_gap_geometry"
+  },
+  "old_probe_nm": [
+    2,
+    2
+  ],
+  "corrected_probe_nm": [
+    2,
+    30
+  ],
+  "upstream_mask_lane_centers_nm": [
+    -32,
+    32
+  ],
+  "raw_archived_locally": true,
+  "solver_inputs_changed": false,
+  "scope": "Measurement harness correction; fresh A/B replay with the same frozen solver inputs"
+}
