@@ -1,0 +1,62 @@
+{
+  "A": {
+    "case": "A",
+    "time_s": 20.0,
+    "stage": "pecvd",
+    "center_z_nm": -184.881305,
+    "top_z_nm": 21.4678277,
+    "surface_area_nm2": 385952.70338787837,
+    "min_z_nm": -186.739893,
+    "max_z_nm": 22.7376,
+    "triangles": 2090,
+    "nodes": 1118,
+    "center_delta_z_nm": 15.118695000000002,
+    "top_delta_z_nm": 21.4678277,
+    "remaining_center_recess_nm": 206.34913269999998
+  },
+  "B": {
+    "case": "B",
+    "time_s": 20.0,
+    "stage": "pecvd",
+    "center_z_nm": -183.985339,
+    "top_z_nm": 21.4138743,
+    "surface_area_nm2": 385652.68785104586,
+    "min_z_nm": -185.593775,
+    "max_z_nm": 22.68876,
+    "triangles": 2086,
+    "nodes": 1116,
+    "center_delta_z_nm": 16.01466099999999,
+    "top_delta_z_nm": 21.4138743,
+    "remaining_center_recess_nm": 205.3992133
+  },
+  "A_replay": {
+    "case": "A_replay",
+    "time_s": 20.0,
+    "stage": "pecvd",
+    "center_z_nm": -184.881305,
+    "top_z_nm": 21.4678277,
+    "surface_area_nm2": 385952.70338787837,
+    "min_z_nm": -186.739893,
+    "max_z_nm": 22.7376,
+    "triangles": 2090,
+    "nodes": 1118,
+    "center_delta_z_nm": 15.118695000000002,
+    "top_delta_z_nm": 21.4678277,
+    "remaining_center_recess_nm": 206.34913269999998
+  },
+  "zero_rates": {
+    "case": "zero_rates",
+    "time_s": 20.0,
+    "stage": "pecvd",
+    "center_z_nm": -200.0,
+    "top_z_nm": -0.0,
+    "surface_area_nm2": 390627.4169979695,
+    "min_z_nm": -200.0,
+    "max_z_nm": -0.0,
+    "triangles": 1920,
+    "nodes": 1029,
+    "center_delta_z_nm": 0.0,
+    "top_delta_z_nm": 0.0,
+    "remaining_center_recess_nm": 200.0
+  }
+}

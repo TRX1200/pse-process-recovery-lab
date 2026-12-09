@@ -9,8 +9,8 @@
     "etch",
     "tsv_process_sequence"
   ],
-  "last_completed_date": "2026-12-08",
-  "next_topic": "pecvd",
+  "last_completed_date": "2026-12-09",
+  "next_topic": "etch",
   "experiments": [
     {
       "id": "2026-11-16-rf-capacitor-step",
@@ -177,6 +177,17 @@
       "finished_at_utc": "2026-12-08T11:03:48.428139+00:00",
       "plan_sha256": "70ca7ecb0a831adb99041645723e393babadfd5bb969b97991c081d0873a467c",
       "changed_parameter": "GAA HfO2 cycles 40 to 80; fixed release, TiN coating and 4 nm material grid"
+    },
+    {
+      "id": "2026-12-09-pecvd-ion-direction",
+      "date": "2026-12-09",
+      "topic": "pecvd",
+      "status": "completed",
+      "path": "2026-12-09-pecvd-ion-direction/",
+      "execution_id": "32576614fb904086a09e177106200041",
+      "finished_at_utc": "2026-12-09T11:06:37.199586+00:00",
+      "plan_sha256": "114add1c5d14454532cfdd82f1591e1a696d19fddf0607e0426f38ad9cdc9575",
+      "changed_parameter": "PECVD ion direction exponent 10 to 100; fixed growth coefficients, trench and seed 42"
     }
   ]
 }

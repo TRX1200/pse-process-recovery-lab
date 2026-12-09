@@ -1,0 +1,46 @@
+{
+  "visual_review": "PASS",
+  "reviewed_at_utc": "2026-12-09T11:08:28.837059+00:00",
+  "method": "Opened all three images and checked visible legend, clipping, common axes, mesh color scale, and edge-intersection caution.",
+  "files": [
+    {
+      "file": "01_surface_sections.png",
+      "pixels": [
+        2160,
+        990
+      ],
+      "dpi": [
+        180.00979999999998,
+        180.00979999999998
+      ],
+      "opaque": true,
+      "sha256": "1e2dc0b0906215d8fd282ced34e5384225ea96b2f7e84fc0fd2cfc9c7f54435f"
+    },
+    {
+      "file": "02_probe_time_series.png",
+      "pixels": [
+        2160,
+        990
+      ],
+      "dpi": [
+        180.00979999999998,
+        180.00979999999998
+      ],
+      "opaque": true,
+      "sha256": "85445c226e3dda9852bdd1801bf651bdfc29e6e60ab47639459f45d43848da8e"
+    },
+    {
+      "file": "03_native_surfaces.png",
+      "pixels": [
+        2160,
+        1080
+      ],
+      "dpi": [
+        180.00979999999998,
+        180.00979999999998
+      ],
+      "opaque": true,
+      "sha256": "e3cf997f514cc8088ec9965db25b22e7099521fc6af3cdde16b749933c846b65"
+    }
+  ]
+}
