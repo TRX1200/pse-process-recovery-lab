@@ -9,8 +9,8 @@
     "etch",
     "tsv_process_sequence"
   ],
-  "last_completed_date": "2026-12-09",
-  "next_topic": "etch",
+  "last_completed_date": "2026-12-11",
+  "next_topic": "tsv_process_sequence",
   "experiments": [
     {
       "id": "2026-11-16-rf-capacitor-step",
@@ -188,6 +188,17 @@
       "finished_at_utc": "2026-12-09T11:06:37.199586+00:00",
       "plan_sha256": "114add1c5d14454532cfdd82f1591e1a696d19fddf0607e0426f38ad9cdc9575",
       "changed_parameter": "PECVD ion direction exponent 10 to 100; fixed growth coefficients, trench and seed 42"
+    },
+    {
+      "id": "2026-12-11-etch-ion-flux",
+      "date": "2026-12-11",
+      "topic": "etch",
+      "status": "completed",
+      "path": "2026-12-11-etch-ion-flux/",
+      "execution_id": "d3d6b44005294b3f8cbfb718011bf60b",
+      "finished_at_utc": "2026-12-11T11:01:10.448877+00:00",
+      "plan_sha256": "0c8e45f4043bf540b00db9147f3cf1e37e711e9f0651180121217378df164a63",
+      "changed_parameter": "Incident ion flux 2 to 4 x 1e15 cm^-2 s^-1; fixed F/O flux, 100 eV, 4 s and 20 nm grid"
     }
   ]
 }

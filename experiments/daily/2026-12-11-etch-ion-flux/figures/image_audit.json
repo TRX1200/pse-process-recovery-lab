@@ -1,0 +1,32 @@
+{
+  "visual_review": "PASS",
+  "reviewed_at_utc": "2026-12-11T11:02:29.377228+00:00",
+  "observations": [
+    "Legible axes and legends, with identical A/B scales where compared.",
+    "Near-edge and center coordinates and all five output times shown.",
+    "3D plots share camera and absolute-height color scale; captions distinguish model limits."
+  ],
+  "images": [
+    {
+      "file": "01_surface_sections.png",
+      "sha256": "a254a28476999bf04bba529432e9435224218e9644ff103a8215e3eafa8d9e60",
+      "width_px": 2160,
+      "height_px": 1044,
+      "dpi": 180
+    },
+    {
+      "file": "02_probe_time_series.png",
+      "sha256": "258ec0959ca8fa9372fcec00295d74602f0440b0fc39c2a69105082f43f3658d",
+      "width_px": 2160,
+      "height_px": 1044,
+      "dpi": 180
+    },
+    {
+      "file": "03_native_surfaces.png",
+      "sha256": "f4851b5a1bd408bdbfb9819db07917943ef9d8b065f6b9e5ae4d1d06a549ae85",
+      "width_px": 2160,
+      "height_px": 1080,
+      "dpi": 180
+    }
+  ]
+}
