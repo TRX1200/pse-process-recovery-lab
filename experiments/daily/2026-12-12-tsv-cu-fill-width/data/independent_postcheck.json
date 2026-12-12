@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "checked_at": "2026-12-12T11:01:44.588161+00:00",
+  "input": "data/cu_area_by_z.csv",
+  "formula": "math.fsum(rho * dx_m / cu_area_m2)",
+  "cases": {
+    "A": {
+      "samples": 70,
+      "independent_series_resistance_ohm": 0.007538461538461541,
+      "engine_resistance_ohm": 0.007538461538461537,
+      "raw_hash_matches": true,
+      "normalized_inputs_match": true
+    },
+    "B": {
+      "samples": 70,
+      "independent_series_resistance_ohm": 0.014700000000000003,
+      "engine_resistance_ohm": 0.014699999999999996,
+      "raw_hash_matches": true,
+      "normalized_inputs_match": true
+    }
+  }
+}

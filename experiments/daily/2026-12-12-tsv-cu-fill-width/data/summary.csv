@@ -1,0 +1,3 @@
+case,requested_fill_width_nm,prebond_height_nm,requested_gap_nm,bond_gap_nm,offset_x_nm,offset_y_nm,upper_die_base_z_nm,stack_height_nm,lower_Cu_pad_nm2,upper_Cu_pad_nm2,bond_overlap_nm2,overlap_of_lower_pad_pct,connected,resistance_ohm,min_area_nm2,path_length_nm,cu_volume_nm3
+A,14000.0,33000.0,4000.0,4000.0,0.0,0.0,37000.0,70000.0,156000000.0,156000000.0,156000000.0,100.0,True,0.007538461538461537,156000000.00000003,70000.0,10920000000000.0
+B,10000.0,33000.0,4000.0,4000.0,0.0,0.0,37000.0,70000.0,80000000.0,80000000.0,80000000.0,100.0,True,0.014699999999999996,80000000.00000003,70000.0,5600000000000.0

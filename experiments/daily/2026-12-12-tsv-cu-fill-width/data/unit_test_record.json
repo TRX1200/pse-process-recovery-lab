@@ -1,0 +1,18 @@
+{
+  "command": [
+    ".venv/Scripts/python.exe",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "fab_lab/tests",
+    "-v"
+  ],
+  "started_at_utc": "2026-12-12T11:00:53.124260+00:00",
+  "finished_at_utc": "2026-12-12T11:00:58.692448+00:00",
+  "exit_code": 0,
+  "status": "PASS",
+  "experiment_runner_sha256": "0f5066a33ebde47a81e387391896b0cb652664915b7bf5a18ad3e241b3513588",
+  "stdout": "",
+  "stderr": "test_real_subprocess_durable_run_and_validation (test_api.FabAPI.test_real_subprocess_durable_run_and_validation) ... ok\ntest_anneal_zero_d_and_dose_conservation (test_fab.FabModels.test_anneal_zero_d_and_dose_conservation) ... ok\ntest_bond_alignment_changes_connectivity (test_fab.FabModels.test_bond_alignment_changes_connectivity) ... ok\ntest_copper_known_resistance_and_open (test_fab.FabModels.test_copper_known_resistance_and_open) ... ok\ntest_diffusion_conserves_dose_nonnegative_no_flux (test_fab.FabModels.test_diffusion_conserves_dose_nonnegative_no_flux) ... ok\ntest_fault_injection_changes_logic_checks (test_fab.FabModels.test_fault_injection_changes_logic_checks) ... ok\ntest_flat_coating_grid_refinement_same_physical_domain (test_fab.FabModels.test_flat_coating_grid_refinement_same_physical_domain) ... ok\ntest_flat_coating_known_thickness_and_substrate_preserved (test_fab.FabModels.test_flat_coating_known_thickness_and_substrate_preserved) ... ok\ntest_gaa_channel_sections_are_anchored_geometry_not_electrical_fit (test_fab.FabModels.test_gaa_channel_sections_are_anchored_geometry_not_electrical_fit) ... ok\ntest_gaussian_dose_integral_and_no_dielectric_transport (test_fab.FabModels.test_gaussian_dose_integral_and_no_dielectric_transport) ... ok\ntest_initial_domain_and_zero_effects (test_fab.FabModels.test_initial_domain_and_zero_effects) ... ok\ntest_mask_and_directional_known_depth (test_fab.FabModels.test_mask_and_directional_known_depth) ... ok\ntest_mos_known_limits (test_fab.FabModels.test_mos_known_limits) ... ok\ntest_oxidation_matches_analytic_planar_growth (test_fab.FabModels.test_oxidation_matches_analytic_planar_growth) ... ok\ntest_presets_deterministic_saved_state_and_disabled_step (test_fab.FabModels.test_presets_deterministic_saved_state_and_disabled_step) ... ok\ntest_release_sensitivity_and_no_hidden_target_optimizer (test_fab.FabModels.test_release_sensitivity_and_no_hidden_target_optimizer) ... ok\ntest_schema_rejects_nan_unknown_and_excluded_processes (test_fab.FabModels.test_schema_rejects_nan_unknown_and_excluded_processes) ... ok\ntest_sealed_void_is_not_coated (test_fab.FabModels.test_sealed_void_is_not_coated) ... ok\ntest_stop_material_blocks_directional_etch (test_fab.FabModels.test_stop_material_blocks_directional_etch) ... ok\ntest_eye_ideal_and_bandwidth (test_practice.PracticeTests.test_eye_ideal_and_bandwidth) ... ok\ntest_matched_line_and_local_echo (test_practice.PracticeTests.test_matched_line_and_local_echo) ... ok\ntest_pdn_port_and_decap_change (test_practice.PracticeTests.test_pdn_port_and_decap_change) ... ok\ntest_seed_causality_power_and_hold (test_practice.PracticeTests.test_seed_causality_power_and_hold) ... ok\ntest_wafer_order_changes_final_geometry_and_prefix (test_practice.PracticeTests.test_wafer_order_changes_final_geometry_and_prefix) ... ok\n\n----------------------------------------------------------------------\nRan 24 tests in 3.303s\n\nOK\n"
+}

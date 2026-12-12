@@ -1,0 +1,43 @@
+{
+  "execution_id": "c37c0e52d70d41c3841b16634c9f550a",
+  "server_job_id": null,
+  "id_kind": "Generated experiment ID; direct engine calls, not a server job ID",
+  "started_at_utc": "2026-12-12T11:00:02.881910+00:00",
+  "scheduled_at_kst": "2026-12-12T20:00:00+09:00",
+  "plan_sha256": "9cfbf2e9901459f8369983165d6cf8a02698a6b94899e4e339f4020e6049720e",
+  "versions": {
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "python": "3.12.2",
+    "platform": "Windows-11-10.0.22631-SP0"
+  },
+  "historical_results_reused": false,
+  "runs": {
+    "A": {
+      "started_at_utc": "2026-12-12T11:00:02.911695+00:00",
+      "finished_at_utc": "2026-12-12T11:00:02.982958+00:00",
+      "run_hash": "07ac99c54fe11f1ec2421c437074d80c255c7b123fecc516262b2b4e5b57defb",
+      "frames": 11,
+      "raw_sha256": "e118d34c259fc145f16f33b3937c978dce72012160a52e60eab0cae2a1ff52c6",
+      "replay": {
+        "started_at_utc": "2026-12-12T11:00:02.986958+00:00",
+        "finished_at_utc": "2026-12-12T11:00:03.034937+00:00",
+        "exact_full_result_match": true
+      }
+    },
+    "B": {
+      "started_at_utc": "2026-12-12T11:00:03.034937+00:00",
+      "finished_at_utc": "2026-12-12T11:00:03.104876+00:00",
+      "run_hash": "af7c99d43d856e752fd799307c901dce29ea8edc55e5688955c95c606ed6a33a",
+      "frames": 11,
+      "raw_sha256": "aa28095f4cea003cd07562468cbed0af7004a8b59bc3f121484f3cb127a9e1c0",
+      "replay": {
+        "started_at_utc": "2026-12-12T11:00:03.108380+00:00",
+        "finished_at_utc": "2026-12-12T11:00:03.156202+00:00",
+        "exact_full_result_match": true
+      }
+    }
+  },
+  "state": "COMPLETE",
+  "finished_at_utc": "2026-12-12T11:00:03.236072+00:00"
+}

@@ -1,0 +1,24 @@
+{
+  "visual_review": "PASS",
+  "reviewed_at_utc": "2026-12-12T11:01:44.554207+00:00",
+  "images": [
+    {
+      "file": "01_bond_sections.png",
+      "sha256": "8b6f749373b49aefb6a5628e3bcbd53085e9591d0862eda33a807e45443f7c27",
+      "width_px": 1980,
+      "height_px": 1152,
+      "dpi": 180
+    },
+    {
+      "file": "02_overlap_resistance.png",
+      "sha256": "dc8edfc0ded9c28628b4bc60c2f58e9719041176ac702b4fabe23c7e008f34e6",
+      "width_px": 1980,
+      "height_px": 981,
+      "dpi": 180
+    }
+  ],
+  "checks": [
+    "Common X/Z bounds, voxel rendering, title/legend/units and bond interfaces readable.",
+    "Zero-baseline bars, direct values and distinct fill patterns; model limits visible."
+  ]
+}
