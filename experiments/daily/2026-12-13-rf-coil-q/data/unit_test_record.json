@@ -1,0 +1,15 @@
+{
+  "command": [
+    ".venv/Scripts/python.exe",
+    "-m",
+    "unittest",
+    "rf_lab.tests.test_model",
+    "-v"
+  ],
+  "started_at_utc": "2026-12-13T11:01:40.005950+00:00",
+  "finished_at_utc": "2026-12-13T11:01:40.928702+00:00",
+  "exit_code": 0,
+  "status": "PASS",
+  "stdout": "",
+  "stderr": "test_analytical_database_reconciles_latest_run (rf_lab.tests.test_model.RFTests.test_analytical_database_reconciles_latest_run) ... ok\ntest_density_and_sheath_scaling (rf_lab.tests.test_model.RFTests.test_density_and_sheath_scaling) ... ok\ntest_independent_nodal_solution (rf_lab.tests.test_model.RFTests.test_independent_nodal_solution) ... ok\ntest_lossless_line_rotates_phase_only (rf_lab.tests.test_model.RFTests.test_lossless_line_rotates_phase_only) ... ok\ntest_near_lossless_components_and_finite_q_loss (rf_lab.tests.test_model.RFTests.test_near_lossless_components_and_finite_q_loss) ... ok\ntest_passivity_power_balance_over_seeded_inputs (rf_lab.tests.test_model.RFTests.test_passivity_power_balance_over_seeded_inputs) ... ok\ntest_public_validation (rf_lab.tests.test_model.RFTests.test_public_validation) ... ok\ntest_tuner_and_load_change_are_distinct (rf_lab.tests.test_model.RFTests.test_tuner_and_load_change_are_distinct) ... ok\ntest_zero_power_and_fixed_load_scaling (rf_lab.tests.test_model.RFTests.test_zero_power_and_fixed_load_scaling) ... ok\n\n----------------------------------------------------------------------\nRan 9 tests in 0.315s\n\nOK\n"
+}

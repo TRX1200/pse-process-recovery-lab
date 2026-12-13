@@ -9,8 +9,8 @@
     "etch",
     "tsv_process_sequence"
   ],
-  "last_completed_date": "2026-12-12",
-  "next_topic": "rf_impedance_matching",
+  "last_completed_date": "2026-12-13",
+  "next_topic": "ate_si_pi",
   "experiments": [
     {
       "id": "2026-11-16-rf-capacitor-step",
@@ -210,6 +210,17 @@
       "finished_at_utc": "2026-12-12T11:00:03.236072+00:00",
       "plan_sha256": "9cfbf2e9901459f8369983165d6cf8a02698a6b94899e4e339f4020e6049720e",
       "changed_parameter": "Cu fill aperture 14 to 10 um; fixed etch and liner, 4 um bond gap, zero XY offset, and 1 um grid"
+    },
+    {
+      "id": "2026-12-13-rf-coil-q",
+      "date": "2026-12-13",
+      "topic": "rf_impedance_matching",
+      "status": "completed",
+      "path": "2026-12-13-rf-coil-q/",
+      "execution_id": "6fe7399d64f943dbbba1d3d5509b8391",
+      "finished_at_utc": "2026-12-13T11:01:15.794550+00:00",
+      "plan_sha256": "29fecc73f80288868af12f3bbdcf2b5b070395736b0294899e537faecc918b10",
+      "changed_parameter": "Matching-coil Q 100 to 25; fixed L, C, prescribed load, 13.56 MHz and 300 W forward power"
     }
   ]
 }
