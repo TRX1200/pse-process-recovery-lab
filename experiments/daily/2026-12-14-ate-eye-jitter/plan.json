@@ -1,0 +1,93 @@
+{
+  "experiment_id": "2026-12-14-ate-eye-jitter",
+  "planned_at_utc": "2026-12-14T11:06:16.612040+00:00",
+  "scheduled_for_kst": "2026-12-14T20:00:00+09:00",
+  "heartbeat_at_utc": "2026-12-14T11:04:45.093Z",
+  "topic": "ate_si_pi",
+  "question": "At constant source rise time, bit pattern and channel, how does uniform boundary jitter amplitude from ±0.04 to ±0.16 UI change fixed-phase RX eye margins?",
+  "hypothesis": "Larger boundary-time variation may reduce both vertical eye opening and the sampled phase span with positive threshold margin. No recipe search or pass/fail target tuning.",
+  "changed_parameter": "jitter_ui only: symmetric uniform boundary displacement half-range ±0.04 to ±0.16 UI, or ±5 to ±20 ps at 8 Gb/s",
+  "conditions": {
+    "A": {
+      "port": "DQ0_RX",
+      "mode": "eye",
+      "seed": 42,
+      "rate_gbps": 8,
+      "load_ohm": 50,
+      "package_z": 65,
+      "jitter_ui": 0.04,
+      "rise_ps": 35,
+      "strobe_ui": 0.5,
+      "threshold_v": 0.5,
+      "decap_nf": 10
+    },
+    "B": {
+      "port": "DQ0_RX",
+      "mode": "eye",
+      "seed": 42,
+      "rate_gbps": 8,
+      "load_ohm": 50,
+      "package_z": 65,
+      "jitter_ui": 0.16,
+      "rise_ps": 35,
+      "strobe_ui": 0.5,
+      "threshold_v": 0.5,
+      "decap_nf": 10
+    }
+  },
+  "primary_metrics": [
+    "Central vertical opening at 0.5 UI [V]",
+    "Worst signed threshold margin at 0.5 UI and 0.5 V [V]",
+    "Finite-pattern mismatches [count]",
+    "Sampled positive-margin phase span containing 0.5 UI [UI and ps]"
+  ],
+  "definitions": {
+    "opening": "min(v at bit=1) - max(v at bit=0)",
+    "signed_margin": "For bit 1: v - threshold; for bit 0: threshold - v; report minimum over retained pattern",
+    "mismatch": "Sample threshold decisions compared with the retained source bits; not statistical BER",
+    "phase_span": "Last minus first valid sampled phase in the contiguous run containing 0.5 UI; strict positive threshold margin at every retained bit, no interpolation"
+  },
+  "controls": [
+    "Exact same-seed replay; verify common standardized offsets and 4x half-range",
+    "Independent matched-line delay/amplitude check",
+    "Ideal eye control",
+    "Threshold-only negative control"
+  ],
+  "seed_ensemble_size": 1,
+  "optimization_performed": false,
+  "historical_results_reused": false,
+  "numerical_conventions": {
+    "samples_per_ui": 64,
+    "bit_count": 256,
+    "initial_voltage_v": 0,
+    "source_thevenin_levels_v": [
+      0,
+      2
+    ],
+    "source_resistance_ohm": 50,
+    "line_lengths_mm": [
+      24,
+      8
+    ],
+    "line_impedances_ohm": [
+      50,
+      65
+    ],
+    "propagation_velocity_mm_per_ns": 160,
+    "spatial_mesh": "None: two lossless transmission-line delay queues",
+    "sampling": "Fixed 64 samples/UI; delays rounded to nearest sample",
+    "alignment": "Nominal launch clock plus quantized RX flight time; no CDR or strobe optimization"
+  },
+  "prior_review": "Nov 17 varied rise time and retained ±0.04 UI jitter. Nov 27 varied die decap. Dec 6 varied TDR termination. No earlier jitter-only daily comparison found.",
+  "publication_parent": "1a2d28334b13aa46137e09a4ec83fda496cff4a3",
+  "label": "Personal learning simulation; AI agent executed; synthetic fixture independent of Fab Flow geometry",
+  "source_git_head": "e285f328500c5bafcacad4a200cb6dc1b37256f9",
+  "source_status": "Working tree already contains local changes. Exact source snapshot hashes identify the executed model.",
+  "source_sha256": {
+    "fab_lab/__init__.py": "6d0823cdd4978fdf111dc0c301211f213e130ef4fb08e60d9058f609e3f9d5f5",
+    "fab_lab/ate.py": "61d4bfc23b0c987c6096768f213bd54f5c3d7730cf3f6e9ca67ff6399f3c6cc2",
+    "rf_lab/__init__.py": "7e0d112be31bdb3657bbb6500b6a684f0bba438199b129cd53d6f5dd3ffc33c9",
+    "rf_lab/practice.py": "36c7c0a7a8deaa62b038e3f2fdacdc459dc27043c2b244b73b8645dde3a80b51",
+    "rf_lab/model.py": "cbaa7ff772eb444d7265ef98467f7a694a6cad07bf3e5146e1dce3dff0db79bd"
+  }
+}

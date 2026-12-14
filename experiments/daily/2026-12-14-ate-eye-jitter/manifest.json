@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "experiment": "2026-12-14-ate-eye-jitter",
+  "topic": "ate_si_pi",
+  "label": "Personal learning simulation; AI agent executed; synthetic fixture independent of Fab Flow geometry",
+  "scheduled_for_kst": "2026-12-14T20:00:00+09:00",
+  "heartbeat_at_utc": "2026-12-14T11:04:45.093Z",
+  "planned_at_utc": "2026-12-14T11:06:16.612040+00:00",
+  "started_at_utc": "2026-12-14T11:06:21.750510+00:00",
+  "finished_at_utc": "2026-12-14T11:06:21.864597+00:00",
+  "packaged_at_utc": "2026-12-14T11:08:26.060147+00:00",
+  "execution_id": "57824b9064cf44d68f3efd5c369d7a72",
+  "server_job_id": null,
+  "id_definition": "Direct Python function execution; generated execution_id is not a server job ID.",
+  "source_git_head": "e285f328500c5bafcacad4a200cb6dc1b37256f9",
+  "publication_parent": "1a2d28334b13aa46137e09a4ec83fda496cff4a3",
+  "source_status": "Working tree already contains local changes. Exact source snapshot hashes identify the executed model.",
+  "source_sha256": {
+    "fab_lab/__init__.py": "6d0823cdd4978fdf111dc0c301211f213e130ef4fb08e60d9058f609e3f9d5f5",
+    "fab_lab/ate.py": "61d4bfc23b0c987c6096768f213bd54f5c3d7730cf3f6e9ca67ff6399f3c6cc2",
+    "rf_lab/__init__.py": "7e0d112be31bdb3657bbb6500b6a684f0bba438199b129cd53d6f5dd3ffc33c9",
+    "rf_lab/practice.py": "36c7c0a7a8deaa62b038e3f2fdacdc459dc27043c2b244b73b8645dde3a80b51",
+    "rf_lab/model.py": "cbaa7ff772eb444d7265ef98467f7a694a6cad07bf3e5146e1dce3dff0db79bd"
+  },
+  "plan_sha256": "b735bb70886e5a308aa08810c7be2b6bcb27070372cf0a58da4892110eb93093",
+  "historical_results_reused": false,
+  "optimization_performed": false,
+  "seed": 42,
+  "rng": "NumPy default_rng / PCG64",
+  "environment": {
+    "platform": "Windows-11-10.0.22631-SP0",
+    "python": "3.12.2",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1"
+  },
+  "render_environment": {
+    "python": "3.12.16",
+    "matplotlib": "3.11.0",
+    "numpy": "2.1.3",
+    "source": "Stored captures.json.gz, decision_samples.csv and phase_envelopes.csv; no recomputation of model outputs"
+  },
+  "numerical_sampling": {
+    "samples_per_ui": 64,
+    "source_bits": 256,
+    "retained_bits": 237,
+    "ui_ps": 125.0,
+    "dt_ps": 1.953125,
+    "line_delay_samples": [
+      77,
+      26
+    ],
+    "actual_alignment_ps": 201.171875,
+    "physical_nominal_flight_ps": 200
+  },
+  "conventions": {
+    "samples_per_ui": 64,
+    "bit_count": 256,
+    "initial_voltage_v": 0,
+    "source_thevenin_levels_v": [
+      0,
+      2
+    ],
+    "source_resistance_ohm": 50,
+    "line_lengths_mm": [
+      24,
+      8
+    ],
+    "line_impedances_ohm": [
+      50,
+      65
+    ],
+    "propagation_velocity_mm_per_ns": 160,
+    "spatial_mesh": "None: two lossless transmission-line delay queues",
+    "sampling": "Fixed 64 samples/UI; delays rounded to nearest sample",
+    "alignment": "Nominal launch clock plus quantized RX flight time; no CDR or strobe optimization"
+  },
+  "commands": {
+    "run": ".venv/Scripts/python.exe exports/daily/2026-12-14-ate-eye-jitter/run_experiment.py --out exports/daily/2026-12-14-ate-eye-jitter/data",
+    "replay": "python run_experiment.py --out replay",
+    "plot": "python plot_results.py --data-dir replay --figure-dir replay-figures",
+    "tests": [
+      ".venv/Scripts/python.exe",
+      "-m",
+      "unittest",
+      "fab_lab.tests.test_practice.PracticeTests.test_matched_line_and_local_echo",
+      "fab_lab.tests.test_practice.PracticeTests.test_eye_ideal_and_bandwidth",
+      "-v"
+    ]
+  },
+  "validation": {
+    "source_hashes": "PASS",
+    "single_parameter_change": "PASS",
+    "exact_seed_replay": "PASS",
+    "identical_source_bits_and_scaled_jitter_offsets": "PASS",
+    "jitter_within_declared_bounds": "PASS",
+    "identical_time_axis": "PASS",
+    "shape_and_finite_values": "PASS",
+    "independent_metric_recalculation": "PASS",
+    "matched_line_delay_and_amplitude": "PASS",
+    "ideal_eye_control": "PASS",
+    "threshold_only_negative_control": "PASS",
+    "matched_line_max_abs_error_v": 0.0,
+    "ideal_eye_opening_v": 0.9999999999989995,
+    "negative_control_mismatches": 115,
+    "sample_rate_convergence": "NOT_RUN: model fixes 64 samples/UI; not modified in this experiment",
+    "seed_ensemble": "NOT_RUN: one seed",
+    "physical_validation": "NOT_PERFORMED",
+    "statistical_ber": "NOT_ESTIMATED",
+    "stored_waveform_CSV_alignment": "PASS",
+    "sampled_phase_window_CSV_recalculation": "PASS",
+    "figure_review": "PASS"
+  },
+  "omitted_native_artifacts": [],
+  "files": {
+    "README.md": {
+      "bytes": 4402,
+      "sha256": "e024fb4112b7cb98e89f002a3393e356d26a279d367c1aabb23f5a97f42aeb27"
+    },
+    "plan.json": {
+      "bytes": 4054,
+      "sha256": "b735bb70886e5a308aa08810c7be2b6bcb27070372cf0a58da4892110eb93093"
+    },
+    "requirements.txt": {
+      "bytes": 29,
+      "sha256": "57e74730633249faccf68cf27f4ffd05df5bffb1245dee9b36acce5e4c48019f"
+    },
+    "run_experiment.py": {
+      "bytes": 9661,
+      "sha256": "e4b658bad4826633159f623930b980d4af16bba88226203241f609be7bade508"
+    },
+    "plot_results.py": {
+      "bytes": 6205,
+      "sha256": "c959cf509250920fabb468f05372cb7fa05c24ce299101e725b8e98eca5eeb1e"
+    },
+    "inputs/A.json": {
+      "bytes": 218,
+      "sha256": "92551b44018d7119f2f920dbae3fd44b7e670b99330bfd59faa80288e3009110"
+    },
+    "inputs/B.json": {
+      "bytes": 218,
+      "sha256": "1f6323599fc23fe063cacca10dd57b2fb176d16b6f4952f4d5ec15ad4361a260"
+    },
+    "data/captures.json.gz": {
+      "bytes": 284758,
+      "sha256": "61bfe98e7042b5f356291c2bf7afdc4fe75872c462483ed4ebd86ad165a4dd67"
+    },
+    "data/result.json": {
+      "bytes": 4934,
+      "sha256": "d35dc0d58c2e9018afa5478e57096fc10f88f69d0e2ae6f06ee9ba30a597e8b5"
+    },
+    "data/summary.json": {
+      "bytes": 1574,
+      "sha256": "547aa922b747679a5a496f3fe0f42d21ae08fa4e5cbccddc9704ffafca11c440"
+    },
+    "data/checks.json": {
+      "bytes": 800,
+      "sha256": "9e416976636242927b5d657c5d0b18a9a916cc2ddfebc39e4dc193153250040e"
+    },
+    "data/stimulus.json": {
+      "bytes": 20141,
+      "sha256": "e6853bf3642dc9dbd88d8c6ea5b45796cbac3228c27c42c6ca8394e38ea75c1c"
+    },
+    "data/decision_samples.csv": {
+      "bytes": 24767,
+      "sha256": "c40e89d16d2a80f24423bdb58903178dd06ff22621f9bc7bfc31ad162b487cd9"
+    },
+    "data/phase_envelopes.csv": {
+      "bytes": 11651,
+      "sha256": "da9547ea3ebbd15b41300b9b95d145cd8e41aa1b7b5b7d7ae39d3b2559fc4951"
+    },
+    "data/unit_test_record.json": {
+      "bytes": 778,
+      "sha256": "100e80b79a9f200e1ae2f1744f8225bc392b1bcaee3cd0aadf68b2e9d71a2948"
+    },
+    "figures/01_eye_comparison.png": {
+      "bytes": 618546,
+      "sha256": "83da3d7a654ecd82481fbebfd437c14de1becc73a9d7dbdd986c3bf429f85be6"
+    },
+    "figures/02_sampling_margin.png": {
+      "bytes": 176973,
+      "sha256": "c14e7e3901b5fb818741cb053caba880f69993288a613e76d6c6600f4c9f40a9"
+    },
+    "figures/render_environment.json": {
+      "bytes": 196,
+      "sha256": "6b8f449a601e75f9dd6ec15d2f18e6ed1bd8ee4d021788bbcb028155e80280c2"
+    },
+    "figures/image_audit.json": {
+      "bytes": 774,
+      "sha256": "dc071ff22d1224195c2e9401aca20d89c3134c9f870d93511a70383932553792"
+    },
+    "source_snapshot/fab_lab/__init__.py": {
+      "bytes": 72,
+      "sha256": "6d0823cdd4978fdf111dc0c301211f213e130ef4fb08e60d9058f609e3f9d5f5"
+    },
+    "source_snapshot/fab_lab/ate.py": {
+      "bytes": 5450,
+      "sha256": "61d4bfc23b0c987c6096768f213bd54f5c3d7730cf3f6e9ca67ff6399f3c6cc2"
+    },
+    "source_snapshot/rf_lab/__init__.py": {
+      "bytes": 96,
+      "sha256": "7e0d112be31bdb3657bbb6500b6a684f0bba438199b129cd53d6f5dd3ffc33c9"
+    },
+    "source_snapshot/rf_lab/practice.py": {
+      "bytes": 3696,
+      "sha256": "36c7c0a7a8deaa62b038e3f2fdacdc459dc27043c2b244b73b8645dde3a80b51"
+    },
+    "source_snapshot/rf_lab/model.py": {
+      "bytes": 10964,
+      "sha256": "cbaa7ff772eb444d7265ef98467f7a694a6cad07bf3e5146e1dce3dff0db79bd"
+    }
+  }
+}

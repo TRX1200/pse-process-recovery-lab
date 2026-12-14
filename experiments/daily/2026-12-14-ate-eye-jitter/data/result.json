@@ -1,0 +1,153 @@
+{
+  "experiment_id": "2026-12-14-ate-eye-jitter",
+  "execution_id": "57824b9064cf44d68f3efd5c369d7a72",
+  "server_job_id": null,
+  "execution_note": "Direct Python function execution; generated execution_id is not a server job ID.",
+  "started_at_utc": "2026-12-14T11:06:21.750510+00:00",
+  "finished_at_utc": "2026-12-14T11:06:21.864597+00:00",
+  "environment": {
+    "platform": "Windows-11-10.0.22631-SP0",
+    "python": "3.12.2",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1"
+  },
+  "cases": {
+    "A": {
+      "model": "ate-two-line-pdn-v1",
+      "config": {
+        "strobe_ui": 0.5,
+        "threshold_v": 0.5,
+        "port": "DQ0_RX",
+        "mode": "eye",
+        "seed": 42,
+        "rate_gbps": 8.0,
+        "load_ohm": 50.0,
+        "package_z": 65.0,
+        "jitter_ui": 0.04,
+        "rise_ps": 35.0,
+        "decap_nf": 10.0
+      },
+      "port": "DQ0_RX",
+      "mode": "eye",
+      "x_unit": "UI",
+      "y_unit": "V",
+      "reading": {
+        "중앙 수직 여유 (V)": 0.9163059017963416,
+        "UI (ps)": 125.0,
+        "정렬 지연 (ps)": 201.171875,
+        "판정 시각 (UI)": 0.5,
+        "패턴 불일치 (bit)": 0,
+        "검사한 비트": 237
+      }
+    },
+    "B": {
+      "model": "ate-two-line-pdn-v1",
+      "config": {
+        "strobe_ui": 0.5,
+        "threshold_v": 0.5,
+        "port": "DQ0_RX",
+        "mode": "eye",
+        "seed": 42,
+        "rate_gbps": 8.0,
+        "load_ohm": 50.0,
+        "package_z": 65.0,
+        "jitter_ui": 0.16,
+        "rise_ps": 35.0,
+        "decap_nf": 10.0
+      },
+      "port": "DQ0_RX",
+      "mode": "eye",
+      "x_unit": "UI",
+      "y_unit": "V",
+      "reading": {
+        "중앙 수직 여유 (V)": 0.8555618570721361,
+        "UI (ps)": 125.0,
+        "정렬 지연 (ps)": 201.171875,
+        "판정 시각 (UI)": 0.5,
+        "패턴 불일치 (bit)": 0,
+        "검사한 비트": 237
+      }
+    }
+  },
+  "raw_captures": "captures.json.gz: gzip-compressed full JSON returned by the model, including every x and trace sample",
+  "numerical_sampling": {
+    "samples_per_ui": 64,
+    "source_bits": 256,
+    "retained_bits": 237,
+    "ui_ps": 125.0,
+    "dt_ps": 1.953125,
+    "line_delay_samples": [
+      77,
+      26
+    ],
+    "actual_alignment_ps": 201.171875,
+    "physical_nominal_flight_ps": 200
+  },
+  "summary": {
+    "cases": {
+      "A": {
+        "jitter_ui": 0.04,
+        "jitter_half_range_ps": 5.0,
+        "opening_v": 0.9163059017963416,
+        "margin_window_start_ui": 0.125,
+        "margin_window_end_ui": 1.0,
+        "margin_window_sampled_span_ui": 0.875,
+        "margin_window_sampled_span_ps": 109.375,
+        "min_one_v": 0.9581529509069148,
+        "max_zero_v": 0.04184704911057308,
+        "worst_threshold_margin_v": 0.4581529508894269,
+        "finite_pattern_mismatches": 0,
+        "sampled_bits": 237,
+        "ui_ps": 125.0,
+        "dt_ps": 1.953125,
+        "alignment_delay_ps": 201.171875,
+        "nominal_source_bandwidth_ghz": 9.99140435903028
+      },
+      "B": {
+        "jitter_ui": 0.16,
+        "jitter_half_range_ps": 20.0,
+        "opening_v": 0.8555618570721361,
+        "margin_window_start_ui": 0.234375,
+        "margin_window_end_ui": 0.921875,
+        "margin_window_sampled_span_ui": 0.6875,
+        "margin_window_sampled_span_ps": 85.9375,
+        "min_one_v": 0.924400686199798,
+        "max_zero_v": 0.06883882912766197,
+        "worst_threshold_margin_v": 0.424400686199798,
+        "finite_pattern_mismatches": 0,
+        "sampled_bits": 237,
+        "ui_ps": 125.0,
+        "dt_ps": 1.953125,
+        "alignment_delay_ps": 201.171875,
+        "nominal_source_bandwidth_ghz": 9.99140435903028
+      }
+    },
+    "delta_B_minus_A": {
+      "opening_v": -0.06074404472420558,
+      "worst_threshold_margin_v": -0.03375226468962894,
+      "finite_pattern_mismatches": 0,
+      "margin_window_sampled_span_ui": -0.1875,
+      "margin_window_sampled_span_ps": -23.4375
+    }
+  },
+  "checks": {
+    "source_hashes": "PASS",
+    "single_parameter_change": "PASS",
+    "exact_seed_replay": "PASS",
+    "identical_source_bits_and_scaled_jitter_offsets": "PASS",
+    "jitter_within_declared_bounds": "PASS",
+    "identical_time_axis": "PASS",
+    "shape_and_finite_values": "PASS",
+    "independent_metric_recalculation": "PASS",
+    "matched_line_delay_and_amplitude": "PASS",
+    "ideal_eye_control": "PASS",
+    "threshold_only_negative_control": "PASS",
+    "matched_line_max_abs_error_v": 0.0,
+    "ideal_eye_opening_v": 0.9999999999989995,
+    "negative_control_mismatches": 115,
+    "sample_rate_convergence": "NOT_RUN: model fixes 64 samples/UI; not modified in this experiment",
+    "seed_ensemble": "NOT_RUN: one seed",
+    "physical_validation": "NOT_PERFORMED",
+    "statistical_ber": "NOT_ESTIMATED"
+  }
+}

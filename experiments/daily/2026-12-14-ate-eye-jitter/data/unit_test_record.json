@@ -1,0 +1,16 @@
+{
+  "command": [
+    ".venv/Scripts/python.exe",
+    "-m",
+    "unittest",
+    "fab_lab.tests.test_practice.PracticeTests.test_matched_line_and_local_echo",
+    "fab_lab.tests.test_practice.PracticeTests.test_eye_ideal_and_bandwidth",
+    "-v"
+  ],
+  "started_at_utc": "2026-12-14T11:06:37.760540+00:00",
+  "finished_at_utc": "2026-12-14T11:06:38.736342+00:00",
+  "exit_code": 0,
+  "status": "PASS",
+  "stdout": "",
+  "stderr": "test_matched_line_and_local_echo (fab_lab.tests.test_practice.PracticeTests.test_matched_line_and_local_echo) ... ok\ntest_eye_ideal_and_bandwidth (fab_lab.tests.test_practice.PracticeTests.test_eye_ideal_and_bandwidth) ... ok\n\n----------------------------------------------------------------------\nRan 2 tests in 0.082s\n\nOK\n"
+}

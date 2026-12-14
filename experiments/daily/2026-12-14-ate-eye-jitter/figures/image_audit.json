@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "reviewed_at_utc": "2026-12-14T11:08:25.897437+00:00",
+  "files": [
+    {
+      "file": "01_eye_comparison.png",
+      "pixels": [
+        2080,
+        1120
+      ],
+      "dpi": [
+        159.9946,
+        159.9946
+      ],
+      "sha256": "83da3d7a654ecd82481fbebfd437c14de1becc73a9d7dbdd986c3bf429f85be6"
+    },
+    {
+      "file": "02_sampling_margin.png",
+      "pixels": [
+        2080,
+        1440
+      ],
+      "dpi": [
+        159.9946,
+        159.9946
+      ],
+      "sha256": "c14e7e3901b5fb818741cb053caba880f69993288a613e76d6c6600f4c9f40a9"
+    }
+  ],
+  "note": "Inspected both final PNGs: shared eye axes, readable captions and scales, fixed strobe/threshold and boundary-limited phase span labeled."
+}

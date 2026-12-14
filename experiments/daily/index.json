@@ -9,8 +9,8 @@
     "etch",
     "tsv_process_sequence"
   ],
-  "last_completed_date": "2026-12-13",
-  "next_topic": "ate_si_pi",
+  "last_completed_date": "2026-12-14",
+  "next_topic": "gaa_free_process",
   "experiments": [
     {
       "id": "2026-11-16-rf-capacitor-step",
@@ -221,6 +221,17 @@
       "finished_at_utc": "2026-12-13T11:01:15.794550+00:00",
       "plan_sha256": "29fecc73f80288868af12f3bbdcf2b5b070395736b0294899e537faecc918b10",
       "changed_parameter": "Matching-coil Q 100 to 25; fixed L, C, prescribed load, 13.56 MHz and 300 W forward power"
+    },
+    {
+      "id": "2026-12-14-ate-eye-jitter",
+      "date": "2026-12-14",
+      "topic": "ate_si_pi",
+      "status": "completed",
+      "path": "2026-12-14-ate-eye-jitter/",
+      "execution_id": "57824b9064cf44d68f3efd5c369d7a72",
+      "finished_at_utc": "2026-12-14T11:06:21.864597+00:00",
+      "plan_sha256": "b735bb70886e5a308aa08810c7be2b6bcb27070372cf0a58da4892110eb93093",
+      "changed_parameter": "Uniform TX boundary jitter half-range ±0.04 to ±0.16 UI at fixed 8 Gb/s, 35 ps rise time, 0.5 UI strobe and seed 42"
     }
   ]
 }

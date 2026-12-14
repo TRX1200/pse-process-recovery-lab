@@ -1,0 +1,47 @@
+{
+  "cases": {
+    "A": {
+      "jitter_ui": 0.04,
+      "jitter_half_range_ps": 5.0,
+      "opening_v": 0.9163059017963416,
+      "margin_window_start_ui": 0.125,
+      "margin_window_end_ui": 1.0,
+      "margin_window_sampled_span_ui": 0.875,
+      "margin_window_sampled_span_ps": 109.375,
+      "min_one_v": 0.9581529509069148,
+      "max_zero_v": 0.04184704911057308,
+      "worst_threshold_margin_v": 0.4581529508894269,
+      "finite_pattern_mismatches": 0,
+      "sampled_bits": 237,
+      "ui_ps": 125.0,
+      "dt_ps": 1.953125,
+      "alignment_delay_ps": 201.171875,
+      "nominal_source_bandwidth_ghz": 9.99140435903028
+    },
+    "B": {
+      "jitter_ui": 0.16,
+      "jitter_half_range_ps": 20.0,
+      "opening_v": 0.8555618570721361,
+      "margin_window_start_ui": 0.234375,
+      "margin_window_end_ui": 0.921875,
+      "margin_window_sampled_span_ui": 0.6875,
+      "margin_window_sampled_span_ps": 85.9375,
+      "min_one_v": 0.924400686199798,
+      "max_zero_v": 0.06883882912766197,
+      "worst_threshold_margin_v": 0.424400686199798,
+      "finite_pattern_mismatches": 0,
+      "sampled_bits": 237,
+      "ui_ps": 125.0,
+      "dt_ps": 1.953125,
+      "alignment_delay_ps": 201.171875,
+      "nominal_source_bandwidth_ghz": 9.99140435903028
+    }
+  },
+  "delta_B_minus_A": {
+    "opening_v": -0.06074404472420558,
+    "worst_threshold_margin_v": -0.03375226468962894,
+    "finite_pattern_mismatches": 0,
+    "margin_window_sampled_span_ui": -0.1875,
+    "margin_window_sampled_span_ps": -23.4375
+  }
+}
