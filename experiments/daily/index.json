@@ -9,8 +9,8 @@
     "etch",
     "tsv_process_sequence"
   ],
-  "last_completed_date": "2026-12-14",
-  "next_topic": "gaa_free_process",
+  "last_completed_date": "2026-12-15",
+  "next_topic": "pecvd",
   "experiments": [
     {
       "id": "2026-11-16-rf-capacitor-step",
@@ -232,6 +232,17 @@
       "finished_at_utc": "2026-12-14T11:06:21.864597+00:00",
       "plan_sha256": "b735bb70886e5a308aa08810c7be2b6bcb27070372cf0a58da4892110eb93093",
       "changed_parameter": "Uniform TX boundary jitter half-range ±0.04 to ±0.16 UI at fixed 8 Gb/s, 35 ps rise time, 0.5 UI strobe and seed 42"
+    },
+    {
+      "id": "2026-12-15-gaa-tin-cycles",
+      "date": "2026-12-15",
+      "topic": "gaa_free_process",
+      "status": "completed",
+      "path": "2026-12-15-gaa-tin-cycles/",
+      "execution_id": "c22fdebf6083450bb299b0d9ba20eaf9",
+      "finished_at_utc": "2026-12-15T11:00:04.125133+00:00",
+      "plan_sha256": "0e125e4b538263bde655ea5f42b262a280d41ea926eb9904906976d66c3f29bd",
+      "changed_parameter": "GAA TiN cycles 40 to 80; fixed release, 40 HfO2 cycles, 4 nm material grid"
     }
   ]
 }

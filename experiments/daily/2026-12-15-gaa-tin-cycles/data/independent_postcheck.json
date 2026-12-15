@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "changed_voxels": 4096,
+  "changed_voxels_in_roi": 0,
+  "cell_volume_nm3": 64,
+  "source": "Final NPZ arrays; ROI rebuilt from saved axes and frozen plan."
+}

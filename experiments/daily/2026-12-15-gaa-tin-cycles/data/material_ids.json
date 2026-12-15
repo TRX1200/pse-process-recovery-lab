@@ -1,0 +1,42 @@
+[
+  {
+    "id": 0,
+    "name": "Void",
+    "color": "#122333"
+  },
+  {
+    "id": 1,
+    "name": "Si",
+    "color": "#74a3be"
+  },
+  {
+    "id": 2,
+    "name": "SiGe",
+    "color": "#cd91b6"
+  },
+  {
+    "id": 3,
+    "name": "SiO2",
+    "color": "#bccbd4"
+  },
+  {
+    "id": 4,
+    "name": "HfO2",
+    "color": "#eed58c"
+  },
+  {
+    "id": 5,
+    "name": "TiN",
+    "color": "#69c7b2"
+  },
+  {
+    "id": 6,
+    "name": "Si3N4",
+    "color": "#9989c8"
+  },
+  {
+    "id": 7,
+    "name": "Cu",
+    "color": "#e69a65"
+  }
+]
