@@ -1,0 +1,16 @@
+{
+  "command": [
+    ".venv/Scripts/python.exe",
+    "-m",
+    "unittest",
+    "studio_lab.tests.test_studio.SchemaTests.test_high_resolution_limits_are_explicit",
+    "studio_lab.tests.test_studio.SchemaTests.test_vertical_probe_triangle_plane",
+    "-v"
+  ],
+  "started_at_utc": "2026-12-16T11:00:14.806699+00:00",
+  "finished_at_utc": "2026-12-16T11:00:15.674422+00:00",
+  "exit_code": 0,
+  "status": "PASS",
+  "stdout": "",
+  "stderr": "test_high_resolution_limits_are_explicit (studio_lab.tests.test_studio.SchemaTests.test_high_resolution_limits_are_explicit) ... ok\ntest_vertical_probe_triangle_plane (studio_lab.tests.test_studio.SchemaTests.test_vertical_probe_triangle_plane) ... ok\n\n----------------------------------------------------------------------\nRan 2 tests in 0.000s\n\nOK\n"
+}

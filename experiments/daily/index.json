@@ -9,8 +9,8 @@
     "etch",
     "tsv_process_sequence"
   ],
-  "last_completed_date": "2026-12-15",
-  "next_topic": "pecvd",
+  "last_completed_date": "2026-12-16",
+  "next_topic": "etch",
   "experiments": [
     {
       "id": "2026-11-16-rf-capacitor-step",
@@ -243,6 +243,17 @@
       "finished_at_utc": "2026-12-15T11:00:04.125133+00:00",
       "plan_sha256": "0e125e4b538263bde655ea5f42b262a280d41ea926eb9904906976d66c3f29bd",
       "changed_parameter": "GAA TiN cycles 40 to 80; fixed release, 40 HfO2 cycles, 4 nm material grid"
+    },
+    {
+      "id": "2026-12-16-pecvd-trench-width",
+      "date": "2026-12-16",
+      "topic": "pecvd",
+      "status": "completed",
+      "path": "2026-12-16-pecvd-trench-width/",
+      "execution_id": "efa48491e24b49538aa3bbd4505ecefd",
+      "finished_at_utc": "2026-12-16T11:00:03.213843+00:00",
+      "plan_sha256": "bfe0b16a7ffd5257874a17cd096e8ade52b3efd23582bbd72efc3dc9c8e36f10",
+      "changed_parameter": "Initial PECVD trench width 200 to 120 nm at fixed 200 nm depth, 20 s, growth coefficients, grid and seed"
     }
   ]
 }

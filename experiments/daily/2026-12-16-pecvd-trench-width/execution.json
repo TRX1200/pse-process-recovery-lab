@@ -1,0 +1,52 @@
+{
+  "execution_id": "efa48491e24b49538aa3bbd4505ecefd",
+  "id_kind": "Generated experiment ID; direct engine call, not server job ID",
+  "started_at_utc": "2026-12-16T11:00:00.922642+00:00",
+  "scheduled_at_kst": "2026-12-16T20:00:00+09:00",
+  "plan_sha256": "bfe0b16a7ffd5257874a17cd096e8ade52b3efd23582bbd72efc3dc9c8e36f10",
+  "historical_results_reused": false,
+  "versions": {
+    "ViennaPS": "4.6.2",
+    "ViennaLS": "5.8.5",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "python": "3.12.2",
+    "platform": "Windows-11-10.0.22631-SP0"
+  },
+  "runs": {
+    "A": {
+      "started_at_utc": "2026-12-16T11:00:00.957506+00:00",
+      "finished_at_utc": "2026-12-16T11:00:01.752535+00:00",
+      "run_hash": "380b749855ec7ab88993d4acc9c2cdccaf511bb85c5affade851282d7490923f",
+      "elapsed_s": 0.7016158999758773,
+      "frames": 6,
+      "raw_sha256": "e00d5a58f86edd9b83266ce1dff24e0fd1bb744de04912921078e052823703b6"
+    },
+    "B": {
+      "started_at_utc": "2026-12-16T11:00:01.756535+00:00",
+      "finished_at_utc": "2026-12-16T11:00:02.395090+00:00",
+      "run_hash": "20de407ad11b70beeb1d3b2fdc604e065dc89374c3424f7988ade7966a317a10",
+      "elapsed_s": 0.5649716999614611,
+      "frames": 6,
+      "raw_sha256": "78719be547927bf6d4bcd2b732f495cd36bfcaf8820c53e10bdd0d22a6c99581"
+    },
+    "A_replay": {
+      "started_at_utc": "2026-12-16T11:00:02.399109+00:00",
+      "finished_at_utc": "2026-12-16T11:00:03.077792+00:00",
+      "run_hash": "380b749855ec7ab88993d4acc9c2cdccaf511bb85c5affade851282d7490923f",
+      "elapsed_s": 0.5999267000006512,
+      "frames": 6,
+      "raw_sha256": "118153308af409acacef19fa2a33a3f74cdb114c1983f5a593d84de99f09e37c"
+    },
+    "zero_rates": {
+      "started_at_utc": "2026-12-16T11:00:03.083808+00:00",
+      "finished_at_utc": "2026-12-16T11:00:03.193415+00:00",
+      "run_hash": "183624601761f94abfd517accf73505eba89510095bc3d1c4d57abc8bb715e5c",
+      "elapsed_s": 0.035680499975569546,
+      "frames": 6,
+      "raw_sha256": "bfa802ec221cb57ace2461ddb63bbeebec6ba2d4e44e36a339d888839430af79"
+    }
+  },
+  "state": "COMPLETE",
+  "finished_at_utc": "2026-12-16T11:00:03.213843+00:00"
+}

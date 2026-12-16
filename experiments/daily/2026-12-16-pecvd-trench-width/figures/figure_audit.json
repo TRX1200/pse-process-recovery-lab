@@ -1,0 +1,34 @@
+{
+  "visual_review": "PASS",
+  "reviewed_at_utc": "2026-12-16T11:01:53.751386+00:00",
+  "files": [
+    {
+      "file": "01_surface_sections.png",
+      "pixels": [
+        2160,
+        990
+      ],
+      "opaque": true,
+      "sha256": "a2ff03f89b1b64858773668ef48303465a83eedc1f9a8d78537ba79ab6b53ad0"
+    },
+    {
+      "file": "02_probe_time_series.png",
+      "pixels": [
+        2160,
+        990
+      ],
+      "opaque": true,
+      "sha256": "8e10d9b3a4521b8137857fa93a0806f534ff82e07014f497475648e2a883a395"
+    },
+    {
+      "file": "03_native_surfaces.png",
+      "pixels": [
+        2160,
+        1080
+      ],
+      "opaque": true,
+      "sha256": "5bbf4b78c646adbec12433b5c7d7dcf943ef444433bcbf50e3c31c3ed012819a"
+    }
+  ],
+  "notes": "All three figures inspected. Rechecked relocated shoulder annotation, separate initial profiles, common time axes and 3D height scale."
+}
