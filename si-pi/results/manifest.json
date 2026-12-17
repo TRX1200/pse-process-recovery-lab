@@ -1,0 +1,175 @@
+{
+  "classification": "Synthetic educational simulation",
+  "runtime": {
+    "python": "3.12.16",
+    "numpy": "2.1.3",
+    "matplotlib": "3.11.0"
+  },
+  "source_sha256": {
+    "model.py": "ef05da0f49eddf783de88ae22ffc5dd4f0721be92640d720f436be9b120f5ef2",
+    "run_study.py": "3ed891b41ddc30b4e5c9db1c635b75384b573f48b0b68226155edfcdce02179c"
+  },
+  "metrics": {
+    "si": {
+      "cases": [
+        {
+          "id": "matched",
+          "package_z0_ohm": 50,
+          "board_r_ohm_m": 0,
+          "load_ohm": 50,
+          "eye_height_v": 0.9627199443301149,
+          "worst_threshold_margin_v": 0.48135980713328563,
+          "bit_errors": 0,
+          "bits_scored": 224,
+          "alignment_ps": 200.0,
+          "nyquist_ghz": 4.0,
+          "s11_magnitude_at_nyquist": 1.2412670766236366e-16,
+          "insertion_loss_db_at_nyquist": 9.643274665532871e-16,
+          "peak_scattering_power_fraction": 1.0000000000000009,
+          "padding_max_difference_v": 1.0773677892534109e-08
+        },
+        {
+          "id": "mismatch",
+          "package_z0_ohm": 65,
+          "board_r_ohm_m": 0,
+          "load_ohm": 50,
+          "eye_height_v": 0.9293283277738263,
+          "worst_threshold_margin_v": 0.46466392274793666,
+          "bit_errors": 0,
+          "bits_scored": 224,
+          "alignment_ps": 200.0,
+          "nyquist_ghz": 4.0,
+          "s11_magnitude_at_nyquist": 0.24472128756504624,
+          "insertion_loss_db_at_nyquist": 0.2682063870460467,
+          "peak_scattering_power_fraction": 1.0000000000000009,
+          "padding_max_difference_v": 1.072501526053369e-08
+        },
+        {
+          "id": "lossy",
+          "package_z0_ohm": 65,
+          "board_r_ohm_m": 350,
+          "load_ohm": 50,
+          "eye_height_v": 0.850575496714188,
+          "worst_threshold_margin_v": 0.38654181837189405,
+          "bit_errors": 0,
+          "bits_scored": 224,
+          "alignment_ps": 200.0,
+          "nyquist_ghz": 4.0,
+          "s11_magnitude_at_nyquist": 0.21934770957225275,
+          "insertion_loss_db_at_nyquist": 0.9731965998821634,
+          "peak_scattering_power_fraction": 0.8722609266801743,
+          "padding_max_difference_v": 9.859605351429053e-09
+        },
+        {
+          "id": "lossy_load65",
+          "package_z0_ohm": 65,
+          "board_r_ohm_m": 350,
+          "load_ohm": 65,
+          "eye_height_v": 0.9921758887171415,
+          "worst_threshold_margin_v": 0.4693447266564974,
+          "bit_errors": 0,
+          "bits_scored": 224,
+          "alignment_ps": 200.0,
+          "nyquist_ghz": 4.0,
+          "s11_magnitude_at_nyquist": 0.21934770957225275,
+          "insertion_loss_db_at_nyquist": 0.9731965998821634,
+          "peak_scattering_power_fraction": 0.8722609266801743,
+          "padding_max_difference_v": 1.1196539654469363e-08
+        }
+      ],
+      "numerics": {
+        "dt_s": 1.953125e-12,
+        "nfft": 65536,
+        "seed": 42,
+        "fft_padding_check_v": 0.001
+      }
+    },
+    "pi": {
+      "cases": [
+        {
+          "id": "cap10",
+          "die_cap_nf": 10,
+          "die_esr_ohm": 0.012,
+          "max_die_impedance_ohm": 1.911405348728671,
+          "max_impedance_frequency_mhz": 55.23785027279898,
+          "sampled_target_pass": false,
+          "max_die_droop_mv": 123.27340463892756,
+          "die_droop_time_ns": 25.2,
+          "max_board_droop_mv": 43.690083008780064,
+          "padding_max_difference_v": 2.3060946159505873e-08,
+          "max_pre_event_artifact_v": 7.84107653233751e-08,
+          "min_passivity_eigenvalue_ohm": 0.00517098016726487
+        },
+        {
+          "id": "cap30",
+          "die_cap_nf": 30,
+          "die_esr_ohm": 0.012,
+          "max_die_impedance_ohm": 0.5339696401531469,
+          "max_impedance_frequency_mhz": 33.85115636661205,
+          "sampled_target_pass": false,
+          "max_die_droop_mv": 73.1287170349362,
+          "die_droop_time_ns": 28.925000000000004,
+          "max_board_droop_mv": 33.47521905581378,
+          "padding_max_difference_v": 2.831023704981568e-08,
+          "max_pre_event_artifact_v": 6.774972099651833e-08,
+          "min_passivity_eigenvalue_ohm": 0.005170210966425783
+        },
+        {
+          "id": "cap60",
+          "die_cap_nf": 60,
+          "die_esr_ohm": 0.012,
+          "max_die_impedance_ohm": 0.22416752881108157,
+          "max_impedance_frequency_mhz": 500.0,
+          "sampled_target_pass": false,
+          "max_die_droop_mv": 60.33112205967817,
+          "die_droop_time_ns": 20.525,
+          "max_board_droop_mv": 26.59791746355552,
+          "padding_max_difference_v": 3.855708486895978e-08,
+          "max_pre_event_artifact_v": 7.062768394788615e-08,
+          "min_passivity_eigenvalue_ohm": 0.00517001865402051
+        },
+        {
+          "id": "cap30_damped",
+          "die_cap_nf": 30,
+          "die_esr_ohm": 0.06,
+          "max_die_impedance_ohm": 0.2556755061742022,
+          "max_impedance_frequency_mhz": 34.511839756389435,
+          "sampled_target_pass": false,
+          "max_die_droop_mv": 72.41207187369106,
+          "die_droop_time_ns": 20.575,
+          "max_board_droop_mv": 29.172946622026092,
+          "padding_max_difference_v": 1.1525842552725582e-08,
+          "max_pre_event_artifact_v": 6.129986802601121e-08,
+          "min_passivity_eigenvalue_ohm": 0.0052901369518117865
+        }
+      ],
+      "numerics": {
+        "dt_s": 2.5e-11,
+        "nfft": 32768,
+        "fft_padding_check_v": 0.0001,
+        "assessment_band_hz": [
+          1000000,
+          500000000
+        ],
+        "target_ohm": 0.1
+      }
+    }
+  },
+  "artifacts_sha256": {
+    "inputs.json": "333ad5ec9fdde043e3cc3a1da0fd8f75e6e04314d4907e657763be552a97335d",
+    "pi/cap10.npz": "72d6efe911ea86fa5d9c3b0f056db2c94126ba65135d3272ce505baa732d8e08",
+    "pi/cap30.npz": "c3d12c29abba7d966bfe5dfe7f614214639b084e5549e23054c117c860e24d01",
+    "pi/cap30_damped.npz": "35abca393751fa5da4ca9624e101f7607a062770ef58f843aab1e9b7d93e3594",
+    "pi/cap60.npz": "eea08070b83650706d7aec5de4461b13db79130ad5c3a0499b56fa0c33d57b22",
+    "pi/load_transient.png": "a4a2d2647e3a1c9913c4b6ea0ea4c31642dcea2c07ef5ff3a83929fe23be029d",
+    "pi/pdn_impedance.png": "cdef9900fa316dc64fd2fa61a5ffcf1bc49b2b2e6298c8890c6ea2190e6e64d4",
+    "pi/summary.csv": "e5d2c5d342d244c60231ab8c9b2cb657c17b41304553408ffaeb945c9ab849e9",
+    "si/eye_comparison.png": "ec45cfd4fcde1b98f773cee070a53a36d9588cfe0d960f187e3499f2b7b41379",
+    "si/frequency_response.png": "3602204aa212fa6e614e8a8db7ec7d6db1dee41fb9a046bdbfa13592ed1144b0",
+    "si/lossy.npz": "6254ae7ab6636ae0e857dce718d20fb90a1a18f1e5db51facc360c920a57a3db",
+    "si/lossy_load65.npz": "ab385f30c833bc819dc3237e036c4289ae9b54772c024b1d3a911b7a8e5dacd8",
+    "si/matched.npz": "6f5bda2b5e8017e5cf7308689a8fa436465aa831fb9b10c364618e243188e78c",
+    "si/mismatch.npz": "a588592eb6b9c921b71f7c16362451420111a10f45a8b14bdad00aafa7546eff",
+    "si/summary.csv": "2509c4a919af0f1089b452c9a30ab66809fbf511ea8fb89f3180daabc3266767"
+  }
+}
