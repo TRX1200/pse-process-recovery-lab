@@ -1,0 +1,54 @@
+{
+  "A": {
+    "case": "A",
+    "time_s": 4.0,
+    "stage": "etch",
+    "center_z_nm": -46.846691,
+    "near_edge_z_nm": -38.2664747153516,
+    "center_recession_nm": 46.846691,
+    "near_edge_recession_nm": 38.2664747153516,
+    "edge_minus_center_recession_nm": -8.580216284648401,
+    "edge_to_center_recession_ratio": 0.8168447738464942,
+    "outer_surface_nodes": 819,
+    "outer_surface_triangles": 1520
+  },
+  "B": {
+    "case": "B",
+    "time_s": 4.0,
+    "stage": "etch",
+    "center_z_nm": -47.774557,
+    "near_edge_z_nm": -37.6318173876459,
+    "center_recession_nm": 47.774557,
+    "near_edge_recession_nm": 37.6318173876459,
+    "edge_minus_center_recession_nm": -10.142739612354099,
+    "edge_to_center_recession_ratio": 0.7876957893643243,
+    "outer_surface_nodes": 819,
+    "outer_surface_triangles": 1520
+  },
+  "A_replay": {
+    "case": "A_replay",
+    "time_s": 4.0,
+    "stage": "etch",
+    "center_z_nm": -46.846691,
+    "near_edge_z_nm": -38.2664747153516,
+    "center_recession_nm": 46.846691,
+    "near_edge_recession_nm": 38.2664747153516,
+    "edge_minus_center_recession_nm": -8.580216284648401,
+    "edge_to_center_recession_ratio": 0.8168447738464942,
+    "outer_surface_nodes": 819,
+    "outer_surface_triangles": 1520
+  },
+  "zero_time": {
+    "case": "zero_time",
+    "time_s": 0.0,
+    "stage": "etch",
+    "center_z_nm": -0.0,
+    "near_edge_z_nm": -0.0,
+    "center_recession_nm": 0.0,
+    "near_edge_recession_nm": 0.0,
+    "edge_minus_center_recession_nm": 0.0,
+    "edge_to_center_recession_ratio": null,
+    "outer_surface_nodes": 735,
+    "outer_surface_triangles": 1360
+  }
+}

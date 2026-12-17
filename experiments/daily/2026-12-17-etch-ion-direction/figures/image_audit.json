@@ -1,0 +1,32 @@
+{
+  "visual_review": "PASS",
+  "decoded": "PASS",
+  "reviewed_at_utc": "2026-12-17T11:03:51.527052+00:00",
+  "review_scope": "Reviewed titles, A/B labels, axes, units, time series and 3D orientation on rendered images.",
+  "images": [
+    {
+      "file": "01_surface_sections.png",
+      "pixels": [
+        2160,
+        1044
+      ],
+      "sha256": "25844eb0647a28382ebbbe6b03cd933511665920274e336784e39009e05504d4"
+    },
+    {
+      "file": "02_probe_time_series.png",
+      "pixels": [
+        2160,
+        1044
+      ],
+      "sha256": "9767f8632127f48501180b7d45c5898f36c3c5625dcd23e8d2361ac53f5d1bec"
+    },
+    {
+      "file": "03_native_surfaces.png",
+      "pixels": [
+        2160,
+        1080
+      ],
+      "sha256": "cca56d1ee37f1b77e2831905a4c415230f6d42eb6ca3ff4982267191e6200cce"
+    }
+  ]
+}

@@ -9,8 +9,8 @@
     "etch",
     "tsv_process_sequence"
   ],
-  "last_completed_date": "2026-12-16",
-  "next_topic": "etch",
+  "last_completed_date": "2026-12-17",
+  "next_topic": "tsv_process_sequence",
   "experiments": [
     {
       "id": "2026-11-16-rf-capacitor-step",
@@ -254,6 +254,17 @@
       "finished_at_utc": "2026-12-16T11:00:03.213843+00:00",
       "plan_sha256": "bfe0b16a7ffd5257874a17cd096e8ade52b3efd23582bbd72efc3dc9c8e36f10",
       "changed_parameter": "Initial PECVD trench width 200 to 120 nm at fixed 200 nm depth, 20 s, growth coefficients, grid and seed"
+    },
+    {
+      "id": "2026-12-17-etch-ion-direction",
+      "date": "2026-12-17",
+      "topic": "etch",
+      "status": "completed",
+      "path": "2026-12-17-etch-ion-direction/",
+      "execution_id": "1f5d0974206846309cfc91f0e24fa20e",
+      "finished_at_utc": "2026-12-17T11:02:25.706195+00:00",
+      "plan_sha256": "abd03c86993299726f0d7cd68b45271c7bf7ad497f6dc7ea7c8a8531966587f0",
+      "changed_parameter": "Ion angular cos-power exponent 50 to 10; fixed 4 s, 100 eV, ion/F/O flux, 20 nm grid and seed"
     }
   ]
 }
