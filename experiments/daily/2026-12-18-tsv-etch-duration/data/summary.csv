@@ -1,0 +1,3 @@
+case,etch_time_s,etch_removed_um,residual_si_floor_um,bond_lower_z_um,bond_upper_z_um,lower_pad_um2,upper_interface_overlap_um2,through_connected,path_length_um,bulk_resistance_mohm,independent_resistance_mohm
+A,32.0,32.0,0.0,33.0,37.0,156.0,156.0,True,70.0,7.538461538461537,7.538461538461538
+B,28.0,28.0,4.0,33.0,37.0,156.0,0.0,False,,,

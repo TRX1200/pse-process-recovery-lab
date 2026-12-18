@@ -1,0 +1,32 @@
+{
+  "execution_id": "71f653f3948549228474b861259a6989",
+  "id_kind": "Generated experiment ID from direct engine invocation",
+  "scheduled_at_kst": "2026-12-18T20:00:00+09:00",
+  "started_at_utc": "2026-12-18T11:01:08.728005+00:00",
+  "plan_sha256": "c2b07e586bef562660e59be7e9eeccddefe07ac8946e2744d5d986153f01dd2b",
+  "historical_results_reused": false,
+  "state": "COMPLETE",
+  "runs": {
+    "A": {
+      "started_at_utc": "2026-12-18T11:01:08.798641+00:00",
+      "finished_at_utc": "2026-12-18T11:01:08.905971+00:00",
+      "run_hash": "9b03c2a595fc735022ecec17c5f77c50f4dd5d49dbf6333a0ee51339aabe2639",
+      "frames": 11,
+      "raw_sha256": "1a0b01b1fd1dc84d057eb3749e114f38dda362dfa40ea104cd6954fd350bff6e"
+    },
+    "B": {
+      "started_at_utc": "2026-12-18T11:01:09.019522+00:00",
+      "finished_at_utc": "2026-12-18T11:01:09.101045+00:00",
+      "run_hash": "ea0a8ff23ca87a4bf255825be289e1a3d09f154cb68e88eca623a25cf9dd9ea6",
+      "frames": 11,
+      "raw_sha256": "d632a199685794c6f16d6f0b880b92415c977594744bfce91644a2466385b8c0"
+    }
+  },
+  "versions": {
+    "python": "3.12.2",
+    "platform": "Windows-11-10.0.22631-SP0",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1"
+  },
+  "finished_at_utc": "2026-12-18T11:01:09.224664+00:00"
+}

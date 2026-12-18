@@ -1,0 +1,24 @@
+{
+  "reviewed_at_utc": "2026-12-18T11:04:05.801341+00:00",
+  "visual_review": "PASS",
+  "decoded": "PASS",
+  "scope": "Inspected A/B labels, units, extents, interface lines and material legend in the rendered PNGs",
+  "images": [
+    {
+      "file": "01_tsv_sections.png",
+      "pixels": [
+        1728,
+        1620
+      ],
+      "sha256": "a81adaf90b09aa864f5d1abbd13c3cf7f67fdf91231c01d4d0d47324c3c548d8"
+    },
+    {
+      "file": "02_tsv_connectivity.png",
+      "pixels": [
+        1944,
+        1044
+      ],
+      "sha256": "0462c7580701e7409531c88a6bca08c020ac61423b5d420ee33edf56d885a34a"
+    }
+  ]
+}

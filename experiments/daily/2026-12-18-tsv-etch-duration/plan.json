@@ -1,0 +1,353 @@
+{
+  "id": "2026-12-18-tsv-etch-duration",
+  "topic": "tsv_process_sequence",
+  "date_kst": "2026-12-18",
+  "label": "Personal learning simulation; AI agent executed; no wafer or ATE data",
+  "scheduled_at_kst": "2026-12-18T20:00:00+09:00",
+  "heartbeat_at_utc": "2026-12-18T10:58:41.683Z",
+  "prepared_at_utc": "2026-12-18T10:59:41.628028+00:00",
+  "question": "How does shortening directional silicon etch time from 32 s to 28 s affect silicon remaining at the via floor and modeled through-stack Cu continuity?",
+  "hypothesis": "At fixed 1 um/s for a 32 um Si substrate, a 28 s etch would leave four 1 um Si cells under the opening. With all subsequent steps fixed, the remaining Si floor should interrupt the through-stack Cu path.",
+  "changed_parameter": "steps[1].params.time",
+  "values_s": {
+    "A": 32,
+    "B": 28
+  },
+  "cases": {
+    "A": {
+      "model": "fab",
+      "name": "TSV through-etch duration comparison",
+      "domain": {
+        "nx": 40,
+        "ny": 40,
+        "nz": 80,
+        "dx": 1000.0,
+        "substrate": 32000.0,
+        "box": 0.0,
+        "active": 0.0
+      },
+      "steps": [
+        {
+          "op": "mask",
+          "label": "TSV 개구",
+          "enabled": true,
+          "params": {
+            "pattern": "circle",
+            "invert": "inside",
+            "cx": 0.0,
+            "cy": 0.0,
+            "width": 16000.0,
+            "length": 40.0,
+            "pitch": 64.0,
+            "count": 2
+          }
+        },
+        {
+          "op": "etch",
+          "label": "Through-Si etch",
+          "enabled": true,
+          "params": {
+            "material": "Si",
+            "mode": "directional",
+            "rate": 1000.0,
+            "time": 32.0,
+            "selectivity": 1000.0
+          }
+        },
+        {
+          "op": "mask",
+          "label": "입력 마스크",
+          "enabled": true,
+          "params": {
+            "pattern": "all",
+            "invert": "inside",
+            "cx": 0.0,
+            "cy": 0.0,
+            "width": 40.0,
+            "length": 40.0,
+            "pitch": 64.0,
+            "count": 2
+          }
+        },
+        {
+          "op": "deposit",
+          "label": "이상적 TSV 절연 liner",
+          "enabled": true,
+          "params": {
+            "material": "SiO2",
+            "cycles": 10,
+            "gpc": 100.0,
+            "exposure": 20.0,
+            "k": 1.0
+          }
+        },
+        {
+          "op": "mask",
+          "label": "Cu fill 개구",
+          "enabled": true,
+          "params": {
+            "pattern": "circle",
+            "invert": "inside",
+            "cx": 0.0,
+            "cy": 0.0,
+            "width": 14000.0,
+            "length": 40.0,
+            "pitch": 64.0,
+            "count": 2
+          }
+        },
+        {
+          "op": "fill",
+          "label": "이상적 Cu fill",
+          "enabled": true,
+          "params": {
+            "material": "Cu",
+            "height": 33000.0
+          }
+        },
+        {
+          "op": "measure",
+          "label": "단일 TSV 검사",
+          "enabled": true,
+          "params": {}
+        },
+        {
+          "op": "bond",
+          "label": "Die stacking / ideal bond",
+          "enabled": true,
+          "params": {
+            "gap": 4000.0,
+            "offset_x": 0.0,
+            "offset_y": 0.0
+          }
+        },
+        {
+          "op": "measure",
+          "label": "적층 / 정렬 검사",
+          "enabled": true,
+          "params": {}
+        },
+        {
+          "op": "test",
+          "label": "IC / EDS learning test",
+          "enabled": true,
+          "params": {
+            "kind": "tsv",
+            "vdd": 1.0,
+            "vtn": 0.3,
+            "vtp": 0.35,
+            "mun": 300.0,
+            "mup": 150.0,
+            "eot": 4.0,
+            "W": 80.0,
+            "L": 40.0,
+            "rho": 1.68e-08,
+            "fault": "none"
+          }
+        }
+      ]
+    },
+    "B": {
+      "model": "fab",
+      "name": "TSV through-etch duration comparison",
+      "domain": {
+        "nx": 40,
+        "ny": 40,
+        "nz": 80,
+        "dx": 1000.0,
+        "substrate": 32000.0,
+        "box": 0.0,
+        "active": 0.0
+      },
+      "steps": [
+        {
+          "op": "mask",
+          "label": "TSV 개구",
+          "enabled": true,
+          "params": {
+            "pattern": "circle",
+            "invert": "inside",
+            "cx": 0.0,
+            "cy": 0.0,
+            "width": 16000.0,
+            "length": 40.0,
+            "pitch": 64.0,
+            "count": 2
+          }
+        },
+        {
+          "op": "etch",
+          "label": "Through-Si etch",
+          "enabled": true,
+          "params": {
+            "material": "Si",
+            "mode": "directional",
+            "rate": 1000.0,
+            "time": 28.0,
+            "selectivity": 1000.0
+          }
+        },
+        {
+          "op": "mask",
+          "label": "입력 마스크",
+          "enabled": true,
+          "params": {
+            "pattern": "all",
+            "invert": "inside",
+            "cx": 0.0,
+            "cy": 0.0,
+            "width": 40.0,
+            "length": 40.0,
+            "pitch": 64.0,
+            "count": 2
+          }
+        },
+        {
+          "op": "deposit",
+          "label": "이상적 TSV 절연 liner",
+          "enabled": true,
+          "params": {
+            "material": "SiO2",
+            "cycles": 10,
+            "gpc": 100.0,
+            "exposure": 20.0,
+            "k": 1.0
+          }
+        },
+        {
+          "op": "mask",
+          "label": "Cu fill 개구",
+          "enabled": true,
+          "params": {
+            "pattern": "circle",
+            "invert": "inside",
+            "cx": 0.0,
+            "cy": 0.0,
+            "width": 14000.0,
+            "length": 40.0,
+            "pitch": 64.0,
+            "count": 2
+          }
+        },
+        {
+          "op": "fill",
+          "label": "이상적 Cu fill",
+          "enabled": true,
+          "params": {
+            "material": "Cu",
+            "height": 33000.0
+          }
+        },
+        {
+          "op": "measure",
+          "label": "단일 TSV 검사",
+          "enabled": true,
+          "params": {}
+        },
+        {
+          "op": "bond",
+          "label": "Die stacking / ideal bond",
+          "enabled": true,
+          "params": {
+            "gap": 4000.0,
+            "offset_x": 0.0,
+            "offset_y": 0.0
+          }
+        },
+        {
+          "op": "measure",
+          "label": "적층 / 정렬 검사",
+          "enabled": true,
+          "params": {}
+        },
+        {
+          "op": "test",
+          "label": "IC / EDS learning test",
+          "enabled": true,
+          "params": {
+            "kind": "tsv",
+            "vdd": 1.0,
+            "vtn": 0.3,
+            "vtp": 0.35,
+            "mun": 300.0,
+            "mup": 150.0,
+            "eot": 4.0,
+            "W": 80.0,
+            "L": 40.0,
+            "rho": 1.68e-08,
+            "fault": "none"
+          }
+        }
+      ]
+    }
+  },
+  "stage_indices": {
+    "etch_step": 1,
+    "post_etch_frame": 2,
+    "post_liner_frame": 4,
+    "prebond_frame": 7,
+    "postbond_frame": 8
+  },
+  "primary_metrics": [
+    "etch_removed_um",
+    "residual_si_floor_um",
+    "upper_interface_overlap_um2",
+    "through_connected",
+    "bulk_resistance_mohm"
+  ],
+  "definitions": {
+    "probe": "Center-adjacent voxel [20,20] at X=Y=+0.5 um. Count Si below the original 32 um substrate plane immediately after etch.",
+    "overlap": "Common Cu face area between the last bond-layer slice and the first upper-die slice.",
+    "resistance": "Series-area estimate for a 6-neighbor Cu network spanning both solid end planes. Null when open."
+  },
+  "numerics": {
+    "random_seed": null,
+    "randomness": "None",
+    "shape": [
+      40,
+      40,
+      80
+    ],
+    "grid_nm": 1000,
+    "domain_nm": [
+      40000,
+      40000,
+      80000
+    ],
+    "coordinate_system": "C-order [X,Y,Z], XY centered, Z up from zero",
+    "time_basis": "Snapshots by process stage. Etch amount derives from rate times duration. Bond is a geometry operation with no time integrator.",
+    "fixed": {
+      "etch_time_s": 32,
+      "etch_rate_nm_s": 1000,
+      "offset_xy_nm": [
+        0,
+        0
+      ],
+      "rho_ohm_m": 1.68e-08
+    },
+    "boundary": "Closed sides; top gas access; material voxels; no transient time step."
+  },
+  "controls": [
+    "Exact A/B replay",
+    "Independent directional mask and depth reconstruction",
+    "Independent six-neighbor traversal and series-area calculation",
+    "Known conductor and severed controls"
+  ],
+  "prior_review": "Published TSV trials changed bond offset, bond thickness and Cu fill diameter. This comparison changes only etch duration.",
+  "historical_results_reused": false,
+  "optimization_performed": false,
+  "local_git_head": "e285f328500c5bafcacad4a200cb6dc1b37256f9",
+  "remote_main_before": "9541eb70dff23a2c9eb9408c20a71514bbcce6ea",
+  "source_sha256": {
+    "fab_lab/__init__.py": "6d0823cdd4978fdf111dc0c301211f213e130ef4fb08e60d9058f609e3f9d5f5",
+    "fab_lab/engine.py": "e52f103e6bade4acf00843152f4123f581a07134271418089bc1bcf4df6b48a0",
+    "fab_lab/schema.py": "f67f54700a2dc21c701be327bb2c77894acb56539e3af5aae7d0160be76e9280",
+    "fab_lab/presets.py": "e90ebdf4e41490154f18adbbc2c0ae56b63e42ea2906d6672062de9f6549dcd0",
+    "fab_lab/electrical.py": "509bbdf236b4fbea8e44a0d8a4c379610ef3c7d51ed75cbe97785b6bb9e8c607"
+  },
+  "versions": {
+    "numpy": "2.5.3",
+    "scipy": "1.18.1"
+  },
+  "run_command": ".venv/Scripts/python.exe -B exports/daily/2026-12-18-tsv-etch-duration/run_experiment.py"
+}

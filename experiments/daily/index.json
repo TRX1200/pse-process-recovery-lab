@@ -9,8 +9,8 @@
     "etch",
     "tsv_process_sequence"
   ],
-  "last_completed_date": "2026-12-17",
-  "next_topic": "tsv_process_sequence",
+  "last_completed_date": "2026-12-18",
+  "next_topic": "rf_impedance_matching",
   "experiments": [
     {
       "id": "2026-11-16-rf-capacitor-step",
@@ -265,6 +265,17 @@
       "finished_at_utc": "2026-12-17T11:02:25.706195+00:00",
       "plan_sha256": "abd03c86993299726f0d7cd68b45271c7bf7ad497f6dc7ea7c8a8531966587f0",
       "changed_parameter": "Ion angular cos-power exponent 50 to 10; fixed 4 s, 100 eV, ion/F/O flux, 20 nm grid and seed"
+    },
+    {
+      "id": "2026-12-18-tsv-etch-duration",
+      "date": "2026-12-18",
+      "topic": "tsv_process_sequence",
+      "status": "completed",
+      "path": "2026-12-18-tsv-etch-duration/",
+      "execution_id": "71f653f3948549228474b861259a6989",
+      "finished_at_utc": "2026-12-18T11:01:09.224664+00:00",
+      "plan_sha256": "c2b07e586bef562660e59be7e9eeccddefe07ac8946e2744d5d986153f01dd2b",
+      "changed_parameter": "Directional Si etch duration 32 to 28 s; fixed 1 um/s, liner, fill, zero XY offset and 1 um grid"
     }
   ]
 }

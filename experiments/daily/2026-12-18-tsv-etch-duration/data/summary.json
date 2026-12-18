@@ -1,0 +1,30 @@
+{
+  "A": {
+    "case": "A",
+    "etch_time_s": 32.0,
+    "etch_removed_um": 32.0,
+    "residual_si_floor_um": 0.0,
+    "bond_lower_z_um": 33.0,
+    "bond_upper_z_um": 37.0,
+    "lower_pad_um2": 156.0,
+    "upper_interface_overlap_um2": 156.0,
+    "through_connected": true,
+    "path_length_um": 70.0,
+    "bulk_resistance_mohm": 7.538461538461537,
+    "independent_resistance_mohm": 7.538461538461538
+  },
+  "B": {
+    "case": "B",
+    "etch_time_s": 28.0,
+    "etch_removed_um": 28.0,
+    "residual_si_floor_um": 4.0,
+    "bond_lower_z_um": 33.0,
+    "bond_upper_z_um": 37.0,
+    "lower_pad_um2": 156.0,
+    "upper_interface_overlap_um2": 0.0,
+    "through_connected": false,
+    "path_length_um": null,
+    "bulk_resistance_mohm": null,
+    "independent_resistance_mohm": null
+  }
+}
