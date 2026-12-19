@@ -1,0 +1,32 @@
+{
+  "reviewed_at_utc": "2026-12-19T11:03:12.641147+00:00",
+  "visual_review": "PASS",
+  "decoded": "PASS",
+  "scope": "Inspected legends, axes and units, operating-frequency markers, power stacks and labels",
+  "images": [
+    {
+      "file": "01_frequency_response.png",
+      "pixels": [
+        2160,
+        1080
+      ],
+      "sha256": "ccbcbce684279c757065c68c25953634dfc7f26ab1fbebf006c2b8b6104c375c"
+    },
+    {
+      "file": "02_power_budget.png",
+      "pixels": [
+        2160,
+        1080
+      ],
+      "sha256": "07d97ab782665ca584619330f0f0226595fe288395f28d53b9c53c58b341f7f3"
+    },
+    {
+      "file": "03_sheath_and_current.png",
+      "pixels": [
+        2160,
+        1080
+      ],
+      "sha256": "fed915f00cc015ba423da24f28ccacbf353569054be35138cdf786f2463bf715"
+    }
+  ]
+}

@@ -9,8 +9,8 @@
     "etch",
     "tsv_process_sequence"
   ],
-  "last_completed_date": "2026-12-18",
-  "next_topic": "rf_impedance_matching",
+  "last_completed_date": "2026-12-19",
+  "next_topic": "ate_si_pi",
   "experiments": [
     {
       "id": "2026-11-16-rf-capacitor-step",
@@ -276,6 +276,17 @@
       "finished_at_utc": "2026-12-18T11:01:09.224664+00:00",
       "plan_sha256": "c2b07e586bef562660e59be7e9eeccddefe07ac8946e2744d5d986153f01dd2b",
       "changed_parameter": "Directional Si etch duration 32 to 28 s; fixed 1 um/s, liner, fill, zero XY offset and 1 um grid"
+    },
+    {
+      "id": "2026-12-19-rf-sheath-thickness",
+      "date": "2026-12-19",
+      "topic": "rf_impedance_matching",
+      "status": "completed",
+      "path": "2026-12-19-rf-sheath-thickness/",
+      "execution_id": "ff0eb63f76474e04aa7f290a368dfa9b",
+      "finished_at_utc": "2026-12-19T11:01:24.696545+00:00",
+      "plan_sha256": "8e058f8e02471f422144447a4c4c2926a4092b80f191553959dc370614d91358",
+      "changed_parameter": "Prescribed total sheath thickness 1 to 2 mm; fixed matching C/L, bulk R/L, 13.56 MHz and 300 W"
     }
   ]
 }

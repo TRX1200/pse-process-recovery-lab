@@ -1,0 +1,124 @@
+{
+  "A": {
+    "sheath_total_mm": 1.0,
+    "operating_point": {
+      "frequency_mhz": 13.56,
+      "cp_pf": 500.00000000000006,
+      "cs_pf": 120.0,
+      "z_load": [
+        0.5323036790060809,
+        -66.053119125901
+      ],
+      "z_match": [
+        4.402585648328774,
+        8.451877764848101
+      ],
+      "z_generator": [
+        4.924190974611773,
+        19.326708891701177
+      ],
+      "gamma": [
+        -0.6200925728971356,
+        0.570077719459962
+      ],
+      "gamma_match": [
+        -0.7948277605761966,
+        0.27884087972226873
+      ],
+      "s11_db": -1.4904551585088415,
+      "return_loss_db": 1.4904551585088415,
+      "vswr": 11.683936981435034,
+      "reflected_pct": 70.95034051868605,
+      "reflected_w": 212.85102155605816,
+      "forward_w": 300.0,
+      "accepted_w": 87.14897844394184,
+      "bulk_w": 19.85720663314546,
+      "coil_loss_w": 63.56649139240043,
+      "capacitor_loss_w": 3.7252804183959,
+      "bulk_efficiency_pct": 6.6190688777151525,
+      "coil_current_rms_a": 6.1077231562828755,
+      "series_cap_rms_v": 597.3911119692089,
+      "sheath_rms_v": 404.8191607661152,
+      "load_voltage": [
+        -188.58231044989935,
+        -356.6600733532304
+      ],
+      "load_current": [
+        5.376237842969124,
+        -2.8983355239897177
+      ],
+      "power_residual_w": 4.707345624410664e-14,
+      "bulk_r_ohm": 0.5323036790060809,
+      "bulk_l_nh": 2.6615183950304044,
+      "sheath_c_pf": 177.08375625600002
+    },
+    "coil_r_ohm_at_operating_point": 1.7039998553071036,
+    "sampled_band_minimum": {
+      "frequency_mhz": 14.06,
+      "reflected_pct": 31.221627121210126,
+      "s11_db": -5.055444673418579,
+      "note": "Minimum only among the predeclared 201 samples; no optimizer or grid refinement"
+    }
+  },
+  "B": {
+    "sheath_total_mm": 2.0,
+    "operating_point": {
+      "frequency_mhz": 13.56,
+      "cp_pf": 500.00000000000006,
+      "cs_pf": 120.0,
+      "z_load": [
+        0.5323036790060809,
+        -132.33299959980346
+      ],
+      "z_match": [
+        0.19769029650191347,
+        -16.85737574926578
+      ],
+      "z_generator": [
+        0.18018917717195646,
+        -6.139810416627785
+      ],
+      "gamma": [
+        -0.963424260200634,
+        -0.2402352984855557
+      ],
+      "gamma_match": [
+        -0.7902304621469421,
+        -0.6011947442190537
+      ],
+      "s11_db": -0.06167440074241359,
+      "return_loss_db": 0.06167440074241359,
+      "vswr": 281.67038599081957,
+      "reflected_pct": 98.5899303781583,
+      "reflected_w": 295.7697911344749,
+      "forward_w": 300.0,
+      "accepted_w": 4.230208865525128,
+      "bulk_w": 0.9056329297541226,
+      "coil_loss_w": 2.89909396107094,
+      "capacitor_loss_w": 0.4254819747001638,
+      "bulk_efficiency_pct": 0.3018776432513742,
+      "coil_current_rms_a": 1.3043566865521599,
+      "series_cap_rms_v": 127.5779977981338,
+      "sheath_rms_v": 172.90521056002518,
+      "load_voltage": [
+        16.835246961606995,
+        -171.7878716628953
+      ],
+      "load_current": [
+        1.2986391196404525,
+        0.12199509290459051
+      ],
+      "power_residual_w": -9.781064846947629e-14,
+      "bulk_r_ohm": 0.5323036790060809,
+      "bulk_l_nh": 2.6615183950304044,
+      "sheath_c_pf": 88.54187812800001
+    },
+    "coil_r_ohm_at_operating_point": 1.7039998553071036,
+    "sampled_band_minimum": {
+      "frequency_mhz": 16.46,
+      "reflected_pct": 17.39135735102045,
+      "s11_db": -7.596665210994445,
+      "note": "Minimum only among the predeclared 201 samples; no optimizer or grid refinement"
+    }
+  }
+}
