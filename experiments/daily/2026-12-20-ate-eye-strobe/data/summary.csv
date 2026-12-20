@@ -1,0 +1,3 @@
+case,requested_strobe_ui,actual_strobe_ui,actual_strobe_ps,threshold_v,central_opening_v,opening_at_strobe_v,min_one_v,max_zero_v,worst_threshold_margin_v,finite_pattern_mismatches,transition_mismatches,evaluated_bits
+A,0.5,0.5,62.5,0.5,0.9163059017963416,0.9163059017963416,0.9581529509069148,0.04184704911057308,0.4581529508894269,0,0,237
+B,0.1,0.09375,11.71875,0.5,0.9163059017963416,-0.23788957420756296,0.38105521310815693,0.6189447873157199,-0.11894478731571989,37,37,237

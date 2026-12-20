@@ -9,8 +9,8 @@
     "etch",
     "tsv_process_sequence"
   ],
-  "last_completed_date": "2026-12-19",
-  "next_topic": "ate_si_pi",
+  "last_completed_date": "2026-12-20",
+  "next_topic": "gaa_free_process",
   "experiments": [
     {
       "id": "2026-11-16-rf-capacitor-step",
@@ -287,6 +287,17 @@
       "finished_at_utc": "2026-12-19T11:01:24.696545+00:00",
       "plan_sha256": "8e058f8e02471f422144447a4c4c2926a4092b80f191553959dc370614d91358",
       "changed_parameter": "Prescribed total sheath thickness 1 to 2 mm; fixed matching C/L, bulk R/L, 13.56 MHz and 300 W"
+    },
+    {
+      "id": "2026-12-20-ate-eye-strobe",
+      "date": "2026-12-20",
+      "topic": "ate_si_pi",
+      "status": "completed",
+      "path": "2026-12-20-ate-eye-strobe/",
+      "execution_id": "cab778e52a014e4baab73ddd18542220",
+      "finished_at_utc": "2026-12-20T11:03:59.916951+00:00",
+      "plan_sha256": "a7213e870c836b7e80e9b0221de2e82fd6adf2bf65d2315d2b0d52ab5c393f06",
+      "changed_parameter": "Requested RX strobe 0.50 to 0.10 UI (actual 0.50 to 0.09375 UI); fixed threshold, channel, jitter and seed"
     }
   ]
 }

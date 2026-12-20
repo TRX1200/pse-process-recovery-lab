@@ -1,0 +1,32 @@
+{
+  "execution_id": "cab778e52a014e4baab73ddd18542220",
+  "server_job_id": null,
+  "id_kind": "Generated experiment ID from direct ATE function invocation",
+  "started_at_utc": "2026-12-20T11:03:59.655683+00:00",
+  "scheduled_at_kst": "2026-12-20T20:00:00+09:00",
+  "plan_sha256": "a7213e870c836b7e80e9b0221de2e82fd6adf2bf65d2315d2b0d52ab5c393f06",
+  "historical_results_reused": false,
+  "state": "COMPLETE",
+  "runs": {
+    "A": {
+      "started_at_utc": "2026-12-20T11:03:59.704195+00:00",
+      "finished_at_utc": "2026-12-20T11:03:59.722702+00:00",
+      "capture_model": "ate-two-line-pdn-v1",
+      "config_sha256": "5c1f665fb44390c5857d4835b1ca7394654bbafab96c2e0cc5ef8d6489e3d405"
+    },
+    "B": {
+      "started_at_utc": "2026-12-20T11:03:59.741702+00:00",
+      "finished_at_utc": "2026-12-20T11:03:59.758704+00:00",
+      "capture_model": "ate-two-line-pdn-v1",
+      "config_sha256": "749804d0c7f084879108f0962844b37f80781d78902aa0e905940eb5b6ef1611"
+    }
+  },
+  "versions": {
+    "python": "3.12.2",
+    "platform": "Windows-11-10.0.22631-SP0",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1"
+  },
+  "raw_capture_sha256": "ffe9d4ae92fe650d2d0bebc83b6442ae78688da8b8ec7ee19552bc32c8105349",
+  "finished_at_utc": "2026-12-20T11:03:59.916951+00:00"
+}

@@ -1,0 +1,25 @@
+{
+  "label": "Personal learning simulation",
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.1.3",
+    "matplotlib": "3.11.0"
+  },
+  "sources": [
+    "data/captures.json.gz",
+    "data/summary.json",
+    "data/phase_margin.csv"
+  ],
+  "figures": [
+    {
+      "file": "01_eye_strobes.png",
+      "description": "Shared eye traces with two actual sampling phases and the minimum expected-one and maximum expected-zero voltages.",
+      "dpi": 170
+    },
+    {
+      "file": "02_decision_margin.png",
+      "description": "Worst signed margin at every stored phase and expected-level limits at the A/B strobes.",
+      "dpi": 170
+    }
+  ]
+}

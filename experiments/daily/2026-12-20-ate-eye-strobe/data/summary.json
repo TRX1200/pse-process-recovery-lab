@@ -1,0 +1,32 @@
+{
+  "A": {
+    "case": "A",
+    "requested_strobe_ui": 0.5,
+    "actual_strobe_ui": 0.5,
+    "actual_strobe_ps": 62.5,
+    "threshold_v": 0.5,
+    "central_opening_v": 0.9163059017963416,
+    "opening_at_strobe_v": 0.9163059017963416,
+    "min_one_v": 0.9581529509069148,
+    "max_zero_v": 0.04184704911057308,
+    "worst_threshold_margin_v": 0.4581529508894269,
+    "finite_pattern_mismatches": 0,
+    "transition_mismatches": 0,
+    "evaluated_bits": 237
+  },
+  "B": {
+    "case": "B",
+    "requested_strobe_ui": 0.1,
+    "actual_strobe_ui": 0.09375,
+    "actual_strobe_ps": 11.71875,
+    "threshold_v": 0.5,
+    "central_opening_v": 0.9163059017963416,
+    "opening_at_strobe_v": -0.23788957420756296,
+    "min_one_v": 0.38105521310815693,
+    "max_zero_v": 0.6189447873157199,
+    "worst_threshold_margin_v": -0.11894478731571989,
+    "finite_pattern_mismatches": 37,
+    "transition_mismatches": 37,
+    "evaluated_bits": 237
+  }
+}

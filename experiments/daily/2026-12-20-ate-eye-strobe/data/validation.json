@@ -1,0 +1,23 @@
+{
+  "pinned_model_environment": "PASS",
+  "source_snapshot_hashes": "PASS",
+  "only_strobe_changed": "PASS",
+  "time_grid_units": "PASS",
+  "both_expected_levels": "PASS",
+  "A_exact_replay": "PASS",
+  "A_axis_and_finite_traces": "PASS",
+  "A_independent_model_readback": "PASS",
+  "B_exact_replay": "PASS",
+  "B_axis_and_finite_traces": "PASS",
+  "B_independent_model_readback": "PASS",
+  "identical_analog_traces_and_axis": "PASS",
+  "identical_central_eye_opening": "PASS",
+  "A_margin_curve_agrees_with_samples": "PASS",
+  "B_margin_curve_agrees_with_samples": "PASS",
+  "matched_line_known_gain_and_delay": "PASS",
+  "raw_capture_roundtrip": "PASS",
+  "seed_ensemble": "NOT_RUN",
+  "sampling_convergence": "NOT_RUN",
+  "physical_measurement": "NOT_RUN",
+  "statistical_ber": "NOT_ESTIMATED"
+}

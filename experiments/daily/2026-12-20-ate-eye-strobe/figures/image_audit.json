@@ -1,0 +1,24 @@
+{
+  "visual_review": "PASS",
+  "decoded": "PASS",
+  "reviewed_at_utc": "2026-12-20T11:06:25.806801+00:00",
+  "review_scope": "Reviewed figure legends, two strobe markers, signed margins, axes and units",
+  "images": [
+    {
+      "file": "01_eye_strobes.png",
+      "pixels": [
+        1615,
+        986
+      ],
+      "sha256": "938e10981b2ce6703d3075ecc60dbaeb4ea7dad425ad4d253668f10682b94795"
+    },
+    {
+      "file": "02_decision_margin.png",
+      "pixels": [
+        1615,
+        1326
+      ],
+      "sha256": "da69f0b2e52b2260dad319e4a498c6d0a48a505544936b3e3b8146b9ee8ea7b7"
+    }
+  ]
+}

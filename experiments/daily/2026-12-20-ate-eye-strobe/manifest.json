@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "label": "Personal learning simulation; AI agent executed; synthetic fixture independent of Fab Flow geometry",
+  "experiment_id": "cab778e52a014e4baab73ddd18542220",
+  "id_kind": "Generated experiment ID from direct ATE function invocation",
+  "server_job_id": null,
+  "scheduled_at_kst": "2026-12-20T20:00:00+09:00",
+  "heartbeat_at_utc": "2026-12-20T11:01:59.128Z",
+  "prepared_at_utc": "2026-12-20T11:02:50.118798+00:00",
+  "started_at_utc": "2026-12-20T11:03:59.655683+00:00",
+  "finished_at_utc": "2026-12-20T11:03:59.916951+00:00",
+  "historical_results_reused": false,
+  "optimization_performed": false,
+  "source": {
+    "git_head": "e285f328500c5bafcacad4a200cb6dc1b37256f9",
+    "remote_head_before_calculation": "adb5a5106a29f483fd9fa1c5cc6f76edfcbb893e",
+    "sha256": {
+      "fab_lab/__init__.py": "6d0823cdd4978fdf111dc0c301211f213e130ef4fb08e60d9058f609e3f9d5f5",
+      "fab_lab/ate.py": "61d4bfc23b0c987c6096768f213bd54f5c3d7730cf3f6e9ca67ff6399f3c6cc2",
+      "rf_lab/__init__.py": "7e0d112be31bdb3657bbb6500b6a684f0bba438199b129cd53d6f5dd3ffc33c9",
+      "rf_lab/practice.py": "36c7c0a7a8deaa62b038e3f2fdacdc459dc27043c2b244b73b8645dde3a80b51",
+      "rf_lab/model.py": "cbaa7ff772eb444d7265ef98467f7a694a6cad07bf3e5146e1dce3dff0db79bd"
+    },
+    "authority": "Exact packaged source snapshot; checkout had pre-existing modifications"
+  },
+  "versions": {
+    "python": "3.12.2",
+    "platform": "Windows-11-10.0.22631-SP0",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1"
+  },
+  "plot_versions": {
+    "python": "3.12.16",
+    "numpy": "2.1.3",
+    "matplotlib": "3.11.0"
+  },
+  "numerics": {
+    "samples_per_ui": 64,
+    "bit_count": 256,
+    "initial_voltage_v": 0,
+    "source_thevenin_levels_v": [
+      0,
+      2
+    ],
+    "source_resistance_ohm": 50,
+    "line_lengths_mm": [
+      24,
+      8
+    ],
+    "line_impedances_ohm": [
+      50,
+      65
+    ],
+    "propagation_velocity_mm_per_ns": 160,
+    "spatial_mesh": "None: two lossless transmission-line delay queues",
+    "sampling": "Fixed 64 samples/UI; delays rounded to nearest sample",
+    "alignment": "Nominal launch clock plus quantized RX flight time; no CDR or strobe optimization",
+    "seed": 42,
+    "threshold_v": 0.5,
+    "unit_interval_ps": 125,
+    "time_step_ps": 1.953125,
+    "strobe_quantization": "round(requested UI * 64) / 64",
+    "domain": "DQ0_RX two ideal delay lines"
+  },
+  "run_command": ".venv/Scripts/python.exe -B exports/daily/2026-12-20-ate-eye-strobe/run_experiment.py",
+  "replay_commands": [
+    "python run_experiment.py --out replay",
+    "python plot_results.py --data-dir replay"
+  ],
+  "runs": {
+    "A": {
+      "started_at_utc": "2026-12-20T11:03:59.704195+00:00",
+      "finished_at_utc": "2026-12-20T11:03:59.722702+00:00",
+      "capture_model": "ate-two-line-pdn-v1",
+      "config_sha256": "5c1f665fb44390c5857d4835b1ca7394654bbafab96c2e0cc5ef8d6489e3d405"
+    },
+    "B": {
+      "started_at_utc": "2026-12-20T11:03:59.741702+00:00",
+      "finished_at_utc": "2026-12-20T11:03:59.758704+00:00",
+      "capture_model": "ate-two-line-pdn-v1",
+      "config_sha256": "749804d0c7f084879108f0962844b37f80781d78902aa0e905940eb5b6ef1611"
+    }
+  },
+  "verification": {
+    "pinned_model_environment": "PASS",
+    "source_snapshot_hashes": "PASS",
+    "only_strobe_changed": "PASS",
+    "time_grid_units": "PASS",
+    "both_expected_levels": "PASS",
+    "A_exact_replay": "PASS",
+    "A_axis_and_finite_traces": "PASS",
+    "A_independent_model_readback": "PASS",
+    "B_exact_replay": "PASS",
+    "B_axis_and_finite_traces": "PASS",
+    "B_independent_model_readback": "PASS",
+    "identical_analog_traces_and_axis": "PASS",
+    "identical_central_eye_opening": "PASS",
+    "A_margin_curve_agrees_with_samples": "PASS",
+    "B_margin_curve_agrees_with_samples": "PASS",
+    "matched_line_known_gain_and_delay": "PASS",
+    "raw_capture_roundtrip": "PASS",
+    "seed_ensemble": "NOT_RUN",
+    "sampling_convergence": "NOT_RUN",
+    "physical_measurement": "NOT_RUN",
+    "statistical_ber": "NOT_ESTIMATED"
+  },
+  "artifacts": {
+    "README.md": {
+      "bytes": 4003,
+      "sha256": "8d394941d58b56050ceb70d361a5dcff9f1bfca442832d8f6a0d417b9f53b9b7",
+      "blob": "219c4bd63c5d971defd3e2d48a66b8fd0540bb5d"
+    },
+    "plan.json": {
+      "bytes": 3929,
+      "sha256": "a7213e870c836b7e80e9b0221de2e82fd6adf2bf65d2315d2b0d52ab5c393f06",
+      "blob": "c6a9fc1adddb4379e08ab3b15c1c522c36b82687"
+    },
+    "execution.json": {
+      "bytes": 1260,
+      "sha256": "a25217c40870dfd127b878e89ef3d04a2534151e74038d2cfe98276cb5f80894",
+      "blob": "e07f47aec87445a5b2f4c93ddeb33196780598dd"
+    },
+    "run_experiment.py": {
+      "bytes": 8362,
+      "sha256": "a3f1fe8b89b2a77da7e3634df7f6ee33c6ec2e215119f0a68c3032da6aefd98a",
+      "blob": "7b298e9eb0d771f464d04775e87544811f22d4ea"
+    },
+    "plot_results.py": {
+      "bytes": 5158,
+      "sha256": "005658a7e62afcbf499939899d867e98ce4830c4f94d3dff01653b3715288a64",
+      "blob": "23f7aff51576e9a0e7b515b1d383351ed6ece546"
+    },
+    "requirements.txt": {
+      "bytes": 29,
+      "sha256": "57e74730633249faccf68cf27f4ffd05df5bffb1245dee9b36acce5e4c48019f",
+      "blob": "7c7a380ee643b73734d411035d4295bd144e9369"
+    },
+    "inputs/A.json": {
+      "bytes": 207,
+      "sha256": "d3da2312a6b09bd1924cbd1be4aaa478a6de65c99c71906f73540b30c0cafa6a",
+      "blob": "9e915edae79f729683452a19d57df19c5d1ecd4f"
+    },
+    "inputs/B.json": {
+      "bytes": 207,
+      "sha256": "dacc1a9388dfcce28b9be0ce6affea4be5ac80ff34a550ce2bcbb6990d9cb31c",
+      "blob": "352682c73a7cefb6654b5b439da08c899653315d"
+    },
+    "data/captures.json.gz": {
+      "bytes": 283413,
+      "sha256": "ffe9d4ae92fe650d2d0bebc83b6442ae78688da8b8ec7ee19552bc32c8105349",
+      "blob": "403531de4df6b8c1f8249aaa2cb21036b68471a7"
+    },
+    "data/stimulus.json": {
+      "bytes": 10022,
+      "sha256": "54fdd510ad653069eaabe3220423db8c9c1d2c941fae227fa59bc09b84ed09e6",
+      "blob": "4489192c778e85e91ca3e4ad496bdcb78f7318eb"
+    },
+    "data/summary.json": {
+      "bytes": 937,
+      "sha256": "d5d29f48ab57446c48ed4e4e81c652a80ffa76f09d3318b4cfbe4a87760021ae",
+      "blob": "e7a3c9757d26f32325680fea970551dffe1212ef"
+    },
+    "data/summary.csv": {
+      "bytes": 481,
+      "sha256": "8c899dda7dc88f49857b61cff168054614bdd9f4fe05248d4331e361097a83d6",
+      "blob": "dc826be6aed7c55a3eec413bd9bee7b58d6fd090"
+    },
+    "data/phase_margin.csv": {
+      "bytes": 5050,
+      "sha256": "e6c5b639e62d15b3b5c5628504d12dca956ff4aabfabcb73af16d941d3626ff1",
+      "blob": "b0e3d9ddad09f9eb80651b1b5aeb3945548b4163"
+    },
+    "data/decision_samples.csv": {
+      "bytes": 28326,
+      "sha256": "7e0c3c58cab675b479c5229bae5159d3b2ba961ef9be4a204f2b2c5d0d96bc26",
+      "blob": "2c37d302c20430789f7f0ebec4c07e17caad9c4f"
+    },
+    "data/validation.json": {
+      "bytes": 798,
+      "sha256": "7b6049fa30a616744484410e947962f8168e8f72b556d0f52bad7ff6fd60207e",
+      "blob": "da43a69b22b2d030be1b32957f0fc639776d715e"
+    },
+    "data/unit_test_record.json": {
+      "bytes": 774,
+      "sha256": "3e7ce60c886d969e34e81199c4e21f340292a4079a656fce7dd33994446ccb27",
+      "blob": "dbebf702d185c0a1bd6de344efe6e9aa43c317b1"
+    },
+    "figures/figure_metadata.json": {
+      "bytes": 649,
+      "sha256": "f0072b40029549854288ae5da6fd776d02d18121260abb06d06ea37ba32e694b",
+      "blob": "64a593825c433a97387afdf1246cd3db30188948"
+    },
+    "figures/image_audit.json": {
+      "bytes": 598,
+      "sha256": "6e133e91426d6130fb13f2b20504e44c3faa970592565a022a2d0405f46944ce",
+      "blob": "d2208176ef952ae9820ceb0d9797843ce168b27a"
+    },
+    "figures/01_eye_strobes.png": {
+      "bytes": 209769,
+      "sha256": "938e10981b2ce6703d3075ecc60dbaeb4ea7dad425ad4d253668f10682b94795",
+      "blob": "6a4a6eb835acb3680d158094f2ce3facbba43aac"
+    },
+    "figures/02_decision_margin.png": {
+      "bytes": 126276,
+      "sha256": "da69f0b2e52b2260dad319e4a498c6d0a48a505544936b3e3b8146b9ee8ea7b7",
+      "blob": "6d79b6c790d94f9b049e5ad1bd416de52732a04b"
+    },
+    "source_snapshot/fab_lab/__init__.py": {
+      "bytes": 72,
+      "sha256": "6d0823cdd4978fdf111dc0c301211f213e130ef4fb08e60d9058f609e3f9d5f5",
+      "blob": "790b4fd918ff85c6c68d8e79567dd352f814d612"
+    },
+    "source_snapshot/fab_lab/ate.py": {
+      "bytes": 5450,
+      "sha256": "61d4bfc23b0c987c6096768f213bd54f5c3d7730cf3f6e9ca67ff6399f3c6cc2",
+      "blob": "dc78875fee1daa43060bdd0dff61e542efbc6156"
+    },
+    "source_snapshot/rf_lab/__init__.py": {
+      "bytes": 96,
+      "sha256": "7e0d112be31bdb3657bbb6500b6a684f0bba438199b129cd53d6f5dd3ffc33c9",
+      "blob": "d72b459211de3a01dceffe1d222e44e3035304a2"
+    },
+    "source_snapshot/rf_lab/practice.py": {
+      "bytes": 3696,
+      "sha256": "36c7c0a7a8deaa62b038e3f2fdacdc459dc27043c2b244b73b8645dde3a80b51",
+      "blob": "c29271928d9162f779cbac491196e3b17b92e9c3"
+    },
+    "source_snapshot/rf_lab/model.py": {
+      "bytes": 10964,
+      "sha256": "cbaa7ff772eb444d7265ef98467f7a694a6cad07bf3e5146e1dce3dff0db79bd",
+      "blob": "c42dd9ecfb68aaf4705cfbaca42cf037cf01a959"
+    }
+  },
+  "unpublished_native_artifacts": {}
+}

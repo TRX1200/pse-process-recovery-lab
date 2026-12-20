@@ -1,0 +1,108 @@
+{
+  "id": "2026-12-20-ate-eye-strobe",
+  "date_kst": "2026-12-20",
+  "topic": "ate_si_pi",
+  "label": "Personal learning simulation; AI agent executed; synthetic fixture independent of Fab Flow geometry",
+  "scheduled_at_kst": "2026-12-20T20:00:00+09:00",
+  "heartbeat_at_utc": "2026-12-20T11:01:59.128Z",
+  "prepared_at_utc": "2026-12-20T11:02:50.118798+00:00",
+  "question": "With the stimulus, receiver threshold and analog fixture fixed, how does moving the decision strobe from the middle of the UI to 0.10 UI change voltage margin and finite-pattern decisions?",
+  "hypothesis": "The analog traces and fixed 0.50 UI central eye opening will be identical. A 0.10 UI early strobe is closer to signal transitions and may have smaller signed threshold margin or nonzero decision mismatches.",
+  "changed_parameter": "strobe_ui",
+  "values_ui": {
+    "A": 0.5,
+    "B": 0.1
+  },
+  "conditions": {
+    "A": {
+      "port": "DQ0_RX",
+      "mode": "eye",
+      "seed": 42,
+      "rate_gbps": 8,
+      "load_ohm": 50,
+      "package_z": 65,
+      "jitter_ui": 0.04,
+      "rise_ps": 35,
+      "strobe_ui": 0.5,
+      "threshold_v": 0.5,
+      "decap_nf": 10
+    },
+    "B": {
+      "port": "DQ0_RX",
+      "mode": "eye",
+      "seed": 42,
+      "rate_gbps": 8,
+      "load_ohm": 50,
+      "package_z": 65,
+      "jitter_ui": 0.04,
+      "rise_ps": 35,
+      "strobe_ui": 0.1,
+      "threshold_v": 0.5,
+      "decap_nf": 10
+    }
+  },
+  "metrics": [
+    "actual_strobe_ui",
+    "actual_strobe_ps",
+    "central_opening_v",
+    "opening_at_strobe_v",
+    "worst_threshold_margin_v",
+    "finite_pattern_mismatches"
+  ],
+  "definitions": {
+    "opening": "min V for expected 1 minus max V for expected 0",
+    "signed_margin": "V-Vth for expected 1, Vth-V for expected 0; report minimum over retained bits",
+    "mismatch": "Count disagreement with seeded expected bits at the quantized strobe; finite pattern only"
+  },
+  "numerics": {
+    "samples_per_ui": 64,
+    "bit_count": 256,
+    "initial_voltage_v": 0,
+    "source_thevenin_levels_v": [
+      0,
+      2
+    ],
+    "source_resistance_ohm": 50,
+    "line_lengths_mm": [
+      24,
+      8
+    ],
+    "line_impedances_ohm": [
+      50,
+      65
+    ],
+    "propagation_velocity_mm_per_ns": 160,
+    "spatial_mesh": "None: two lossless transmission-line delay queues",
+    "sampling": "Fixed 64 samples/UI; delays rounded to nearest sample",
+    "alignment": "Nominal launch clock plus quantized RX flight time; no CDR or strobe optimization",
+    "seed": 42,
+    "threshold_v": 0.5,
+    "unit_interval_ps": 125,
+    "time_step_ps": 1.953125,
+    "strobe_quantization": "round(requested UI * 64) / 64",
+    "domain": "DQ0_RX two ideal delay lines"
+  },
+  "controls": [
+    "Known matched-line step delay and gain",
+    "Exact seeded replay",
+    "Identical A and B raw traces",
+    "Independent threshold decisions and time-unit conversion"
+  ],
+  "prior_review": "Earlier ATE trials varied source rise time, die decap, TDR termination and source timing jitter. This trial varies only receiver sampling phase.",
+  "historical_results_reused": false,
+  "optimization_performed": false,
+  "source_sha256": {
+    "fab_lab/__init__.py": "6d0823cdd4978fdf111dc0c301211f213e130ef4fb08e60d9058f609e3f9d5f5",
+    "fab_lab/ate.py": "61d4bfc23b0c987c6096768f213bd54f5c3d7730cf3f6e9ca67ff6399f3c6cc2",
+    "rf_lab/__init__.py": "7e0d112be31bdb3657bbb6500b6a684f0bba438199b129cd53d6f5dd3ffc33c9",
+    "rf_lab/practice.py": "36c7c0a7a8deaa62b038e3f2fdacdc459dc27043c2b244b73b8645dde3a80b51",
+    "rf_lab/model.py": "cbaa7ff772eb444d7265ef98467f7a694a6cad07bf3e5146e1dce3dff0db79bd"
+  },
+  "versions": {
+    "numpy": "2.5.3",
+    "scipy": "1.18.1"
+  },
+  "local_git_head": "e285f328500c5bafcacad4a200cb6dc1b37256f9",
+  "remote_main_before": "adb5a5106a29f483fd9fa1c5cc6f76edfcbb893e",
+  "run_command": ".venv/Scripts/python.exe -B exports/daily/2026-12-20-ate-eye-strobe/run_experiment.py"
+}
