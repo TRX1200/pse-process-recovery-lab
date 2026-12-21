@@ -1,0 +1,18 @@
+{
+  "command": [
+    ".venv/Scripts/python.exe",
+    "-B",
+    "-m",
+    "unittest",
+    "fab_lab.tests.test_fab.FabModels.test_release_sensitivity_and_no_hidden_target_optimizer",
+    "fab_lab.tests.test_fab.FabModels.test_gaa_channel_sections_are_anchored_geometry_not_electrical_fit",
+    "fab_lab.tests.test_fab.FabModels.test_flat_coating_known_thickness_and_substrate_preserved",
+    "-v"
+  ],
+  "started_at_utc": "2026-12-21T10:58:02.447898+00:00",
+  "finished_at_utc": "2026-12-21T10:58:06.262093+00:00",
+  "status": "PASS",
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "test_release_sensitivity_and_no_hidden_target_optimizer (fab_lab.tests.test_fab.FabModels.test_release_sensitivity_and_no_hidden_target_optimizer) ... ok\ntest_gaa_channel_sections_are_anchored_geometry_not_electrical_fit (fab_lab.tests.test_fab.FabModels.test_gaa_channel_sections_are_anchored_geometry_not_electrical_fit) ... ok\ntest_flat_coating_known_thickness_and_substrate_preserved (fab_lab.tests.test_fab.FabModels.test_flat_coating_known_thickness_and_substrate_preserved) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.570s\n\nOK\n"
+}

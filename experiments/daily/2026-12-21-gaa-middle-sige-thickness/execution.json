@@ -1,0 +1,33 @@
+{
+  "execution_id": "9e63b0f3ad5c480f9a8bbff584b03390",
+  "server_job_id": null,
+  "id_kind": "Generated direct-execution ID",
+  "plan_sha256": "61a265619d070e83a0f493d0ae6164cbe6e102bcd47714838261b9c92edb7372",
+  "started_at_utc": "2026-12-21T11:00:00.509104+00:00",
+  "scheduled_at_kst": "2026-12-21T20:00:00+09:00",
+  "versions": {
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "python": "3.12.2",
+    "platform": "Windows-11-10.0.22631-SP0"
+  },
+  "state": "COMPLETE",
+  "historical_results_reused": false,
+  "runs": {
+    "A": {
+      "started_at_utc": "2026-12-21T11:00:00.549614+00:00",
+      "finished_at_utc": "2026-12-21T11:00:00.637315+00:00",
+      "config_run_hash": "cc8c66c49a21a1d274733327ab70a550a6b9e9884807b44c4f1ea8ec3090b1bc",
+      "raw_sha256": "a5b36cd91044b8cc2e5827910058ea0d6291b034c2616df7a5614595efe9a91c",
+      "frames": 18
+    },
+    "B": {
+      "started_at_utc": "2026-12-21T11:00:00.861793+00:00",
+      "finished_at_utc": "2026-12-21T11:00:00.948813+00:00",
+      "config_run_hash": "24c10fa253e9e2a54058c3f493548dc3144220ac4d0effdd425994c3a5c4019f",
+      "raw_sha256": "6209fdf5bc95091f7fe0efa62781a185583e7ab3ac96a09622c3fba15aaf982a",
+      "frames": 18
+    }
+  },
+  "finished_at_utc": "2026-12-21T11:00:01.163902+00:00"
+}

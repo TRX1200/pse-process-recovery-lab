@@ -1,0 +1,24 @@
+{
+  "visual_review": "PASS",
+  "decoded": "PASS",
+  "reviewed_at_utc": "2026-12-21T11:00:46.444670+00:00",
+  "review_scope": "Reviewed A/B and stage labels, dimensions, material legends and stored occupancy values",
+  "images": [
+    {
+      "file": "01_gaa_sections.png",
+      "pixels": [
+        1666,
+        1428
+      ],
+      "sha256": "86d7b3db2a380b64297b1afad8ccc330719cd108f510daaeb3b449144f253805"
+    },
+    {
+      "file": "02_gap1_occupancy.png",
+      "pixels": [
+        1666,
+        866
+      ],
+      "sha256": "de0d2829cd97d53d0fb06a075780c8958a17f91b79d2fdfd1cd840877227a1af"
+    }
+  ]
+}

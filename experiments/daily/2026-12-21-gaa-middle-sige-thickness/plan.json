@@ -1,0 +1,541 @@
+{
+  "id": "2026-12-21-gaa-middle-sige-thickness",
+  "date_kst": "2026-12-21",
+  "topic": "gaa_free_process",
+  "label": "Personal learning simulation; AI executed. Geometry from an ideal material grid.",
+  "scheduled_at_kst": "2026-12-21T20:00:00+09:00",
+  "heartbeat_at_utc": "2026-12-21T10:55:22.646Z",
+  "prepared_at_utc": "2026-12-21T10:57:00.395790+00:00",
+  "question": "Does a thicker second SiGe layer leave more central inter-sheet space after release and the same HfO2/TiN coating sequence?",
+  "hypothesis": "Raising the second SiGe layer from 12 to 20 nm should enlarge gap 1 by two 4 nm cells if release clears both. The same nominal coating rounds may leave void in the larger gap; local access and closure are computed rather than assumed.",
+  "changed_parameter": "steps[2].params.thickness",
+  "values_nm": {
+    "A": 12,
+    "B": 20
+  },
+  "cases": {
+    "A": {
+      "model": "fab",
+      "name": "GAA middle SiGe sacrificial thickness comparison",
+      "domain": {
+        "nx": 48,
+        "ny": 36,
+        "nz": 48,
+        "dx": 4.0,
+        "substrate": 24.0,
+        "box": 8.0,
+        "active": 0.0
+      },
+      "steps": [
+        {
+          "op": "epitaxy",
+          "label": "SiGe 희생층 1",
+          "enabled": true,
+          "params": {
+            "material": "SiGe",
+            "thickness": 12.0
+          }
+        },
+        {
+          "op": "epitaxy",
+          "label": "Si 채널 1",
+          "enabled": true,
+          "params": {
+            "material": "Si",
+            "thickness": 8.0
+          }
+        },
+        {
+          "op": "epitaxy",
+          "label": "SiGe 희생층 2",
+          "enabled": true,
+          "params": {
+            "material": "SiGe",
+            "thickness": 12.0
+          }
+        },
+        {
+          "op": "epitaxy",
+          "label": "Si 채널 2",
+          "enabled": true,
+          "params": {
+            "material": "Si",
+            "thickness": 8.0
+          }
+        },
+        {
+          "op": "epitaxy",
+          "label": "SiGe 희생층 3",
+          "enabled": true,
+          "params": {
+            "material": "SiGe",
+            "thickness": 12.0
+          }
+        },
+        {
+          "op": "epitaxy",
+          "label": "Si 채널 3",
+          "enabled": true,
+          "params": {
+            "material": "Si",
+            "thickness": 8.0
+          }
+        },
+        {
+          "op": "mask",
+          "label": "Stack 외부 개구",
+          "enabled": true,
+          "params": {
+            "pattern": "lines",
+            "invert": "outside",
+            "cx": 0.0,
+            "cy": 0.0,
+            "width": 1000.0,
+            "length": 40.0,
+            "pitch": 64.0,
+            "count": 2
+          }
+        },
+        {
+          "op": "etch",
+          "label": "Stack mesa 정의",
+          "enabled": true,
+          "params": {
+            "material": "Si+SiGe",
+            "mode": "directional",
+            "rate": 4.0,
+            "time": 18.0,
+            "selectivity": 1000.0
+          }
+        },
+        {
+          "op": "mask",
+          "label": "S/D recess 개구",
+          "enabled": true,
+          "params": {
+            "pattern": "ends",
+            "invert": "inside",
+            "cx": 0.0,
+            "cy": 0.0,
+            "width": 64.0,
+            "length": 40.0,
+            "pitch": 64.0,
+            "count": 2
+          }
+        },
+        {
+          "op": "etch",
+          "label": "S/D recess",
+          "enabled": true,
+          "params": {
+            "material": "Si+SiGe",
+            "mode": "directional",
+            "rate": 4.0,
+            "time": 18.0,
+            "selectivity": 1000.0
+          }
+        },
+        {
+          "op": "fill",
+          "label": "이상적 Si S/D anchor",
+          "enabled": true,
+          "params": {
+            "material": "Si",
+            "height": 100.0
+          }
+        },
+        {
+          "op": "mask",
+          "label": "Release · gate 영역",
+          "enabled": true,
+          "params": {
+            "pattern": "rectangle",
+            "invert": "inside",
+            "cx": 0.0,
+            "cy": 0.0,
+            "width": 64.0,
+            "length": 1000.0,
+            "pitch": 64.0,
+            "count": 2
+          }
+        },
+        {
+          "op": "etch",
+          "label": "SiGe 채널 release",
+          "enabled": true,
+          "params": {
+            "material": "SiGe",
+            "mode": "isotropic",
+            "rate": 2.0,
+            "time": 14.0,
+            "selectivity": 100.0
+          }
+        },
+        {
+          "op": "measure",
+          "label": "Released nanosheets 검사",
+          "enabled": true,
+          "params": {}
+        },
+        {
+          "op": "mask",
+          "label": "마스크 해제",
+          "enabled": true,
+          "params": {
+            "pattern": "all",
+            "invert": "inside",
+            "cx": 0.0,
+            "cy": 0.0,
+            "width": 40.0,
+            "length": 40.0,
+            "pitch": 64.0,
+            "count": 2
+          }
+        },
+        {
+          "op": "deposit",
+          "label": "Gate dielectric · HfO₂",
+          "enabled": true,
+          "params": {
+            "material": "HfO2",
+            "cycles": 40,
+            "gpc": 0.1,
+            "exposure": 4.0,
+            "k": 1.0
+          }
+        },
+        {
+          "op": "deposit",
+          "label": "Gate metal · TiN",
+          "enabled": true,
+          "params": {
+            "material": "TiN",
+            "cycles": 40,
+            "gpc": 0.1,
+            "exposure": 4.0,
+            "k": 1.0
+          }
+        }
+      ]
+    },
+    "B": {
+      "model": "fab",
+      "name": "GAA middle SiGe sacrificial thickness comparison",
+      "domain": {
+        "nx": 48,
+        "ny": 36,
+        "nz": 48,
+        "dx": 4.0,
+        "substrate": 24.0,
+        "box": 8.0,
+        "active": 0.0
+      },
+      "steps": [
+        {
+          "op": "epitaxy",
+          "label": "SiGe 희생층 1",
+          "enabled": true,
+          "params": {
+            "material": "SiGe",
+            "thickness": 12.0
+          }
+        },
+        {
+          "op": "epitaxy",
+          "label": "Si 채널 1",
+          "enabled": true,
+          "params": {
+            "material": "Si",
+            "thickness": 8.0
+          }
+        },
+        {
+          "op": "epitaxy",
+          "label": "SiGe 희생층 2",
+          "enabled": true,
+          "params": {
+            "material": "SiGe",
+            "thickness": 20.0
+          }
+        },
+        {
+          "op": "epitaxy",
+          "label": "Si 채널 2",
+          "enabled": true,
+          "params": {
+            "material": "Si",
+            "thickness": 8.0
+          }
+        },
+        {
+          "op": "epitaxy",
+          "label": "SiGe 희생층 3",
+          "enabled": true,
+          "params": {
+            "material": "SiGe",
+            "thickness": 12.0
+          }
+        },
+        {
+          "op": "epitaxy",
+          "label": "Si 채널 3",
+          "enabled": true,
+          "params": {
+            "material": "Si",
+            "thickness": 8.0
+          }
+        },
+        {
+          "op": "mask",
+          "label": "Stack 외부 개구",
+          "enabled": true,
+          "params": {
+            "pattern": "lines",
+            "invert": "outside",
+            "cx": 0.0,
+            "cy": 0.0,
+            "width": 1000.0,
+            "length": 40.0,
+            "pitch": 64.0,
+            "count": 2
+          }
+        },
+        {
+          "op": "etch",
+          "label": "Stack mesa 정의",
+          "enabled": true,
+          "params": {
+            "material": "Si+SiGe",
+            "mode": "directional",
+            "rate": 4.0,
+            "time": 18.0,
+            "selectivity": 1000.0
+          }
+        },
+        {
+          "op": "mask",
+          "label": "S/D recess 개구",
+          "enabled": true,
+          "params": {
+            "pattern": "ends",
+            "invert": "inside",
+            "cx": 0.0,
+            "cy": 0.0,
+            "width": 64.0,
+            "length": 40.0,
+            "pitch": 64.0,
+            "count": 2
+          }
+        },
+        {
+          "op": "etch",
+          "label": "S/D recess",
+          "enabled": true,
+          "params": {
+            "material": "Si+SiGe",
+            "mode": "directional",
+            "rate": 4.0,
+            "time": 18.0,
+            "selectivity": 1000.0
+          }
+        },
+        {
+          "op": "fill",
+          "label": "이상적 Si S/D anchor",
+          "enabled": true,
+          "params": {
+            "material": "Si",
+            "height": 100.0
+          }
+        },
+        {
+          "op": "mask",
+          "label": "Release · gate 영역",
+          "enabled": true,
+          "params": {
+            "pattern": "rectangle",
+            "invert": "inside",
+            "cx": 0.0,
+            "cy": 0.0,
+            "width": 64.0,
+            "length": 1000.0,
+            "pitch": 64.0,
+            "count": 2
+          }
+        },
+        {
+          "op": "etch",
+          "label": "SiGe 채널 release",
+          "enabled": true,
+          "params": {
+            "material": "SiGe",
+            "mode": "isotropic",
+            "rate": 2.0,
+            "time": 14.0,
+            "selectivity": 100.0
+          }
+        },
+        {
+          "op": "measure",
+          "label": "Released nanosheets 검사",
+          "enabled": true,
+          "params": {}
+        },
+        {
+          "op": "mask",
+          "label": "마스크 해제",
+          "enabled": true,
+          "params": {
+            "pattern": "all",
+            "invert": "inside",
+            "cx": 0.0,
+            "cy": 0.0,
+            "width": 40.0,
+            "length": 40.0,
+            "pitch": 64.0,
+            "count": 2
+          }
+        },
+        {
+          "op": "deposit",
+          "label": "Gate dielectric · HfO₂",
+          "enabled": true,
+          "params": {
+            "material": "HfO2",
+            "cycles": 40,
+            "gpc": 0.1,
+            "exposure": 4.0,
+            "k": 1.0
+          }
+        },
+        {
+          "op": "deposit",
+          "label": "Gate metal · TiN",
+          "enabled": true,
+          "params": {
+            "material": "TiN",
+            "cycles": 40,
+            "gpc": 0.1,
+            "exposure": 4.0,
+            "k": 1.0
+          }
+        }
+      ]
+    }
+  },
+  "roi": {
+    "x_abs_lt_nm": 16,
+    "y_abs_lt_nm": 8,
+    "y_center_nm": 32,
+    "center_column_xy_nm": [
+      2,
+      30
+    ],
+    "z_bands_by_case_nm": {
+      "A": [
+        [
+          52,
+          64
+        ],
+        [
+          72,
+          84
+        ]
+      ],
+      "B": [
+        [
+          52,
+          72
+        ],
+        [
+          80,
+          92
+        ]
+      ]
+    },
+    "si_sheets_by_case_nm": {
+      "A": [
+        [
+          44,
+          52
+        ],
+        [
+          64,
+          72
+        ],
+        [
+          84,
+          92
+        ]
+      ],
+      "B": [
+        [
+          44,
+          52
+        ],
+        [
+          72,
+          80
+        ],
+        [
+          92,
+          100
+        ]
+      ]
+    },
+    "definition": "Track both gaps by their own sheet interfaces in each geometry; do not subtract raw volumes across unequal ROI sizes. Exclude the gap to the substrate."
+  },
+  "deposition_indices_zero_based": {
+    "hfo2": 15,
+    "tin": 16
+  },
+  "numerics": {
+    "seed": null,
+    "randomness": "None; deterministic material-grid updates",
+    "spatial_grid_nm": 4,
+    "shape": [
+      48,
+      36,
+      48
+    ],
+    "extent_nm": [
+      192,
+      144,
+      192
+    ],
+    "array_order": "C order X,Y,Z; x/y centered, z up",
+    "time_step": null,
+    "time_basis": "Stage snapshots, not transient integration",
+    "growth_rule": "h = N GPC (1 - exp(-k E)); nearest whole 4 nm coating rounds",
+    "boundary": "Top connected void using six face neighbors; no side inlet; each round updates access before adding solid"
+  },
+  "fixed_common_geometry": "Use 18 s at 4 nm/s for mesa and S/D recess, and 100 nm Si anchor fill in both conditions to accommodate the thicker stack.",
+  "primary_metrics": [
+    "gap 1 center void height after release, HfO2 and TiN in nm",
+    "gap 1 center TiN occupancy in nm",
+    "separate gap 2 check"
+  ],
+  "auxiliary_checks": [
+    "Exact A/B replay",
+    "Quantized coating on a separate flat Si control",
+    "Frame-grid and material-volume agreement",
+    "Fixed prefix before the middle layer and Si preservation at coating"
+  ],
+  "prior_review": "Earlier GAA runs changed release time, selectivity, mask width, HfO2 cycles or TiN cycles. No previous growth comparison varying the second SiGe layer alone.",
+  "historical_results_reused": false,
+  "optimization_performed": false,
+  "local_git_head": "e285f328500c5bafcacad4a200cb6dc1b37256f9",
+  "remote_main_before": "5db10d9aa774240684098cc8d91aae03bfbf30a2",
+  "source_sha256": {
+    "fab_lab/__init__.py": "6d0823cdd4978fdf111dc0c301211f213e130ef4fb08e60d9058f609e3f9d5f5",
+    "fab_lab/engine.py": "e52f103e6bade4acf00843152f4123f581a07134271418089bc1bcf4df6b48a0",
+    "fab_lab/schema.py": "f67f54700a2dc21c701be327bb2c77894acb56539e3af5aae7d0160be76e9280",
+    "fab_lab/presets.py": "e90ebdf4e41490154f18adbbc2c0ae56b63e42ea2906d6672062de9f6549dcd0",
+    "fab_lab/electrical.py": "509bbdf236b4fbea8e44a0d8a4c379610ef3c7d51ed75cbe97785b6bb9e8c607"
+  },
+  "versions": {
+    "numpy": "2.5.3",
+    "scipy": "1.18.1"
+  },
+  "run_command": ".venv/Scripts/python.exe -B exports/daily/2026-12-21-gaa-middle-sige-thickness/run_experiment.py"
+}

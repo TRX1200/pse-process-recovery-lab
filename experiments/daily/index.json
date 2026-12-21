@@ -9,8 +9,8 @@
     "etch",
     "tsv_process_sequence"
   ],
-  "last_completed_date": "2026-12-20",
-  "next_topic": "gaa_free_process",
+  "last_completed_date": "2026-12-21",
+  "next_topic": "pecvd",
   "experiments": [
     {
       "id": "2026-11-16-rf-capacitor-step",
@@ -298,6 +298,17 @@
       "finished_at_utc": "2026-12-20T11:03:59.916951+00:00",
       "plan_sha256": "a7213e870c836b7e80e9b0221de2e82fd6adf2bf65d2315d2b0d52ab5c393f06",
       "changed_parameter": "Requested RX strobe 0.50 to 0.10 UI (actual 0.50 to 0.09375 UI); fixed threshold, channel, jitter and seed"
+    },
+    {
+      "id": "2026-12-21-gaa-middle-sige-thickness",
+      "date": "2026-12-21",
+      "topic": "gaa_free_process",
+      "status": "completed",
+      "path": "2026-12-21-gaa-middle-sige-thickness/",
+      "execution_id": "9e63b0f3ad5c480f9a8bbff584b03390",
+      "finished_at_utc": "2026-12-21T11:00:01.163902+00:00",
+      "plan_sha256": "61a265619d070e83a0f493d0ae6164cbe6e102bcd47714838261b9c92edb7372",
+      "changed_parameter": "Second SiGe epitaxy thickness 12 to 20 nm; fixed 4 nm grid, release, HfO2 and TiN"
     }
   ]
 }
