@@ -1,0 +1,257 @@
+{
+  "status": "PASS",
+  "probe_xy_nm": {
+    "center": [
+      0,
+      0
+    ],
+    "top": [
+      258,
+      0
+    ]
+  },
+  "method": "Independent scalar barycentric intersections on stored triangles",
+  "max_discrepancy_nm": 3.552713678800501e-15,
+  "rows": [
+    {
+      "case": "A",
+      "stage": "initial",
+      "time_s": 0,
+      "z_nm": {
+        "center": -200.0,
+        "top": 0.0
+      },
+      "error_nm": 0.0
+    },
+    {
+      "case": "A",
+      "stage": "pecvd_start",
+      "time_s": 0.0,
+      "z_nm": {
+        "center": -200.0,
+        "top": 0.0
+      },
+      "error_nm": 0.0
+    },
+    {
+      "case": "A",
+      "stage": "pecvd",
+      "time_s": 5.0,
+      "z_nm": {
+        "center": -196.219194,
+        "top": 5.3341705
+      },
+      "error_nm": 0.0
+    },
+    {
+      "case": "A",
+      "stage": "pecvd",
+      "time_s": 10.0,
+      "z_nm": {
+        "center": -192.561904,
+        "top": 10.6425621
+      },
+      "error_nm": 1.7763568394002505e-15
+    },
+    {
+      "case": "A",
+      "stage": "pecvd",
+      "time_s": 15.0,
+      "z_nm": {
+        "center": -188.749051,
+        "top": 16.0406017
+      },
+      "error_nm": 0.0
+    },
+    {
+      "case": "A",
+      "stage": "pecvd",
+      "time_s": 20.0,
+      "z_nm": {
+        "center": -184.881305,
+        "top": 21.4678277
+      },
+      "error_nm": 0.0
+    },
+    {
+      "case": "B",
+      "stage": "initial",
+      "time_s": 0,
+      "z_nm": {
+        "center": -320.0,
+        "top": 0.0
+      },
+      "error_nm": 0.0
+    },
+    {
+      "case": "B",
+      "stage": "pecvd_start",
+      "time_s": 0.0,
+      "z_nm": {
+        "center": -320.0,
+        "top": 0.0
+      },
+      "error_nm": 0.0
+    },
+    {
+      "case": "B",
+      "stage": "pecvd",
+      "time_s": 5.0,
+      "z_nm": {
+        "center": -317.044851,
+        "top": 5.3429435
+      },
+      "error_nm": 0.0
+    },
+    {
+      "case": "B",
+      "stage": "pecvd",
+      "time_s": 10.0,
+      "z_nm": {
+        "center": -314.132891,
+        "top": 10.6960452
+      },
+      "error_nm": 0.0
+    },
+    {
+      "case": "B",
+      "stage": "pecvd",
+      "time_s": 15.0,
+      "z_nm": {
+        "center": -311.244586,
+        "top": 16.0969856
+      },
+      "error_nm": 0.0
+    },
+    {
+      "case": "B",
+      "stage": "pecvd",
+      "time_s": 20.0,
+      "z_nm": {
+        "center": -308.338819,
+        "top": 21.534442799999997
+      },
+      "error_nm": 3.552713678800501e-15
+    },
+    {
+      "case": "A_replay",
+      "stage": "initial",
+      "time_s": 0,
+      "z_nm": {
+        "center": -200.0,
+        "top": 0.0
+      },
+      "error_nm": 0.0
+    },
+    {
+      "case": "A_replay",
+      "stage": "pecvd_start",
+      "time_s": 0.0,
+      "z_nm": {
+        "center": -200.0,
+        "top": 0.0
+      },
+      "error_nm": 0.0
+    },
+    {
+      "case": "A_replay",
+      "stage": "pecvd",
+      "time_s": 5.0,
+      "z_nm": {
+        "center": -196.219194,
+        "top": 5.3341705
+      },
+      "error_nm": 0.0
+    },
+    {
+      "case": "A_replay",
+      "stage": "pecvd",
+      "time_s": 10.0,
+      "z_nm": {
+        "center": -192.561904,
+        "top": 10.6425621
+      },
+      "error_nm": 1.7763568394002505e-15
+    },
+    {
+      "case": "A_replay",
+      "stage": "pecvd",
+      "time_s": 15.0,
+      "z_nm": {
+        "center": -188.749051,
+        "top": 16.0406017
+      },
+      "error_nm": 0.0
+    },
+    {
+      "case": "A_replay",
+      "stage": "pecvd",
+      "time_s": 20.0,
+      "z_nm": {
+        "center": -184.881305,
+        "top": 21.4678277
+      },
+      "error_nm": 0.0
+    },
+    {
+      "case": "zero_rates",
+      "stage": "initial",
+      "time_s": 0,
+      "z_nm": {
+        "center": -200.0,
+        "top": 0.0
+      },
+      "error_nm": 0.0
+    },
+    {
+      "case": "zero_rates",
+      "stage": "pecvd_start",
+      "time_s": 0.0,
+      "z_nm": {
+        "center": -200.0,
+        "top": 0.0
+      },
+      "error_nm": 0.0
+    },
+    {
+      "case": "zero_rates",
+      "stage": "pecvd",
+      "time_s": 5.0,
+      "z_nm": {
+        "center": -200.0,
+        "top": 0.0
+      },
+      "error_nm": 0.0
+    },
+    {
+      "case": "zero_rates",
+      "stage": "pecvd",
+      "time_s": 10.0,
+      "z_nm": {
+        "center": -200.0,
+        "top": 0.0
+      },
+      "error_nm": 0.0
+    },
+    {
+      "case": "zero_rates",
+      "stage": "pecvd",
+      "time_s": 15.0,
+      "z_nm": {
+        "center": -200.0,
+        "top": 0.0
+      },
+      "error_nm": 0.0
+    },
+    {
+      "case": "zero_rates",
+      "stage": "pecvd",
+      "time_s": 20.0,
+      "z_nm": {
+        "center": -200.0,
+        "top": 0.0
+      },
+      "error_nm": 0.0
+    }
+  ]
+}

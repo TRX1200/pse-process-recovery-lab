@@ -9,8 +9,8 @@
     "etch",
     "tsv_process_sequence"
   ],
-  "last_completed_date": "2026-12-21",
-  "next_topic": "pecvd",
+  "last_completed_date": "2026-12-22",
+  "next_topic": "etch",
   "experiments": [
     {
       "id": "2026-11-16-rf-capacitor-step",
@@ -309,6 +309,17 @@
       "finished_at_utc": "2026-12-21T11:00:01.163902+00:00",
       "plan_sha256": "61a265619d070e83a0f493d0ae6164cbe6e102bcd47714838261b9c92edb7372",
       "changed_parameter": "Second SiGe epitaxy thickness 12 to 20 nm; fixed 4 nm grid, release, HfO2 and TiN"
+    },
+    {
+      "id": "2026-12-22-pecvd-trench-depth",
+      "date": "2026-12-22",
+      "topic": "pecvd",
+      "status": "completed",
+      "path": "2026-12-22-pecvd-trench-depth/",
+      "execution_id": "f4d40f09395a46b1a45225ebe0bae1fc",
+      "finished_at_utc": "2026-12-22T11:00:03.252831+00:00",
+      "plan_sha256": "f79d511825888f6ee81fc90348b6e4ba818bdcf5e368d0540c2292df582262e5",
+      "changed_parameter": "Initial trench depth 200 to 320 nm at fixed 200 nm opening, 20 s, growth coefficients, grid and seed"
     }
   ]
 }
