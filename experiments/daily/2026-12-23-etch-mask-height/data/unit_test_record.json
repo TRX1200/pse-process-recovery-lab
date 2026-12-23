@@ -1,0 +1,17 @@
+{
+  "command": [
+    ".venv/Scripts/python.exe",
+    "-B",
+    "-m",
+    "unittest",
+    "studio_lab.tests.test_studio.SchemaTests.test_vertical_probe_triangle_plane",
+    "studio_lab.tests.test_studio.SchemaTests.test_flux_units_and_manual_values_preserved",
+    "-v"
+  ],
+  "status": "PASS",
+  "exit_code": 0,
+  "started_at_utc": "2026-12-23T11:00:00.000683+00:00",
+  "finished_at_utc": "2026-12-23T11:00:01.441652+00:00",
+  "stdout": "",
+  "stderr": "test_vertical_probe_triangle_plane (studio_lab.tests.test_studio.SchemaTests.test_vertical_probe_triangle_plane) ... ok\ntest_flux_units_and_manual_values_preserved (studio_lab.tests.test_studio.SchemaTests.test_flux_units_and_manual_values_preserved) ... ok\n\n----------------------------------------------------------------------\nRan 2 tests in 0.026s\n\nOK\n"
+}

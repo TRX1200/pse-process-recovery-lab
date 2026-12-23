@@ -9,8 +9,8 @@
     "etch",
     "tsv_process_sequence"
   ],
-  "last_completed_date": "2026-12-22",
-  "next_topic": "etch",
+  "last_completed_date": "2026-12-23",
+  "next_topic": "tsv_process_sequence",
   "experiments": [
     {
       "id": "2026-11-16-rf-capacitor-step",
@@ -320,6 +320,17 @@
       "finished_at_utc": "2026-12-22T11:00:03.252831+00:00",
       "plan_sha256": "f79d511825888f6ee81fc90348b6e4ba818bdcf5e368d0540c2292df582262e5",
       "changed_parameter": "Initial trench depth 200 to 320 nm at fixed 200 nm opening, 20 s, growth coefficients, grid and seed"
+    },
+    {
+      "id": "2026-12-23-etch-mask-height",
+      "date": "2026-12-23",
+      "topic": "etch",
+      "status": "completed",
+      "path": "2026-12-23-etch-mask-height/",
+      "execution_id": "b39377de6be441e38a2725e9b5a51d28",
+      "finished_at_utc": "2026-12-23T11:00:58.124961+00:00",
+      "plan_sha256": "08bdb2a1420f41a62fe1e3dbf4c04395aee306eef00613fc52c1077343f718cc",
+      "changed_parameter": "Numerical mask height 60 to 100 nm; fixed 200 nm opening, 4 s, 100 eV, incident fluxes, 20 nm grid and seed"
     }
   ]
 }

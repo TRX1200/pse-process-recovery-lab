@@ -1,0 +1,32 @@
+{
+  "visual_review": "PASS",
+  "decoded": "PASS",
+  "reviewed_at_utc": "2026-12-23T11:01:57.418136+00:00",
+  "scope": "Validated A/B initial profiles, probes, axes/units, and shared 3D scale",
+  "images": [
+    {
+      "file": "01_surface_sections.png",
+      "pixels": [
+        2160,
+        1044
+      ],
+      "sha256": "f4332743a127c0ff34f1475598b3c7c525a351ed2b240f29f4a8363c67d8793e"
+    },
+    {
+      "file": "02_probe_time_series.png",
+      "pixels": [
+        2160,
+        1044
+      ],
+      "sha256": "ce3ed87e0d81b020871c754f392891d1f6e46e45ecfaeae87dc65191cffef582"
+    },
+    {
+      "file": "03_native_surfaces.png",
+      "pixels": [
+        2160,
+        1080
+      ],
+      "sha256": "b649fba2989504093a7295850fbf64ecab7cebcef99c539737b26a5785a381ba"
+    }
+  ]
+}
