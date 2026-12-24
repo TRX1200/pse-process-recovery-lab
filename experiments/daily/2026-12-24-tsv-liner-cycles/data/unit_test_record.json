@@ -1,0 +1,18 @@
+{
+  "command": [
+    ".venv/Scripts/python.exe",
+    "-B",
+    "-m",
+    "unittest",
+    "fab_lab.tests.test_fab.FabModels.test_flat_coating_known_thickness_and_substrate_preserved",
+    "fab_lab.tests.test_fab.FabModels.test_copper_known_resistance_and_open",
+    "fab_lab.tests.test_fab.FabModels.test_bond_alignment_changes_connectivity",
+    "-v"
+  ],
+  "status": "PASS",
+  "exit_code": 0,
+  "started_at_utc": "2026-12-24T10:57:31.520868+00:00",
+  "finished_at_utc": "2026-12-24T10:57:38.608673+00:00",
+  "stdout": "",
+  "stderr": "test_flat_coating_known_thickness_and_substrate_preserved (fab_lab.tests.test_fab.FabModels.test_flat_coating_known_thickness_and_substrate_preserved) ... ok\ntest_copper_known_resistance_and_open (fab_lab.tests.test_fab.FabModels.test_copper_known_resistance_and_open) ... ok\ntest_bond_alignment_changes_connectivity (fab_lab.tests.test_fab.FabModels.test_bond_alignment_changes_connectivity) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.128s\n\nOK\n"
+}

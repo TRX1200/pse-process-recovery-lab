@@ -1,0 +1,42 @@
+{
+  "A": {
+    "case": "A",
+    "liner_cycles": 10,
+    "nominal_liner_um": 0.9999999979388464,
+    "liner_rounds": 1,
+    "mid_via_void_after_liner_um2": 164.0,
+    "mid_via_cu_after_fill_um2": 156.0,
+    "min_through_area_um2": 156.0,
+    "etch_time_s": 32.0,
+    "etch_removed_um": 32.0,
+    "residual_si_floor_um": 0.0,
+    "bond_lower_z_um": 35.0,
+    "bond_upper_z_um": 39.0,
+    "lower_pad_um2": 156.0,
+    "upper_interface_overlap_um2": 156.0,
+    "through_connected": true,
+    "path_length_um": 74.0,
+    "bulk_resistance_mohm": 7.969230769230767,
+    "independent_resistance_mohm": 7.969230769230767
+  },
+  "B": {
+    "case": "B",
+    "liner_cycles": 30,
+    "nominal_liner_um": 2.999999993816539,
+    "liner_rounds": 3,
+    "mid_via_void_after_liner_um2": 88.0,
+    "mid_via_cu_after_fill_um2": 88.0,
+    "min_through_area_um2": 88.0,
+    "etch_time_s": 32.0,
+    "etch_removed_um": 32.0,
+    "residual_si_floor_um": 0.0,
+    "bond_lower_z_um": 35.0,
+    "bond_upper_z_um": 39.0,
+    "lower_pad_um2": 156.0,
+    "upper_interface_overlap_um2": 88.0,
+    "through_connected": true,
+    "path_length_um": 74.0,
+    "bulk_resistance_mohm": 13.35068802165576,
+    "independent_resistance_mohm": 13.350688021655763
+  }
+}

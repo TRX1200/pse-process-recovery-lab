@@ -9,8 +9,8 @@
     "etch",
     "tsv_process_sequence"
   ],
-  "last_completed_date": "2026-12-23",
-  "next_topic": "tsv_process_sequence",
+  "last_completed_date": "2026-12-24",
+  "next_topic": "rf_impedance_matching",
   "experiments": [
     {
       "id": "2026-11-16-rf-capacitor-step",
@@ -331,6 +331,17 @@
       "finished_at_utc": "2026-12-23T11:00:58.124961+00:00",
       "plan_sha256": "08bdb2a1420f41a62fe1e3dbf4c04395aee306eef00613fc52c1077343f718cc",
       "changed_parameter": "Numerical mask height 60 to 100 nm; fixed 200 nm opening, 4 s, 100 eV, incident fluxes, 20 nm grid and seed"
+    },
+    {
+      "id": "2026-12-24-tsv-liner-cycles",
+      "date": "2026-12-24",
+      "topic": "tsv_process_sequence",
+      "status": "completed",
+      "path": "2026-12-24-tsv-liner-cycles/",
+      "execution_id": "a141c2096b8d40cc870b3a27f01fc2f8",
+      "finished_at_utc": "2026-12-24T11:00:01.002147+00:00",
+      "plan_sha256": "f3d6defc578a2f0882b3c70a73b828d01b8a9f6f80ed1b10d08363248196f5c0",
+      "changed_parameter": "SiO2 liner cycles 10 to 30; fixed through-etch, Cu fill aperture and 35 um cap, bond setup and 1 um grid"
     }
   ]
 }

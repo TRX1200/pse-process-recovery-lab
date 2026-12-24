@@ -1,0 +1,357 @@
+{
+  "id": "2026-12-24-tsv-liner-cycles",
+  "date_kst": "2026-12-24",
+  "topic": "tsv_process_sequence",
+  "label": "Personal learning simulation; AI agent executed; no wafer or ATE data",
+  "scheduled_at_kst": "2026-12-24T20:00:00+09:00",
+  "heartbeat_at_utc": "2026-12-24T10:55:33.042Z",
+  "prepared_at_utc": "2026-12-24T10:56:49.181377+00:00",
+  "question": "With the etched opening, ideal copper fill mask and upper cap, and bond alignment fixed, how do 10 versus 30 SiO2 liner cycles change via access area and the through-path resistance estimate?",
+  "hypothesis": "At fixed GPC and exposure, the nominal liner is approximately 1 versus 3 um. A larger liner should leave less void area in the through-hole midplane, reduce the smallest available Cu cross-section, and raise bulk series resistance if a connected path remains.",
+  "changed_parameter": "steps[3].params.cycles",
+  "values_cycles": {
+    "A": 10,
+    "B": 30
+  },
+  "cases": {
+    "A": {
+      "model": "fab",
+      "name": "TSV liner thickness and copper area comparison",
+      "domain": {
+        "nx": 40,
+        "ny": 40,
+        "nz": 80,
+        "dx": 1000.0,
+        "substrate": 32000.0,
+        "box": 0.0,
+        "active": 0.0
+      },
+      "steps": [
+        {
+          "op": "mask",
+          "label": "TSV 개구",
+          "enabled": true,
+          "params": {
+            "pattern": "circle",
+            "invert": "inside",
+            "cx": 0.0,
+            "cy": 0.0,
+            "width": 16000.0,
+            "length": 40.0,
+            "pitch": 64.0,
+            "count": 2
+          }
+        },
+        {
+          "op": "etch",
+          "label": "Through-Si etch",
+          "enabled": true,
+          "params": {
+            "material": "Si",
+            "mode": "directional",
+            "rate": 1000.0,
+            "time": 32.0,
+            "selectivity": 1000.0
+          }
+        },
+        {
+          "op": "mask",
+          "label": "입력 마스크",
+          "enabled": true,
+          "params": {
+            "pattern": "all",
+            "invert": "inside",
+            "cx": 0.0,
+            "cy": 0.0,
+            "width": 40.0,
+            "length": 40.0,
+            "pitch": 64.0,
+            "count": 2
+          }
+        },
+        {
+          "op": "deposit",
+          "label": "이상적 TSV 절연 liner",
+          "enabled": true,
+          "params": {
+            "material": "SiO2",
+            "cycles": 10,
+            "gpc": 100.0,
+            "exposure": 20.0,
+            "k": 1.0
+          }
+        },
+        {
+          "op": "mask",
+          "label": "Cu fill 개구",
+          "enabled": true,
+          "params": {
+            "pattern": "circle",
+            "invert": "inside",
+            "cx": 0.0,
+            "cy": 0.0,
+            "width": 14000.0,
+            "length": 40.0,
+            "pitch": 64.0,
+            "count": 2
+          }
+        },
+        {
+          "op": "fill",
+          "label": "이상적 Cu fill",
+          "enabled": true,
+          "params": {
+            "material": "Cu",
+            "height": 35000.0
+          }
+        },
+        {
+          "op": "measure",
+          "label": "단일 TSV 검사",
+          "enabled": true,
+          "params": {}
+        },
+        {
+          "op": "bond",
+          "label": "Die stacking / ideal bond",
+          "enabled": true,
+          "params": {
+            "gap": 4000.0,
+            "offset_x": 0.0,
+            "offset_y": 0.0
+          }
+        },
+        {
+          "op": "measure",
+          "label": "적층 / 정렬 검사",
+          "enabled": true,
+          "params": {}
+        },
+        {
+          "op": "test",
+          "label": "IC / EDS learning test",
+          "enabled": true,
+          "params": {
+            "kind": "tsv",
+            "vdd": 1.0,
+            "vtn": 0.3,
+            "vtp": 0.35,
+            "mun": 300.0,
+            "mup": 150.0,
+            "eot": 4.0,
+            "W": 80.0,
+            "L": 40.0,
+            "rho": 1.68e-08,
+            "fault": "none"
+          }
+        }
+      ]
+    },
+    "B": {
+      "model": "fab",
+      "name": "TSV liner thickness and copper area comparison",
+      "domain": {
+        "nx": 40,
+        "ny": 40,
+        "nz": 80,
+        "dx": 1000.0,
+        "substrate": 32000.0,
+        "box": 0.0,
+        "active": 0.0
+      },
+      "steps": [
+        {
+          "op": "mask",
+          "label": "TSV 개구",
+          "enabled": true,
+          "params": {
+            "pattern": "circle",
+            "invert": "inside",
+            "cx": 0.0,
+            "cy": 0.0,
+            "width": 16000.0,
+            "length": 40.0,
+            "pitch": 64.0,
+            "count": 2
+          }
+        },
+        {
+          "op": "etch",
+          "label": "Through-Si etch",
+          "enabled": true,
+          "params": {
+            "material": "Si",
+            "mode": "directional",
+            "rate": 1000.0,
+            "time": 32.0,
+            "selectivity": 1000.0
+          }
+        },
+        {
+          "op": "mask",
+          "label": "입력 마스크",
+          "enabled": true,
+          "params": {
+            "pattern": "all",
+            "invert": "inside",
+            "cx": 0.0,
+            "cy": 0.0,
+            "width": 40.0,
+            "length": 40.0,
+            "pitch": 64.0,
+            "count": 2
+          }
+        },
+        {
+          "op": "deposit",
+          "label": "이상적 TSV 절연 liner",
+          "enabled": true,
+          "params": {
+            "material": "SiO2",
+            "cycles": 30,
+            "gpc": 100.0,
+            "exposure": 20.0,
+            "k": 1.0
+          }
+        },
+        {
+          "op": "mask",
+          "label": "Cu fill 개구",
+          "enabled": true,
+          "params": {
+            "pattern": "circle",
+            "invert": "inside",
+            "cx": 0.0,
+            "cy": 0.0,
+            "width": 14000.0,
+            "length": 40.0,
+            "pitch": 64.0,
+            "count": 2
+          }
+        },
+        {
+          "op": "fill",
+          "label": "이상적 Cu fill",
+          "enabled": true,
+          "params": {
+            "material": "Cu",
+            "height": 35000.0
+          }
+        },
+        {
+          "op": "measure",
+          "label": "단일 TSV 검사",
+          "enabled": true,
+          "params": {}
+        },
+        {
+          "op": "bond",
+          "label": "Die stacking / ideal bond",
+          "enabled": true,
+          "params": {
+            "gap": 4000.0,
+            "offset_x": 0.0,
+            "offset_y": 0.0
+          }
+        },
+        {
+          "op": "measure",
+          "label": "적층 / 정렬 검사",
+          "enabled": true,
+          "params": {}
+        },
+        {
+          "op": "test",
+          "label": "IC / EDS learning test",
+          "enabled": true,
+          "params": {
+            "kind": "tsv",
+            "vdd": 1.0,
+            "vtn": 0.3,
+            "vtp": 0.35,
+            "mun": 300.0,
+            "mup": 150.0,
+            "eot": 4.0,
+            "W": 80.0,
+            "L": 40.0,
+            "rho": 1.68e-08,
+            "fault": "none"
+          }
+        }
+      ]
+    }
+  },
+  "stage_indices": {
+    "etch_step": 1,
+    "post_etch_frame": 2,
+    "post_liner_frame": 4,
+    "prebond_frame": 7,
+    "postbond_frame": 8
+  },
+  "midplane_z_um": 16.5,
+  "primary_metrics": [
+    "mid_via_void_after_liner_um2",
+    "mid_via_cu_after_fill_um2",
+    "min_through_area_um2",
+    "through_connected",
+    "bulk_resistance_mohm"
+  ],
+  "definitions": {
+    "midplane": "Z=16.5 um, relative to the lower die. Empty and Cu cells on the original etched-opening footprint.",
+    "overlap": "Common Cu face area at the upper bond interface.",
+    "resistance": "Six-neighbor Cu network between the extreme solid planes; sum of bulk rho * dz / A; null for open path."
+  },
+  "numerics": {
+    "random_seed": null,
+    "randomness": "None",
+    "shape": [
+      40,
+      40,
+      80
+    ],
+    "grid_nm": 1000,
+    "domain_nm": [
+      40000,
+      40000,
+      80000
+    ],
+    "coordinate_system": "C-order [X,Y,Z], XY centered, Z up from zero",
+    "time_basis": "Snapshots by process stage. Etch amount derives from rate times duration. Bond is a geometry operation with no time integrator.",
+    "fixed": {
+      "etch_time_s": 32,
+      "etch_rate_nm_s": 1000,
+      "offset_xy_nm": [
+        0,
+        0
+      ],
+      "rho_ohm_m": 1.68e-08
+    },
+    "boundary": "Closed sides; top gas access; material voxels; no transient time step."
+  },
+  "common_fill_note": "Both cases use a 35 um Cu fill upper limit so the ideal fill can reach the tallest liner. Match the cap in both cases.",
+  "controls": [
+    "Exact A/B replays",
+    "Identical fixed upstream etch",
+    "Flat-wafer liner rounding check",
+    "Matched material grid volume and fill footprint",
+    "Independent six-neighbor traversal and 1D series sum",
+    "Known uniform and severed prism checks"
+  ],
+  "prior_review": "Earlier TSV trials varied bonding offsets/thickness, Cu fill aperture, or etch time. This run varies liner cycles only.",
+  "historical_results_reused": false,
+  "optimization_performed": false,
+  "source_sha256": {
+    "fab_lab/__init__.py": "6d0823cdd4978fdf111dc0c301211f213e130ef4fb08e60d9058f609e3f9d5f5",
+    "fab_lab/engine.py": "e52f103e6bade4acf00843152f4123f581a07134271418089bc1bcf4df6b48a0",
+    "fab_lab/schema.py": "f67f54700a2dc21c701be327bb2c77894acb56539e3af5aae7d0160be76e9280",
+    "fab_lab/presets.py": "e90ebdf4e41490154f18adbbc2c0ae56b63e42ea2906d6672062de9f6549dcd0",
+    "fab_lab/electrical.py": "509bbdf236b4fbea8e44a0d8a4c379610ef3c7d51ed75cbe97785b6bb9e8c607"
+  },
+  "versions": {
+    "numpy": "2.5.3",
+    "scipy": "1.18.1"
+  },
+  "local_git_head": "e285f328500c5bafcacad4a200cb6dc1b37256f9",
+  "remote_main_before": "20845af78358a6478d56c8d5be2576313ad35262",
+  "run_command": ".venv/Scripts/python.exe -B exports/daily/2026-12-24-tsv-liner-cycles/run_experiment.py"
+}

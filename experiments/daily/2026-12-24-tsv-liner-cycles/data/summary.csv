@@ -1,0 +1,3 @@
+case,liner_cycles,nominal_liner_um,liner_rounds,mid_via_void_after_liner_um2,mid_via_cu_after_fill_um2,min_through_area_um2,etch_time_s,etch_removed_um,residual_si_floor_um,bond_lower_z_um,bond_upper_z_um,lower_pad_um2,upper_interface_overlap_um2,through_connected,path_length_um,bulk_resistance_mohm,independent_resistance_mohm
+A,10,0.9999999979388464,1,164.0,156.0,156.0,32.0,32.0,0.0,35.0,39.0,156.0,156.0,True,74.0,7.969230769230767,7.969230769230767
+B,30,2.999999993816539,3,88.0,88.0,88.0,32.0,32.0,0.0,35.0,39.0,156.0,88.0,True,74.0,13.35068802165576,13.350688021655763
