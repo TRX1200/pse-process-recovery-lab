@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "label": "Personal learning simulation; AI agent executed; prescribed equivalent load; no measured plasma or equipment data",
+  "experiment_id": "b4726a653bb44acc887eb3f2bf1fa2f4",
+  "id_kind": "Generated experiment ID; direct point() calls, not a server job ID",
+  "server_job_id": null,
+  "scheduled_at_kst": "2026-12-25T20:00:00+09:00",
+  "heartbeat_at_utc": "2026-12-25T11:01:26.754Z",
+  "prepared_at_utc": "2026-12-25T11:02:44.449925+00:00",
+  "started_at_utc": "2026-12-25T11:02:45.081432+00:00",
+  "finished_at_utc": "2026-12-25T11:02:45.222533+00:00",
+  "historical_results_reused": false,
+  "optimization_performed": false,
+  "source": {
+    "git_head": "e285f328500c5bafcacad4a200cb6dc1b37256f9",
+    "remote_head_before_calculation": "7a6e41ca1362b2b7348a1ea6a18e1a831fd2a17d",
+    "sha256": {
+      "rf_lab/__init__.py": "7e0d112be31bdb3657bbb6500b6a684f0bba438199b129cd53d6f5dd3ffc33c9",
+      "rf_lab/model.py": "cbaa7ff772eb444d7265ef98467f7a694a6cad07bf3e5146e1dce3dff0db79bd"
+    },
+    "authority": "Exact packaged module copies; the local checkout had pre-existing changes"
+  },
+  "versions": {
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "python": "3.12.2",
+    "platform": "Windows-11-10.0.22631-SP0"
+  },
+  "plot_versions": {
+    "python": "3.12.16",
+    "numpy": "2.1.3",
+    "matplotlib": "3.11.0"
+  },
+  "numerics": {
+    "spatial_grid": null,
+    "seed": null,
+    "randomness": "None; deterministic equivalent circuit",
+    "time_step": null,
+    "time_basis": "Independent steady-state phasor calculations",
+    "convention": "exp(+j omega t); RMS voltage and current; SI internal units",
+    "reference": "50 ohm generator plane and lossless 50 ohm feed",
+    "boundary": "Uniform prescribed R-L bulk and fixed two-sheath equivalent C",
+    "frequency_grid": {
+      "center_mhz": 13.56,
+      "offset_step_mhz": 0.05,
+      "offset_integer_min": -100,
+      "offset_integer_max": 100,
+      "count": 201,
+      "start_mhz": 8.56,
+      "stop_mhz": 18.56
+    }
+  },
+  "run_command": ".venv/Scripts/python.exe -B exports/daily/2026-12-25-rf-series-capacitance/run_experiment.py",
+  "replay_commands": [
+    "python run_experiment.py --out replay",
+    "python plot_results.py --data-dir replay"
+  ],
+  "runs": {
+    "A": {
+      "started_at_utc": "2026-12-25T11:02:45.126893+00:00",
+      "finished_at_utc": "2026-12-25T11:02:45.159895+00:00",
+      "config_sha256": "b9e2fac4ac1f8c921baf5252e363c25a5035983a1a43b8e16b363f69fbe854d9",
+      "raw_sha256": "bd98dd70f0916fa6dbae5ae4d18a72930743ab9d6bbb2e49f89704e04bf5312a",
+      "frequency_points": 201,
+      "exact_replay": true
+    },
+    "B": {
+      "started_at_utc": "2026-12-25T11:02:45.164895+00:00",
+      "finished_at_utc": "2026-12-25T11:02:45.196534+00:00",
+      "config_sha256": "d2e40ee771dbb71c4f48d7b5247cf8582e6d60d8af4c3f5c8cb7f159af581704",
+      "raw_sha256": "41f72a6555f3942e43a92cb1fe8f2c3ce6e7e571b78f9ef70e3a9069fe79fa96",
+      "frequency_points": 201,
+      "exact_replay": true
+    }
+  },
+  "verification": {
+    "only_series_capacitance_changed": "PASS",
+    "frequency_grid": "PASS",
+    "A_operating_point_in_band": "PASS",
+    "A_exact_replay": "PASS",
+    "A_finite_values": "PASS",
+    "A_passivity": "PASS",
+    "A_power_balance": "PASS",
+    "A_amplitude_power_conversion": "PASS",
+    "A_zero_power": "PASS",
+    "A_power_scaling": "PASS",
+    "A_lossless_line_invariance": "PASS",
+    "B_operating_point_in_band": "PASS",
+    "B_exact_replay": "PASS",
+    "B_finite_values": "PASS",
+    "B_passivity": "PASS",
+    "B_power_balance": "PASS",
+    "B_amplitude_power_conversion": "PASS",
+    "B_zero_power": "PASS",
+    "B_power_scaling": "PASS",
+    "B_lossless_line_invariance": "PASS",
+    "same_prescribed_load_on_full_band": "PASS",
+    "A_capacitance_si_units": "PASS",
+    "A_complex_load_from_RLC": "PASS",
+    "A_sheath_voltage_from_complex_current": "PASS",
+    "A_independent_match_plane_impedance": "PASS",
+    "A_series_cap_voltage_from_complex_current": "PASS",
+    "A_independent_capacitor_losses": "PASS",
+    "B_capacitance_si_units": "PASS",
+    "B_complex_load_from_RLC": "PASS",
+    "B_sheath_voltage_from_complex_current": "PASS",
+    "B_independent_match_plane_impedance": "PASS",
+    "B_series_cap_voltage_from_complex_current": "PASS",
+    "B_independent_capacitor_losses": "PASS",
+    "A_coil_loss_from_complex_rms_current_and_omega_L_over_Q": "PASS",
+    "A_bulk_power_from_current": "PASS",
+    "B_coil_loss_from_complex_rms_current_and_omega_L_over_Q": "PASS",
+    "B_bulk_power_from_current": "PASS",
+    "operating_series_reactance_and_esr_ratio": "PASS",
+    "snapshot_hashes_unchanged": "PASS",
+    "max_abs_power_residual_w": 2.2948309919001986e-13,
+    "physical_calibration": "NOT_RUN",
+    "frequency_grid_refinement": "NOT_RUN",
+    "plasma_self_consistency": "NOT_MODELED",
+    "component_parasitics_and_temperature": "NOT_MODELED",
+    "process_outcome": "NOT_MODELED"
+  },
+  "artifacts": {
+    "README.md": {
+      "bytes": 4565,
+      "sha256": "7ab97965f3c41c060745fe789fe9f56c32b0029dfa85aa187d207ce7dce80196",
+      "blob": "346ed27d74bed77a21124cbf913c0cf18f6088ed"
+    },
+    "plan.json": {
+      "bytes": 4107,
+      "sha256": "818e1aadc5c4ab7ed568e216588d99ab465c1b19ccd1f30035773a86839e4646",
+      "blob": "6f82703aa8b6c770ff71c822da99c216f906be5d"
+    },
+    "execution.json": {
+      "bytes": 1376,
+      "sha256": "fabcdad6a94c3dad972ee7291f46d22601178b3c408b180f2ebeb916ec8911f7",
+      "blob": "b1b948d1a57f5f99f9d7ec669d636afb316d2171"
+    },
+    "run_experiment.py": {
+      "bytes": 10054,
+      "sha256": "960cc7bb7572f3b72ca1605544577dc66bf8b2793fbd228c6ceef7e3cb516f6a",
+      "blob": "1ebb2561b7eb24c0e6c1f9811500e840de72cb54"
+    },
+    "plot_results.py": {
+      "bytes": 5445,
+      "sha256": "3ec3e3407593ae7d9447c0eeaf44b524eda6968aa96200676750d01d06a2bc9e",
+      "blob": "84d2478f841e9416d84a307ce50584e28f55ce83"
+    },
+    "requirements.txt": {
+      "bytes": 29,
+      "sha256": "57e74730633249faccf68cf27f4ffd05df5bffb1245dee9b36acce5e4c48019f",
+      "blob": "7c7a380ee643b73734d411035d4295bd144e9369"
+    },
+    "inputs/A.json": {
+      "bytes": 392,
+      "sha256": "01b0786f3f8ca0057c7f45bd1e4c9da1c87ee6587c12bf20cbd83339383191bb",
+      "blob": "3eb439b63605e3ffd9338aa86a782ed2339b1d00"
+    },
+    "inputs/B.json": {
+      "bytes": 392,
+      "sha256": "9b7fcc934b37563c8b87ca4efa82d8fdc94e6de7926589cf9c71bbc4a80419b1",
+      "blob": "54d92ef174c840334e5cb163895c28a8d62dc852"
+    },
+    "data/A.json.gz": {
+      "bytes": 61831,
+      "sha256": "bd98dd70f0916fa6dbae5ae4d18a72930743ab9d6bbb2e49f89704e04bf5312a",
+      "blob": "d0f52282a7d6c2e35ff50eb2d93338654b6d2130"
+    },
+    "data/B.json.gz": {
+      "bytes": 61793,
+      "sha256": "41f72a6555f3942e43a92cb1fe8f2c3ce6e7e571b78f9ef70e3a9069fe79fa96",
+      "blob": "0597a601493580d838596880215cb376c24ee119"
+    },
+    "data/frequency_sweep.csv": {
+      "bytes": 256672,
+      "sha256": "5ebd87ab6ef359b6347fe2187f91e7a4520ebf6a7a83e5f8e2d3ade5951940b9",
+      "blob": "5e18148adb7c38fd4d587e9a333eb8db566cba84"
+    },
+    "data/operating_points.csv": {
+      "bytes": 1939,
+      "sha256": "322881b30f18fd789fb71fdec3bbcb2f155883d5fc2d60fbaa2c2615697358e7",
+      "blob": "4fc0611ae398b3707013bfdd90209deac7f9086c"
+    },
+    "data/summary.json": {
+      "bytes": 3846,
+      "sha256": "5db61a4a739d458485ed97aa8a18685b07c67a645a0231c5bdc110e850cd2138",
+      "blob": "987cf61babb0ac155f1ccef4ede1f2e1752852ed"
+    },
+    "data/controls.json": {
+      "bytes": 8263,
+      "sha256": "ede7685c65b6dacf08f590696de674011c74bd6d161d4336180607a5306fd79a",
+      "blob": "d4f2832c5865bdc52c3995e25f55bb08735f4ab8"
+    },
+    "data/validation.json": {
+      "bytes": 1819,
+      "sha256": "4f35cde0b232c2ab4ab89cb3131beac4caf7a4d20e0b598950c16a54966f6833",
+      "blob": "512e8600b17a1afb089649b1721af17f48704e46"
+    },
+    "data/unit_test_record.json": {
+      "bytes": 1489,
+      "sha256": "ffe6dcea17806197ef8e7c335ecf9f18b46b4ed0d37e893757d82b3a37533ba9",
+      "blob": "84762edfe421f93570543bc8508842cf4b41097c"
+    },
+    "figures/image_metadata.json": {
+      "bytes": 1072,
+      "sha256": "1c8c714951dde421a1b33d43b1880a828372042d81686056bd7adf72a9f1b5db",
+      "blob": "64dfc18192272eb5e8802adbca030d1bb450f66f"
+    },
+    "figures/image_audit.json": {
+      "bytes": 789,
+      "sha256": "7fdd0721a1f1052d319199492652a37cf3d804251d690ff7389563d0c015aca6",
+      "blob": "6a74aa2490f91b479562ed5d7e31001f8f28132b"
+    },
+    "figures/01_frequency_response.png": {
+      "bytes": 176339,
+      "sha256": "6b65b3031f6a0031376106130ac7e884f73b1a490721dacca3601b88dfbd93ba",
+      "blob": "9b56adb04c70787708f21645a044ff744ac17009"
+    },
+    "figures/02_power_budget.png": {
+      "bytes": 90978,
+      "sha256": "38a94eb30423055dfb23ec11358b0c1afed42a49dac100ad0255c881132334a9",
+      "blob": "eb71698577a89e0613afe3227bc6e91321f51bc7"
+    },
+    "figures/03_series_cap_and_current.png": {
+      "bytes": 119682,
+      "sha256": "eb717f0042ff8dc718033ddbdce7f212ee9a7a3cf19daba88f83a77886b627ff",
+      "blob": "3c3710c8ad71040d40ac854cecd0509016842d11"
+    },
+    "source_snapshot/rf_lab/__init__.py": {
+      "bytes": 96,
+      "sha256": "7e0d112be31bdb3657bbb6500b6a684f0bba438199b129cd53d6f5dd3ffc33c9",
+      "blob": "d72b459211de3a01dceffe1d222e44e3035304a2"
+    },
+    "source_snapshot/rf_lab/model.py": {
+      "bytes": 10964,
+      "sha256": "cbaa7ff772eb444d7265ef98467f7a694a6cad07bf3e5146e1dce3dff0db79bd",
+      "blob": "c42dd9ecfb68aaf4705cfbaca42cf037cf01a959"
+    }
+  },
+  "unpublished_native_artifacts": {}
+}

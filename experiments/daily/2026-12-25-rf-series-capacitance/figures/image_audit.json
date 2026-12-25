@@ -1,0 +1,32 @@
+{
+  "reviewed_at_utc": "2026-12-25T11:04:57.291767+00:00",
+  "visual_review": "PASS",
+  "decoded": "PASS",
+  "scope": "Reviewed A/B settings, curves, point labels, 300 W budget and RMS units",
+  "images": [
+    {
+      "file": "01_frequency_response.png",
+      "pixels": [
+        2160,
+        1080
+      ],
+      "sha256": "6b65b3031f6a0031376106130ac7e884f73b1a490721dacca3601b88dfbd93ba"
+    },
+    {
+      "file": "02_power_budget.png",
+      "pixels": [
+        2160,
+        1080
+      ],
+      "sha256": "38a94eb30423055dfb23ec11358b0c1afed42a49dac100ad0255c881132334a9"
+    },
+    {
+      "file": "03_series_cap_and_current.png",
+      "pixels": [
+        2160,
+        1080
+      ],
+      "sha256": "eb717f0042ff8dc718033ddbdce7f212ee9a7a3cf19daba88f83a77886b627ff"
+    }
+  ]
+}

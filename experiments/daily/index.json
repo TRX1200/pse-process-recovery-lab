@@ -9,8 +9,8 @@
     "etch",
     "tsv_process_sequence"
   ],
-  "last_completed_date": "2026-12-24",
-  "next_topic": "rf_impedance_matching",
+  "last_completed_date": "2026-12-25",
+  "next_topic": "ate_si_pi",
   "experiments": [
     {
       "id": "2026-11-16-rf-capacitor-step",
@@ -342,6 +342,17 @@
       "finished_at_utc": "2026-12-24T11:00:01.002147+00:00",
       "plan_sha256": "f3d6defc578a2f0882b3c70a73b828d01b8a9f6f80ed1b10d08363248196f5c0",
       "changed_parameter": "SiO2 liner cycles 10 to 30; fixed through-etch, Cu fill aperture and 35 um cap, bond setup and 1 um grid"
+    },
+    {
+      "id": "2026-12-25-rf-series-capacitance",
+      "date": "2026-12-25",
+      "topic": "rf_impedance_matching",
+      "status": "completed",
+      "path": "2026-12-25-rf-series-capacitance/",
+      "execution_id": "b4726a653bb44acc887eb3f2bf1fa2f4",
+      "finished_at_utc": "2026-12-25T11:02:45.222533+00:00",
+      "plan_sha256": "818e1aadc5c4ab7ed568e216588d99ab465c1b19ccd1f30035773a86839e4646",
+      "changed_parameter": "Series matching capacitor Cs 120 to 150 pF; fixed Cp, L, prescribed load, 13.56 MHz and 300 W"
     }
   ]
 }
