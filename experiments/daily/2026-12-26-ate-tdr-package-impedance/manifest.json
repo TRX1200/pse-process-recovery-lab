@@ -1,0 +1,163 @@
+{
+  "id": "2026-12-26-ate-tdr-package-impedance",
+  "label": "Personal learning simulation; AI execution of an independent ideal TDR fixture",
+  "execution_id": "0961eec707d843fd9e0a7760d13f91b7",
+  "id_kind": "Generated direct-execution ID",
+  "server_job_id": null,
+  "scheduled_at_kst": "2026-12-26T20:00:00+09:00",
+  "started_at_utc": "2026-12-26T11:05:42.999111+00:00",
+  "finished_at_utc": "2026-12-26T11:05:43.092664+00:00",
+  "numerics": {
+    "dt_ns": 0.002,
+    "samples": 1601,
+    "observation_ns": 3.2,
+    "spatial_grid": null,
+    "time_basis": "Ideal step and two lossless propagating voltage-wave segments",
+    "segment_delay_rule": "Nearest integer sample, at least one sample",
+    "trace_reference": "50 ohm instrument plane; instantaneous apparent impedance in ohms",
+    "seed_input": 42,
+    "randomness": "No random sampling in TDR. Seed is validated but unused."
+  },
+  "fixture": {
+    "port": "DQ0_TX",
+    "length_mm": [
+      24,
+      8
+    ],
+    "velocity_mm_ns": 160,
+    "source_resistance_ohm": 50,
+    "source_step_v": 2,
+    "incident_step_v": 1,
+    "initial_wave": "Zero before step",
+    "board_impedance_ohm": 50,
+    "termination_ohm": 50
+  },
+  "versions": {
+    "calculation": {
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "python": "3.12.2",
+      "platform": "Windows-11-10.0.22631-SP0"
+    },
+    "figures": {
+      "python": "3.12.16",
+      "numpy": "2.1.3",
+      "matplotlib": "3.11.0",
+      "pillow": "12.2.0"
+    }
+  },
+  "source": {
+    "local_git_head": "e285f328500c5bafcacad4a200cb6dc1b37256f9",
+    "authority": "Exact local source snapshot independent of the dirty worktree",
+    "snapshot_sha256": {
+      "fab_lab/__init__.py": "6d0823cdd4978fdf111dc0c301211f213e130ef4fb08e60d9058f609e3f9d5f5",
+      "fab_lab/ate.py": "61d4bfc23b0c987c6096768f213bd54f5c3d7730cf3f6e9ca67ff6399f3c6cc2",
+      "rf_lab/__init__.py": "7e0d112be31bdb3657bbb6500b6a684f0bba438199b129cd53d6f5dd3ffc33c9",
+      "rf_lab/practice.py": "36c7c0a7a8deaa62b038e3f2fdacdc459dc27043c2b244b73b8645dde3a80b51",
+      "rf_lab/model.py": "cbaa7ff772eb444d7265ef98467f7a694a6cad07bf3e5146e1dce3dff0db79bd"
+    }
+  },
+  "commands": {
+    "original_host": ".venv/Scripts/python.exe -B exports/daily/2026-12-26-ate-tdr-package-impedance/run_experiment.py",
+    "replay": "python run_experiment.py --out replay",
+    "setup": "python -m pip install -r requirements.txt",
+    "plot": "python plot_results.py --data-dir replay"
+  },
+  "historical_results_reused": false,
+  "optimization_performed": false,
+  "native_artifacts_omitted": [],
+  "files": {
+    "README.md": {
+      "sha256": "1c335607abf661bfdef9d2792e2adf5bbf00c00d7617ec108abdaaa17ea8c6c4",
+      "bytes": 4193
+    },
+    "plan.json": {
+      "sha256": "4dcecda1d6ee1af411ae4c4b115427cac4fe29acdec5f81fd71e18d60be8c2a2",
+      "bytes": 3814
+    },
+    "execution.json": {
+      "sha256": "8eb9b93630a0b076eb96dfe0095be1e7f788cbddc6fc5b53fc13e5030ea4f3f9",
+      "bytes": 1222
+    },
+    "requirements.txt": {
+      "sha256": "57e74730633249faccf68cf27f4ffd05df5bffb1245dee9b36acce5e4c48019f",
+      "bytes": 29
+    },
+    "run_experiment.py": {
+      "sha256": "6e97f519ff367e99c543ea54d513ec2bdc196bcf1e474b1937def77d689b306c",
+      "bytes": 7678
+    },
+    "plot_results.py": {
+      "sha256": "c0c7da92b8e9d85c58b4d3238704b41c2637680d8f64365998fb14e8851ad71a",
+      "bytes": 5815
+    },
+    "inputs/A.json": {
+      "sha256": "5ae85e671c101b8be4f4b18d306432855d0620d049fb5559f58bd23d1ccccbe4",
+      "bytes": 207
+    },
+    "inputs/B.json": {
+      "sha256": "f4b38c97db862d4f4c839f1299b248924b241bc643ba9eecf28d01851e750f99",
+      "bytes": 207
+    },
+    "data/A.json.gz": {
+      "sha256": "fda257c95333bf0042ca6be341ff7f101609b7fabb4759e3eeace5d19a89a3d7",
+      "bytes": 3927
+    },
+    "data/B.json.gz": {
+      "sha256": "31ec5f16a131cc9e69b17554a9ffb1e60b27a8391ab8739817cdc9c47654352c",
+      "bytes": 3963
+    },
+    "data/traces.csv": {
+      "sha256": "5a22fd38eda709cb2d9f965306fd508c762425082d40988ca30e26967c7c8be3",
+      "bytes": 182413
+    },
+    "data/summary.json": {
+      "sha256": "f4221353dd30351c506e9b6fc61bf741f4ef8264683c371710475733ee351186",
+      "bytes": 1230
+    },
+    "data/validation.json": {
+      "sha256": "bede764664d972fb5a88a72c85c4d2dd107a6dc246efd16925e7254d5dede0e7",
+      "bytes": 1096
+    },
+    "data/unit_test_record.json": {
+      "sha256": "a6f8a4cf6f997605ac28b74e5baaaace86cd1c6732eb86bcf1e87bff97502f15",
+      "bytes": 585
+    },
+    "figures/01_tdr_traces.png": {
+      "sha256": "23bcaf7cfae1d4d1dff2ed3a30c7411308611e0fbe367e20e79c440c88e20a2a",
+      "bytes": 157875
+    },
+    "figures/02_junction_reflection.png": {
+      "sha256": "e1f519079737d6c3e44d64df4d8b1c40684dd1b451377812899977588f67e8bc",
+      "bytes": 140047
+    },
+    "figures/figure_metadata.json": {
+      "sha256": "926193b399376c7ef44477bd1a6202dc0812d51ec5872a1f03e8810434ff9b9c",
+      "bytes": 1270
+    },
+    "figures/image_audit.json": {
+      "sha256": "538b961f19b829550c4eaef972de8c2a4c4f6f2bf5b1896939019d9a7338f2c7",
+      "bytes": 1171
+    },
+    "source_snapshot/fab_lab/__init__.py": {
+      "sha256": "6d0823cdd4978fdf111dc0c301211f213e130ef4fb08e60d9058f609e3f9d5f5",
+      "bytes": 72
+    },
+    "source_snapshot/fab_lab/ate.py": {
+      "sha256": "61d4bfc23b0c987c6096768f213bd54f5c3d7730cf3f6e9ca67ff6399f3c6cc2",
+      "bytes": 5450
+    },
+    "source_snapshot/rf_lab/__init__.py": {
+      "sha256": "7e0d112be31bdb3657bbb6500b6a684f0bba438199b129cd53d6f5dd3ffc33c9",
+      "bytes": 96
+    },
+    "source_snapshot/rf_lab/model.py": {
+      "sha256": "cbaa7ff772eb444d7265ef98467f7a694a6cad07bf3e5146e1dce3dff0db79bd",
+      "bytes": 10964
+    },
+    "source_snapshot/rf_lab/practice.py": {
+      "sha256": "36c7c0a7a8deaa62b038e3f2fdacdc459dc27043c2b244b73b8645dde3a80b51",
+      "bytes": 3696
+    }
+  }
+}

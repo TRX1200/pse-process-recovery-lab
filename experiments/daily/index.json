@@ -9,8 +9,8 @@
     "etch",
     "tsv_process_sequence"
   ],
-  "last_completed_date": "2026-12-25",
-  "next_topic": "ate_si_pi",
+  "last_completed_date": "2026-12-26",
+  "next_topic": "gaa_free_process",
   "experiments": [
     {
       "id": "2026-11-16-rf-capacitor-step",
@@ -353,6 +353,17 @@
       "finished_at_utc": "2026-12-25T11:02:45.222533+00:00",
       "plan_sha256": "818e1aadc5c4ab7ed568e216588d99ab465c1b19ccd1f30035773a86839e4646",
       "changed_parameter": "Series matching capacitor Cs 120 to 150 pF; fixed Cp, L, prescribed load, 13.56 MHz and 300 W"
+    },
+    {
+      "id": "2026-12-26-ate-tdr-package-impedance",
+      "date": "2026-12-26",
+      "topic": "ate_si_pi",
+      "status": "completed",
+      "path": "2026-12-26-ate-tdr-package-impedance/",
+      "execution_id": "0961eec707d843fd9e0a7760d13f91b7",
+      "finished_at_utc": "2026-12-26T11:05:43.092664+00:00",
+      "plan_sha256": "4dcecda1d6ee1af411ae4c4b115427cac4fe29acdec5f81fd71e18d60be8c2a2",
+      "changed_parameter": "TDR package characteristic impedance 65 to 80 ohm; fixed 50-ohm board and termination, lengths, port and 2 ps step"
     }
   ]
 }

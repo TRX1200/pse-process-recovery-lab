@@ -1,0 +1,16 @@
+{
+  "command": [
+    ".venv/Scripts/python.exe",
+    "-B",
+    "-m",
+    "unittest",
+    "fab_lab.tests.test_practice.PracticeTests.test_matched_line_and_local_echo",
+    "-v"
+  ],
+  "status": "PASS",
+  "exit_code": 0,
+  "started_at_utc": "2026-12-26T11:05:59.185171+00:00",
+  "finished_at_utc": "2026-12-26T11:06:00.015832+00:00",
+  "stdout": "",
+  "stderr": "test_matched_line_and_local_echo (fab_lab.tests.test_practice.PracticeTests.test_matched_line_and_local_echo) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.007s\n\nOK\n"
+}

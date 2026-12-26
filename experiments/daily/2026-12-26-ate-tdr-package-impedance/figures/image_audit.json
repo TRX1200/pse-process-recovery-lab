@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "recorded_at_utc": "2026-12-26T11:10:05.442083+00:00",
+  "checks": [
+    "PNG signature, dimensions and SHA-256 match plot metadata.",
+    "Both rendered plots were visually reviewed for labels, units, visibility and the time-axis markers."
+  ],
+  "figures": [
+    {
+      "file": "01_tdr_traces.png",
+      "description": "Full and cropped views of the same stored apparent-impedance samples and identical vertical limits.",
+      "pixels": [
+        2160,
+        1080
+      ],
+      "mode": "RGBA",
+      "dpi": [
+        180.00979999999998,
+        180.00979999999998
+      ],
+      "opaque": true,
+      "sha256": "23bcaf7cfae1d4d1dff2ed3a30c7411308611e0fbe367e20e79c440c88e20a2a"
+    },
+    {
+      "file": "02_junction_reflection.png",
+      "description": "Observed reflection tracks and signed change at the first junction return, using the saved CSV and summary.",
+      "pixels": [
+        2160,
+        1080
+      ],
+      "mode": "RGBA",
+      "dpi": [
+        180.00979999999998,
+        180.00979999999998
+      ],
+      "opaque": true,
+      "sha256": "e1f519079737d6c3e44d64df4d8b1c40684dd1b451377812899977588f67e8bc"
+    }
+  ]
+}

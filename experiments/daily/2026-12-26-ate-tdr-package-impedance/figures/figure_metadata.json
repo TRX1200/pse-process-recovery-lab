@@ -1,0 +1,46 @@
+{
+  "label": "Personal learning simulation",
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.1.3",
+    "matplotlib": "3.11.0",
+    "pillow": "12.2.0"
+  },
+  "figures": [
+    {
+      "file": "01_tdr_traces.png",
+      "description": "Full and cropped views of the same stored apparent-impedance samples and identical vertical limits.",
+      "pixels": [
+        2160,
+        1080
+      ],
+      "mode": "RGBA",
+      "dpi": [
+        180.00979999999998,
+        180.00979999999998
+      ],
+      "opaque": true,
+      "sha256": "23bcaf7cfae1d4d1dff2ed3a30c7411308611e0fbe367e20e79c440c88e20a2a"
+    },
+    {
+      "file": "02_junction_reflection.png",
+      "description": "Observed reflection tracks and signed change at the first junction return, using the saved CSV and summary.",
+      "pixels": [
+        2160,
+        1080
+      ],
+      "mode": "RGBA",
+      "dpi": [
+        180.00979999999998,
+        180.00979999999998
+      ],
+      "opaque": true,
+      "sha256": "e1f519079737d6c3e44d64df4d8b1c40684dd1b451377812899977588f67e8bc"
+    }
+  ],
+  "sources": [
+    "data/traces.csv",
+    "data/summary.json"
+  ],
+  "transforms": "ρ was saved from (Zapp−50)/(Zapp+50); stairs hold saved samples only."
+}
