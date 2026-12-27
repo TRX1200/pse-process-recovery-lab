@@ -9,8 +9,8 @@
     "etch",
     "tsv_process_sequence"
   ],
-  "last_completed_date": "2026-12-26",
-  "next_topic": "gaa_free_process",
+  "last_completed_date": "2026-12-27",
+  "next_topic": "pecvd",
   "experiments": [
     {
       "id": "2026-11-16-rf-capacitor-step",
@@ -364,6 +364,17 @@
       "finished_at_utc": "2026-12-26T11:05:43.092664+00:00",
       "plan_sha256": "4dcecda1d6ee1af411ae4c4b115427cac4fe29acdec5f81fd71e18d60be8c2a2",
       "changed_parameter": "TDR package characteristic impedance 65 to 80 ohm; fixed 50-ohm board and termination, lengths, port and 2 ps step"
+    },
+    {
+      "id": "2026-12-27-gaa-anchor-fill-height",
+      "date": "2026-12-27",
+      "topic": "gaa_free_process",
+      "status": "completed",
+      "path": "2026-12-27-gaa-anchor-fill-height/",
+      "execution_id": "b2662f82cc9a495dbe3886b73f2f0aed",
+      "finished_at_utc": "2026-12-27T11:00:04.095985+00:00",
+      "plan_sha256": "cc0d9872097a39a98ffeb46d9c7626c19e9bc62d7d4f6114f44ed49f9c6b6d76",
+      "changed_parameter": "GAA S/D Si fill top Z 92 to 84 nm; fixed Si/SiGe stack, release and 4 nm material grid"
     }
   ]
 }

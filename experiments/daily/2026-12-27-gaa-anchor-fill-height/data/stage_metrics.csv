@@ -1,0 +1,7 @@
+case,stage,frame,si_volume_nm3,sige_volume_nm3
+A,pre_fill,10,786432.0,184320.0
+A,post_fill,11,1400832.0,184320.0
+A,post_release,13,1400832.0,0.0
+B,pre_fill,10,786432.0,184320.0
+B,post_fill,11,1318912.0,184320.0
+B,post_release,13,1318912.0,0.0

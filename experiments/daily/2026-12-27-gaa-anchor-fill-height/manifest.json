@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-27-gaa-anchor-fill-height",
+  "label": "Personal learning simulation; AI replay of ideal uncalibrated material voxels",
+  "execution_id": "b2662f82cc9a495dbe3886b73f2f0aed",
+  "id_kind": "Generated direct-execution ID",
+  "server_job_id": null,
+  "scheduled_at_kst": "2026-12-27T20:00:00+09:00",
+  "started_at_utc": "2026-12-27T11:00:02.926382+00:00",
+  "finished_at_utc": "2026-12-27T11:00:04.095985+00:00",
+  "versions": {
+    "numerical": {
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "python": "3.12.2",
+      "platform": "Windows-11-10.0.22631-SP0"
+    },
+    "plotting": {
+      "python": "3.12.16",
+      "numpy": "2.1.3",
+      "matplotlib": "3.11.0",
+      "pillow": "12.2.0"
+    }
+  },
+  "numerics": {
+    "shape": [
+      48,
+      36,
+      48
+    ],
+    "dx_nm": 4.0,
+    "extent_nm": [
+      192,
+      144,
+      192
+    ],
+    "axis_order": "C-order X,Y,Z; x/y centered and z increasing from substrate bottom",
+    "time_basis": "Discrete process-stage snapshots; release uses seven 4 nm fronts; no transient time step",
+    "boundary": "Six face neighbors, no periodic boundaries, top-connected gas access",
+    "random_seed": null
+  },
+  "source": {
+    "local_git_head": "e285f328500c5bafcacad4a200cb6dc1b37256f9",
+    "remote_head_before_calculation": "f93341418b29f9137f9b1872204fab5f325f8d52",
+    "authority": "Exact source_snapshot files (working tree may contain unrelated local changes).",
+    "source_sha256": {
+      "fab_lab/__init__.py": "6d0823cdd4978fdf111dc0c301211f213e130ef4fb08e60d9058f609e3f9d5f5",
+      "fab_lab/engine.py": "e52f103e6bade4acf00843152f4123f581a07134271418089bc1bcf4df6b48a0",
+      "fab_lab/schema.py": "f67f54700a2dc21c701be327bb2c77894acb56539e3af5aae7d0160be76e9280",
+      "fab_lab/presets.py": "e90ebdf4e41490154f18adbbc2c0ae56b63e42ea2906d6672062de9f6549dcd0",
+      "fab_lab/electrical.py": "509bbdf236b4fbea8e44a0d8a4c379610ef3c7d51ed75cbe97785b6bb9e8c607"
+    }
+  },
+  "historical_results_reused": false,
+  "optimization_performed": false,
+  "native_artifacts_omitted": [],
+  "commands": {
+    "executed": ".venv/Scripts/python.exe -B exports/daily/2026-12-27-gaa-anchor-fill-height/run_experiment.py",
+    "replay": "python run_experiment.py --out replay",
+    "plots": "python plot_results.py --data-dir replay",
+    "source_tests": [
+      ".venv/Scripts/python.exe",
+      "-B",
+      "-m",
+      "unittest",
+      "fab_lab.tests.test_fab",
+      "-v"
+    ]
+  },
+  "runs": {
+    "A": {
+      "started_at_utc": "2026-12-27T11:00:02.984895+00:00",
+      "finished_at_utc": "2026-12-27T11:00:03.150941+00:00",
+      "raw_sha256": "1be58921d37df2d97e5f328c76a045d23d5cb5358cca2a800a6234bbce96c7d1",
+      "config_run_hash": "8918542fb96d0f61dc35c2776922b27200a0d801741dec7d756b8629aaa66930",
+      "frames": 31
+    },
+    "B": {
+      "started_at_utc": "2026-12-27T11:00:03.547297+00:00",
+      "finished_at_utc": "2026-12-27T11:00:03.696252+00:00",
+      "raw_sha256": "09031c47012427f102e0bc5d989d607744fcce9b99b8c054b0ff93de73343f22",
+      "config_run_hash": "c6c0a2dc24a01c9ab37f924104866f30b99b90ea3282a0dd942e3a411dd528fd",
+      "frames": 31
+    }
+  },
+  "files": {
+    "README.md": {
+      "sha256": "6bbf0159b777e808060caf18b4cd3eaf3f4f7eea7c6e523d45cd8acc8465488d",
+      "bytes": 3845
+    },
+    "requirements.txt": {
+      "sha256": "6e69ffe6f7841e5d8aea3f05a4bf77c60055d3b0717fcccbb31fd19647e07b7b",
+      "bytes": 27
+    },
+    "plan.json": {
+      "sha256": "cc0d9872097a39a98ffeb46d9c7626c19e9bc62d7d4f6114f44ed49f9c6b6d76",
+      "bytes": 20856
+    },
+    "execution.json": {
+      "sha256": "18bb2dfce51600f7ed2590e8cd6ed7a64b20a6a79558c4657b4e2e9741205f2b",
+      "bytes": 1266
+    },
+    "run_experiment.py": {
+      "sha256": "decc7d2230d6f183cd3f51f7ef62ebe2690a962c42748f15f30df3f953888ec5",
+      "bytes": 10544
+    },
+    "plot_results.py": {
+      "sha256": "7bc83d83dcdb4f7a0ddf7f46dbbfcf3467943796e3fecd27ac52a4aee64dc23a",
+      "bytes": 7366
+    },
+    "inputs/A.json": {
+      "sha256": "410c74b0fbd47255de5746c318a67ff4b85c69b9847dc5f7871c22c5edff51a0",
+      "bytes": 7312
+    },
+    "inputs/B.json": {
+      "sha256": "74242a5060813a7d612f39106488b690a8da23deb836d8a7a701fbcaf7e31e21",
+      "bytes": 7310
+    },
+    "data/A.json.gz": {
+      "sha256": "1be58921d37df2d97e5f328c76a045d23d5cb5358cca2a800a6234bbce96c7d1",
+      "bytes": 68906
+    },
+    "data/B.json.gz": {
+      "sha256": "09031c47012427f102e0bc5d989d607744fcce9b99b8c054b0ff93de73343f22",
+      "bytes": 69687
+    },
+    "data/A/final_state.npz": {
+      "sha256": "8b7314b535bbe1f9cc3010bc3fb912be2b82acea10fd154e98a0beda196c73d8",
+      "bytes": 14578
+    },
+    "data/B/final_state.npz": {
+      "sha256": "f677e20da10b9860193c6066bbc1422fd3be696d5ef045b4e43141508338409b",
+      "bytes": 14439
+    },
+    "data/interface_faces.csv": {
+      "sha256": "611bd254733869b860eacad6d5ea603dcbd0d0103e4ce20ded741f575e71d97c",
+      "bytes": 2204
+    },
+    "data/stage_metrics.csv": {
+      "sha256": "3290dc7874bda3dc39896010adaa269f70fc3d1bcba11b1d7e6a328f250054c6",
+      "bytes": 250
+    },
+    "data/summary.json": {
+      "sha256": "90a23c8cbc12a5beb940651e00a123b8ae5e8f2f0b939fad6169f40338e3be6f",
+      "bytes": 1221
+    },
+    "data/validation.json": {
+      "sha256": "005a77c866075adb24b6828cb2b114b43a5a4e4930ffc8e3482a44a9b5c6dc90",
+      "bytes": 5732
+    },
+    "data/unit_test_record.json": {
+      "sha256": "cf47fc6fdbeca0eeb0ed6b363121cdcbdeff70a2ccf7b39a6025c743698db882",
+      "bytes": 2873
+    },
+    "figures/01_anchor_sections.png": {
+      "sha256": "e5b8a671b0057457e1eb4baff485c9008a14969f37d79b51a551ba4d84b1feec",
+      "bytes": 104196
+    },
+    "figures/02_interface_area.png": {
+      "sha256": "e4193a2171e7c68ad83a7cbba983642d7a11503fac705e1998f80d2cb2d838a8",
+      "bytes": 93469
+    },
+    "figures/figure_metadata.json": {
+      "sha256": "2f32c28d8335dde2af913292a10c314714928c5909a3c686d0792b4af4563db8",
+      "bytes": 976
+    },
+    "figures/image_audit.json": {
+      "sha256": "42ca0248be3318126df076df9ad14bc6db464fb362a1c74da5617ea9a4a8eef8",
+      "bytes": 908
+    },
+    "source_snapshot/fab_lab/__init__.py": {
+      "sha256": "6d0823cdd4978fdf111dc0c301211f213e130ef4fb08e60d9058f609e3f9d5f5",
+      "bytes": 72
+    },
+    "source_snapshot/fab_lab/electrical.py": {
+      "sha256": "509bbdf236b4fbea8e44a0d8a4c379610ef3c7d51ed75cbe97785b6bb9e8c607",
+      "bytes": 5757
+    },
+    "source_snapshot/fab_lab/engine.py": {
+      "sha256": "e52f103e6bade4acf00843152f4123f581a07134271418089bc1bcf4df6b48a0",
+      "bytes": 14680
+    },
+    "source_snapshot/fab_lab/presets.py": {
+      "sha256": "e90ebdf4e41490154f18adbbc2c0ae56b63e42ea2906d6672062de9f6549dcd0",
+      "bytes": 4072
+    },
+    "source_snapshot/fab_lab/schema.py": {
+      "sha256": "f67f54700a2dc21c701be327bb2c77894acb56539e3af5aae7d0160be76e9280",
+      "bytes": 10149
+    }
+  }
+}

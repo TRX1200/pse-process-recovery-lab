@@ -1,0 +1,38 @@
+{
+  "label": "Personal learning simulation",
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.1.3",
+    "matplotlib": "3.11.0",
+    "pillow": "12.2.0"
+  },
+  "sources": [
+    "data/A.json.gz",
+    "data/B.json.gz",
+    "data/interface_faces.csv",
+    "data/summary.json",
+    "plan.json"
+  ],
+  "figures": [
+    {
+      "file": "01_anchor_sections.png",
+      "description": "X\u2013Z views from the saved raw material arrays with added Si distinguished by its voxel history.",
+      "pixels": [
+        2160,
+        1007
+      ],
+      "opaque": true,
+      "sha256": "e5b8a671b0057457e1eb4baff485c9008a14969f37d79b51a551ba4d84b1feec"
+    },
+    {
+      "file": "02_interface_area.png",
+      "description": "Interface area sums cross-checked against the CSV and summary with the same y scale.",
+      "pixels": [
+        2160,
+        990
+      ],
+      "opaque": true,
+      "sha256": "e4193a2171e7c68ad83a7cbba983642d7a11503fac705e1998f80d2cb2d838a8"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "A": {
+    "fill_top_z_nm": 92.0,
+    "new_anchor_si_volume_nm3": 614400.0,
+    "residual_sige_volume_nm3": 0.0,
+    "post_release_contact_area_by_sheet_nm2": [
+      1280.0,
+      1280.0,
+      1280.0
+    ]
+  },
+  "B": {
+    "fill_top_z_nm": 84,
+    "new_anchor_si_volume_nm3": 532480.0,
+    "residual_sige_volume_nm3": 0.0,
+    "post_release_contact_area_by_sheet_nm2": [
+      1280.0,
+      1280.0,
+      0.0
+    ]
+  },
+  "measurement": {
+    "xs_nm": [
+      -32,
+      32
+    ],
+    "x_inside_centers_nm": [
+      -30,
+      30
+    ],
+    "x_outside_centers_nm": [
+      -34,
+      34
+    ],
+    "y_ribbons_nm": [
+      [
+        -52,
+        -12
+      ],
+      [
+        12,
+        52
+      ]
+    ],
+    "sheet_bands_nm": [
+      [
+        44.0,
+        52.0
+      ],
+      [
+        64.0,
+        72.0
+      ],
+      [
+        84.0,
+        92.0
+      ]
+    ],
+    "faces": "Central Si was Si before fill and remains so; adjacent outside voxel must be newly added Si after fill and still Si at the measured stage.",
+    "primary": "Face count per ribbon, sheet and x interface, multiplied by 16 nm^2 per face",
+    "secondary": "Added anchor Si volume, residual SiGe volume, channel-side Si-face count"
+  }
+}

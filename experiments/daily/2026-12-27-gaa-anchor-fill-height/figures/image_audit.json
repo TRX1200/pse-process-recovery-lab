@@ -1,0 +1,27 @@
+{
+  "state": "PASS",
+  "reviewed_at_utc": "2026-12-27T11:08:33.439852+00:00",
+  "method": "PNG signature, decoded opacity, dimensions and file hash verified. Both renders reviewed visually for axes, units, labels and data legibility.",
+  "figures": [
+    {
+      "file": "01_anchor_sections.png",
+      "description": "X–Z views from the saved raw material arrays with added Si distinguished by its voxel history.",
+      "pixels": [
+        2160,
+        1007
+      ],
+      "opaque": true,
+      "sha256": "e5b8a671b0057457e1eb4baff485c9008a14969f37d79b51a551ba4d84b1feec"
+    },
+    {
+      "file": "02_interface_area.png",
+      "description": "Interface area sums cross-checked against the CSV and summary with the same y scale.",
+      "pixels": [
+        2160,
+        990
+      ],
+      "opaque": true,
+      "sha256": "e4193a2171e7c68ad83a7cbba983642d7a11503fac705e1998f80d2cb2d838a8"
+    }
+  ]
+}
