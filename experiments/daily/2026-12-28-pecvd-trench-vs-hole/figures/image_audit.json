@@ -1,0 +1,32 @@
+{
+  "visual_review": "PASS",
+  "decoded": "PASS",
+  "reviewed_at_utc": "2026-12-28T11:07:02.925346+00:00",
+  "scope": "Reviewed displayed labels, plotted ranges, shared units/time axes and 3D orientations",
+  "images": [
+    {
+      "file": "01_surface_sections.png",
+      "pixels": [
+        2160,
+        990
+      ],
+      "sha256": "fb3662d6dbb79068d3820005996ba0168ac2ed7c737a81c83f4b9b869d45ec64"
+    },
+    {
+      "file": "02_probe_time_series.png",
+      "pixels": [
+        2160,
+        990
+      ],
+      "sha256": "c287ebbde0184d3b32786d09ee67c035572834b18574a580f524dae9d4d5b0f5"
+    },
+    {
+      "file": "03_native_surfaces.png",
+      "pixels": [
+        2160,
+        1080
+      ],
+      "sha256": "730a29e2549dc6b31e8c8ac06469b40a8e1ba66a1d25572d02208e32b6ecdfee"
+    }
+  ]
+}

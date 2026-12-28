@@ -9,8 +9,8 @@
     "etch",
     "tsv_process_sequence"
   ],
-  "last_completed_date": "2026-12-27",
-  "next_topic": "pecvd",
+  "last_completed_date": "2026-12-28",
+  "next_topic": "etch",
   "experiments": [
     {
       "id": "2026-11-16-rf-capacitor-step",
@@ -375,6 +375,17 @@
       "finished_at_utc": "2026-12-27T11:00:04.095985+00:00",
       "plan_sha256": "cc0d9872097a39a98ffeb46d9c7626c19e9bc62d7d4f6114f44ed49f9c6b6d76",
       "changed_parameter": "GAA S/D Si fill top Z 92 to 84 nm; fixed Si/SiGe stack, release and 4 nm material grid"
+    },
+    {
+      "id": "2026-12-28-pecvd-trench-vs-hole",
+      "date": "2026-12-28",
+      "topic": "pecvd",
+      "status": "completed",
+      "path": "2026-12-28-pecvd-trench-vs-hole/",
+      "execution_id": "53573142bb1a40c0ba831b707430ad7c",
+      "finished_at_utc": "2026-12-28T11:05:41.613728+00:00",
+      "plan_sha256": "60b74ce2e735ce59c6d905648e8f272632b5b70a2f62a3cd1a4cc105ae58eb7e",
+      "changed_parameter": "Initial geometry trench to circular hole at fixed 200 nm opening and depth, 20 s, growth coefficients, grid and seed"
     }
   ]
 }

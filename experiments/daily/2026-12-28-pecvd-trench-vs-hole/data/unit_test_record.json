@@ -1,0 +1,18 @@
+{
+  "command": [
+    ".venv/Scripts/python.exe",
+    "-B",
+    "-m",
+    "unittest",
+    "-v",
+    "studio_lab.tests.test_studio.SchemaTests.test_vertical_probe_triangle_plane",
+    "studio_lab.tests.test_studio.EngineTests.test_deposition_mesh_and_seed_reproducibility",
+    "studio_lab.tests.test_studio.EngineTests.test_zero_rates_stationary"
+  ],
+  "status": "PASS",
+  "exit_code": 0,
+  "started_at_utc": "2026-12-28T11:05:38.196014+00:00",
+  "finished_at_utc": "2026-12-28T11:05:40.194271+00:00",
+  "stdout": "",
+  "stderr": "test_vertical_probe_triangle_plane (studio_lab.tests.test_studio.SchemaTests.test_vertical_probe_triangle_plane) ... ok\ntest_deposition_mesh_and_seed_reproducibility (studio_lab.tests.test_studio.EngineTests.test_deposition_mesh_and_seed_reproducibility) ... ok\ntest_zero_rates_stationary (studio_lab.tests.test_studio.EngineTests.test_zero_rates_stationary) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.621s\n\nOK\n"
+}
