@@ -9,8 +9,8 @@
     "etch",
     "tsv_process_sequence"
   ],
-  "last_completed_date": "2026-12-28",
-  "next_topic": "etch",
+  "last_completed_date": "2026-12-29",
+  "next_topic": "tsv_process_sequence",
   "experiments": [
     {
       "id": "2026-11-16-rf-capacitor-step",
@@ -386,6 +386,17 @@
       "finished_at_utc": "2026-12-28T11:05:41.613728+00:00",
       "plan_sha256": "60b74ce2e735ce59c6d905648e8f272632b5b70a2f62a3cd1a4cc105ae58eb7e",
       "changed_parameter": "Initial geometry trench to circular hole at fixed 200 nm opening and depth, 20 s, growth coefficients, grid and seed"
+    },
+    {
+      "id": "2026-12-29-etch-opening-width",
+      "date": "2026-12-29",
+      "topic": "etch",
+      "status": "completed",
+      "path": "2026-12-29-etch-opening-width/",
+      "execution_id": "81a7a971b9d04a2aad9ce6c51bcb0098",
+      "finished_at_utc": "2026-12-29T11:01:39.060046+00:00",
+      "plan_sha256": "524752329bd91ef49c833505751d93c46ee7a9331a489f66bbea2e03bf0ee88b",
+      "changed_parameter": "Etch opening width 200 to 120 nm; fixed 60 nm mask height, 4 s, 100 eV, fluxes and 20 nm grid"
     }
   ]
 }

@@ -1,0 +1,52 @@
+{
+  "execution_id": "81a7a971b9d04a2aad9ce6c51bcb0098",
+  "id_kind": "Generated experiment ID; direct engine call, not server job ID",
+  "started_at_utc": "2026-12-29T11:00:46.028764+00:00",
+  "scheduled_at_kst": "2026-12-29T20:00:00+09:00",
+  "state": "COMPLETE",
+  "plan_sha256": "524752329bd91ef49c833505751d93c46ee7a9331a489f66bbea2e03bf0ee88b",
+  "historical_results_reused": false,
+  "versions": {
+    "ViennaPS": "4.6.2",
+    "ViennaLS": "5.8.5",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "python": "3.12.2",
+    "platform": "Windows-11-10.0.22631-SP0"
+  },
+  "runs": {
+    "A": {
+      "started_at_utc": "2026-12-29T11:00:46.071274+00:00",
+      "finished_at_utc": "2026-12-29T11:01:03.923038+00:00",
+      "run_hash": "79f0247435d26640d573135eb7ccc342e29f410dff5d55ad115fc2f870ef9b4e",
+      "elapsed_s": 17.77545060007833,
+      "frames": 5,
+      "raw_sha256": "f9d0fe13e5f9abbef6e6b66977ee13ac11c15df1dc45ba37acb8bf72059f28bb"
+    },
+    "B": {
+      "started_at_utc": "2026-12-29T11:01:03.927038+00:00",
+      "finished_at_utc": "2026-12-29T11:01:21.290541+00:00",
+      "run_hash": "c9c9fa334843097370a8f95e364a04d314bdcceb69714d321a2692522467499f",
+      "elapsed_s": 17.306315300054848,
+      "frames": 5,
+      "raw_sha256": "c50a6cc9690382c3c9b26178f309c54f54f6df2567321bbdaa044ffec8c061cf"
+    },
+    "A_replay": {
+      "started_at_utc": "2026-12-29T11:01:21.294542+00:00",
+      "finished_at_utc": "2026-12-29T11:01:38.949040+00:00",
+      "run_hash": "79f0247435d26640d573135eb7ccc342e29f410dff5d55ad115fc2f870ef9b4e",
+      "elapsed_s": 17.601725700078532,
+      "frames": 5,
+      "raw_sha256": "3a6c606f73ef9652292dfab282f0c7a31b449293197dea38367b1fd28c70d121"
+    },
+    "zero_time": {
+      "started_at_utc": "2026-12-29T11:01:38.953040+00:00",
+      "finished_at_utc": "2026-12-29T11:01:39.035533+00:00",
+      "run_hash": "e74ec5e90e19a75399cb8c6638662a116f798fa9bb9ad4749e4e9b5986dfd84b",
+      "elapsed_s": 0.031046400079503655,
+      "frames": 5,
+      "raw_sha256": "c6516c94cff43de0cc26fa6281f26ff8b5f6eb4a2e59bd91fec16ea3101b3091"
+    }
+  },
+  "finished_at_utc": "2026-12-29T11:01:39.060046+00:00"
+}

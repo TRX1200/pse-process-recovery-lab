@@ -1,0 +1,18 @@
+{
+  "command": [
+    ".venv/Scripts/python.exe",
+    "-B",
+    "-m",
+    "unittest",
+    "-v",
+    "studio_lab.tests.test_studio.SchemaTests.test_vertical_probe_triangle_plane",
+    "native_lab.tests.test_native.NativeTests.test_no_particles_no_etch",
+    "native_lab.tests.test_native.NativeTests.test_etch_determinism_and_material_retention"
+  ],
+  "status": "PASS",
+  "exit_code": 0,
+  "started_at_utc": "2026-12-29T10:59:43.169429+00:00",
+  "finished_at_utc": "2026-12-29T10:59:47.884256+00:00",
+  "stdout": "",
+  "stderr": "test_vertical_probe_triangle_plane (studio_lab.tests.test_studio.SchemaTests.test_vertical_probe_triangle_plane) ... ok\ntest_no_particles_no_etch (native_lab.tests.test_native.NativeTests.test_no_particles_no_etch) ... ok\ntest_etch_determinism_and_material_retention (native_lab.tests.test_native.NativeTests.test_etch_determinism_and_material_retention) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 3.988s\n\nOK\n"
+}

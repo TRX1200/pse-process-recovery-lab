@@ -1,0 +1,5 @@
+case,time_s,stage,center_z_nm,offset_z_nm,center_recession_nm,offset_recession_nm,offset_minus_center_recession_nm,offset_to_center_recession_ratio,outer_surface_nodes,outer_surface_triangles
+A,4.0,etch,-46.846691,-46.0206885,46.846691,46.0206885,-0.8260025000000013,0.9823679649006586,819,1520
+B,4.0,etch,-45.584899,-37.09292550655768,45.584899,37.09292550655768,-8.491973493442323,0.8137108191587236,819,1520
+A_replay,4.0,etch,-46.846691,-46.0206885,46.846691,46.0206885,-0.8260025000000013,0.9823679649006586,819,1520
+zero_time,0.0,etch,-0.0,-0.0,0.0,0.0,0.0,,735,1360

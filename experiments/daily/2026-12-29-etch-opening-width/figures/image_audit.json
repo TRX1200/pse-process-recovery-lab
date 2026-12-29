@@ -1,0 +1,32 @@
+{
+  "visual_review": "PASS",
+  "decoded": "PASS",
+  "reviewed_at_utc": "2026-12-29T11:02:01.725562+00:00",
+  "scope": "Compared legends, units, axes and fixed positions and verified that the 3D render displays different openings.",
+  "images": [
+    {
+      "file": "01_surface_sections.png",
+      "pixels": [
+        2160,
+        1044
+      ],
+      "sha256": "4c8a0cd239aeb25bd3040a2ea3845aef56c70f231e8682af21423ccdd38f1960"
+    },
+    {
+      "file": "02_probe_time_series.png",
+      "pixels": [
+        2160,
+        1044
+      ],
+      "sha256": "7fcbfba93f4e1a455b7cfd8b6d183de5f7b97308a2dc7b53260d04b460ede102"
+    },
+    {
+      "file": "03_native_surfaces.png",
+      "pixels": [
+        2160,
+        1080
+      ],
+      "sha256": "3b2b975a8b4e5ebc1753d952b53cccc2f11a3419fb3ea203398f42b5ff55e236"
+    }
+  ]
+}
