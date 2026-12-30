@@ -1,0 +1,18 @@
+{
+  "command": [
+    ".venv/Scripts/python.exe",
+    "-B",
+    "-m",
+    "unittest",
+    "-v",
+    "fab_lab.tests.test_fab.FabModels.test_copper_known_resistance_and_open",
+    "fab_lab.tests.test_fab.FabModels.test_bond_alignment_changes_connectivity",
+    "fab_lab.tests.test_fab.FabModels.test_presets_deterministic_saved_state_and_disabled_step"
+  ],
+  "status": "PASS",
+  "exit_code": 0,
+  "started_at_utc": "2026-12-30T10:57:25.330044+00:00",
+  "finished_at_utc": "2026-12-30T10:57:29.001703+00:00",
+  "stdout": "",
+  "stderr": "test_copper_known_resistance_and_open (fab_lab.tests.test_fab.FabModels.test_copper_known_resistance_and_open) ... ok\ntest_bond_alignment_changes_connectivity (fab_lab.tests.test_fab.FabModels.test_bond_alignment_changes_connectivity) ... ok\ntest_presets_deterministic_saved_state_and_disabled_step (fab_lab.tests.test_fab.FabModels.test_presets_deterministic_saved_state_and_disabled_step) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 1.103s\n\nOK\n"
+}

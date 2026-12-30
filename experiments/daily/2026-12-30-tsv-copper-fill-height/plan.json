@@ -1,0 +1,368 @@
+{
+  "id": "2026-12-30-tsv-copper-fill-height",
+  "date_kst": "2026-12-30",
+  "topic": "tsv_process_sequence",
+  "label": "Personal learning simulation; AI agent executed; no wafer or ATE data",
+  "scheduled_at_kst": "2026-12-30T20:00:00+09:00",
+  "heartbeat_at_utc": "2026-12-30T10:55:20.912Z",
+  "prepared_at_utc": "2026-12-30T10:56:36.608164+00:00",
+  "question": "With fixed via geometry, liner and bonding setup, does lowering the ideal Cu fill cap from 35 to 31 um break the through path even if the via midplane retains Cu?",
+  "hypothesis": "The 31 um cap is below the 32 um silicon upper surface, so the lower die may have no exposed Cu pad at its top envelope. The bond layer should contain no Cu continuation and the end-to-end path should be open. Midplane fill area should be unchanged.",
+  "changed_parameter": "steps[5].params.height",
+  "cases": {
+    "A": {
+      "model": "fab",
+      "name": "TSV Cu fill cap and bond connectivity",
+      "domain": {
+        "nx": 40,
+        "ny": 40,
+        "nz": 80,
+        "dx": 1000.0,
+        "substrate": 32000.0,
+        "box": 0.0,
+        "active": 0.0
+      },
+      "steps": [
+        {
+          "op": "mask",
+          "label": "TSV 개구",
+          "enabled": true,
+          "params": {
+            "pattern": "circle",
+            "invert": "inside",
+            "cx": 0.0,
+            "cy": 0.0,
+            "width": 16000.0,
+            "length": 40.0,
+            "pitch": 64.0,
+            "count": 2
+          }
+        },
+        {
+          "op": "etch",
+          "label": "Through-Si etch",
+          "enabled": true,
+          "params": {
+            "material": "Si",
+            "mode": "directional",
+            "rate": 1000.0,
+            "time": 32.0,
+            "selectivity": 1000.0
+          }
+        },
+        {
+          "op": "mask",
+          "label": "입력 마스크",
+          "enabled": true,
+          "params": {
+            "pattern": "all",
+            "invert": "inside",
+            "cx": 0.0,
+            "cy": 0.0,
+            "width": 40.0,
+            "length": 40.0,
+            "pitch": 64.0,
+            "count": 2
+          }
+        },
+        {
+          "op": "deposit",
+          "label": "이상적 TSV 절연 liner",
+          "enabled": true,
+          "params": {
+            "material": "SiO2",
+            "cycles": 10,
+            "gpc": 100.0,
+            "exposure": 20.0,
+            "k": 1.0
+          }
+        },
+        {
+          "op": "mask",
+          "label": "Cu fill 개구",
+          "enabled": true,
+          "params": {
+            "pattern": "circle",
+            "invert": "inside",
+            "cx": 0.0,
+            "cy": 0.0,
+            "width": 14000.0,
+            "length": 40.0,
+            "pitch": 64.0,
+            "count": 2
+          }
+        },
+        {
+          "op": "fill",
+          "label": "이상적 Cu fill",
+          "enabled": true,
+          "params": {
+            "material": "Cu",
+            "height": 35000.0
+          }
+        },
+        {
+          "op": "measure",
+          "label": "단일 TSV 검사",
+          "enabled": true,
+          "params": {}
+        },
+        {
+          "op": "bond",
+          "label": "Die stacking / ideal bond",
+          "enabled": true,
+          "params": {
+            "gap": 4000.0,
+            "offset_x": 0.0,
+            "offset_y": 0.0
+          }
+        },
+        {
+          "op": "measure",
+          "label": "적층 / 정렬 검사",
+          "enabled": true,
+          "params": {}
+        },
+        {
+          "op": "test",
+          "label": "IC / EDS learning test",
+          "enabled": true,
+          "params": {
+            "kind": "tsv",
+            "vdd": 1.0,
+            "vtn": 0.3,
+            "vtp": 0.35,
+            "mun": 300.0,
+            "mup": 150.0,
+            "eot": 4.0,
+            "W": 80.0,
+            "L": 40.0,
+            "rho": 1.68e-08,
+            "fault": "none"
+          }
+        }
+      ]
+    },
+    "B": {
+      "model": "fab",
+      "name": "TSV Cu fill cap and bond connectivity",
+      "domain": {
+        "nx": 40,
+        "ny": 40,
+        "nz": 80,
+        "dx": 1000.0,
+        "substrate": 32000.0,
+        "box": 0.0,
+        "active": 0.0
+      },
+      "steps": [
+        {
+          "op": "mask",
+          "label": "TSV 개구",
+          "enabled": true,
+          "params": {
+            "pattern": "circle",
+            "invert": "inside",
+            "cx": 0.0,
+            "cy": 0.0,
+            "width": 16000.0,
+            "length": 40.0,
+            "pitch": 64.0,
+            "count": 2
+          }
+        },
+        {
+          "op": "etch",
+          "label": "Through-Si etch",
+          "enabled": true,
+          "params": {
+            "material": "Si",
+            "mode": "directional",
+            "rate": 1000.0,
+            "time": 32.0,
+            "selectivity": 1000.0
+          }
+        },
+        {
+          "op": "mask",
+          "label": "입력 마스크",
+          "enabled": true,
+          "params": {
+            "pattern": "all",
+            "invert": "inside",
+            "cx": 0.0,
+            "cy": 0.0,
+            "width": 40.0,
+            "length": 40.0,
+            "pitch": 64.0,
+            "count": 2
+          }
+        },
+        {
+          "op": "deposit",
+          "label": "이상적 TSV 절연 liner",
+          "enabled": true,
+          "params": {
+            "material": "SiO2",
+            "cycles": 10,
+            "gpc": 100.0,
+            "exposure": 20.0,
+            "k": 1.0
+          }
+        },
+        {
+          "op": "mask",
+          "label": "Cu fill 개구",
+          "enabled": true,
+          "params": {
+            "pattern": "circle",
+            "invert": "inside",
+            "cx": 0.0,
+            "cy": 0.0,
+            "width": 14000.0,
+            "length": 40.0,
+            "pitch": 64.0,
+            "count": 2
+          }
+        },
+        {
+          "op": "fill",
+          "label": "이상적 Cu fill",
+          "enabled": true,
+          "params": {
+            "material": "Cu",
+            "height": 31000.0
+          }
+        },
+        {
+          "op": "measure",
+          "label": "단일 TSV 검사",
+          "enabled": true,
+          "params": {}
+        },
+        {
+          "op": "bond",
+          "label": "Die stacking / ideal bond",
+          "enabled": true,
+          "params": {
+            "gap": 4000.0,
+            "offset_x": 0.0,
+            "offset_y": 0.0
+          }
+        },
+        {
+          "op": "measure",
+          "label": "적층 / 정렬 검사",
+          "enabled": true,
+          "params": {}
+        },
+        {
+          "op": "test",
+          "label": "IC / EDS learning test",
+          "enabled": true,
+          "params": {
+            "kind": "tsv",
+            "vdd": 1.0,
+            "vtn": 0.3,
+            "vtp": 0.35,
+            "mun": 300.0,
+            "mup": 150.0,
+            "eot": 4.0,
+            "W": 80.0,
+            "L": 40.0,
+            "rho": 1.68e-08,
+            "fault": "none"
+          }
+        }
+      ]
+    }
+  },
+  "stage_indices": {
+    "etch_step": 1,
+    "post_etch_frame": 2,
+    "post_liner_frame": 4,
+    "prebond_frame": 7,
+    "postbond_frame": 8
+  },
+  "midplane_z_um": 16.5,
+  "primary_metrics": [
+    "mid_via_cu_after_fill_um2",
+    "prebond_cu_top_face_z_um",
+    "bond_lower_z_um",
+    "lower_pad_um2",
+    "upper_interface_overlap_um2",
+    "through_connected",
+    "bulk_resistance_mohm"
+  ],
+  "definitions": {
+    "midplane": "Z=16.5 um, relative to the lower die. Empty and Cu cells on the original etched-opening footprint.",
+    "overlap": "Common Cu face area at the upper bond interface.",
+    "resistance": "Six-neighbor Cu network between the extreme solid planes; sum of bulk rho * dz / A; null for open path."
+  },
+  "numerics": {
+    "random_seed": null,
+    "randomness": "None",
+    "shape": [
+      40,
+      40,
+      80
+    ],
+    "grid_nm": 1000,
+    "domain_nm": [
+      40000,
+      40000,
+      80000
+    ],
+    "coordinate_system": "C-order [X,Y,Z], XY centered, Z up from zero",
+    "time_basis": "Snapshots by process stage. Etch amount derives from rate times duration. Bond is a geometry operation with no time integrator.",
+    "fixed": {
+      "etch_time_s": 32,
+      "etch_rate_nm_s": 1000,
+      "offset_xy_nm": [
+        0,
+        0
+      ],
+      "rho_ohm_m": 1.68e-08
+    },
+    "boundary": "Closed sides; top gas access; material voxels; no transient time step.",
+    "time_step": null,
+    "seed": null
+  },
+  "controls": [
+    "Exact A/B replays",
+    "Identical fixed upstream etch",
+    "Flat-wafer liner rounding check",
+    "Matched material grid volume and fill footprint",
+    "Independent six-neighbor traversal and 1D series sum",
+    "Known uniform and severed prism checks"
+  ],
+  "prior_review": "Previous TSV comparisons varied bond offset and gap, Cu fill aperture, etch duration or oxide liner cycles. This changes only Cu fill cap; baseline parameters are reused, no previous numerical outputs are used.",
+  "historical_results_reused": false,
+  "optimization_performed": false,
+  "source_sha256": {
+    "fab_lab/__init__.py": "6d0823cdd4978fdf111dc0c301211f213e130ef4fb08e60d9058f609e3f9d5f5",
+    "fab_lab/engine.py": "e52f103e6bade4acf00843152f4123f581a07134271418089bc1bcf4df6b48a0",
+    "fab_lab/schema.py": "f67f54700a2dc21c701be327bb2c77894acb56539e3af5aae7d0160be76e9280",
+    "fab_lab/presets.py": "e90ebdf4e41490154f18adbbc2c0ae56b63e42ea2906d6672062de9f6549dcd0",
+    "fab_lab/electrical.py": "509bbdf236b4fbea8e44a0d8a4c379610ef3c7d51ed75cbe97785b6bb9e8c607"
+  },
+  "versions": {
+    "numpy": "2.5.3",
+    "scipy": "1.18.1"
+  },
+  "local_git_head": "e285f328500c5bafcacad4a200cb6dc1b37256f9",
+  "remote_main_before": "399558b0409b5ac42489db312b5bb11f50f5ec0c",
+  "run_command": ".venv/Scripts/python.exe -B exports/daily/2026-12-30-tsv-copper-fill-height/run_experiment.py",
+  "values_fill_top_z_um": {
+    "A": 35,
+    "B": 31
+  },
+  "metric_definitions": {
+    "prebond_cu_top_face_z_um": "Upper face of the highest occupied Cu voxel in the unbonded die.",
+    "bond_lower_z_um": "Upper envelope of all solids in the lower die, equal to the bond layer start.",
+    "lower_pad_um2": "Area of exposed Cu at the actual top plane of the lower die.",
+    "upper_interface_overlap_um2": "Area of shared Cu faces immediately below and above the top of the bond layer.",
+    "through_connected": "6-face connection between bottom and top solid planes.",
+    "bulk_resistance_mohm": "Sum of rho*delta_z/A(z) for spanning Cu, null when no path."
+  }
+}

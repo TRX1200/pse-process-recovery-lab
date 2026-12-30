@@ -1,0 +1,24 @@
+{
+  "visual_review": "PASS",
+  "decoded": "PASS",
+  "reviewed_at_utc": "2026-12-30T11:00:22.874387+00:00",
+  "scope": "Reviewed material legend, plotted A/B values, section coordinates, probe and bond markers",
+  "images": [
+    {
+      "file": "01_tsv_sections.png",
+      "pixels": [
+        1728,
+        1620
+      ],
+      "sha256": "5da642dad424a0da6db3ff814edcfccee77833115cebf0d68b7eff1ade077c1d"
+    },
+    {
+      "file": "02_tsv_connectivity.png",
+      "pixels": [
+        1944,
+        1044
+      ],
+      "sha256": "8acf5c9d7cb55ecf3939d6693ad636f6ccba81dea5a987f9f3d0587925fbf2a3"
+    }
+  ]
+}
