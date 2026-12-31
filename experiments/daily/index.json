@@ -9,8 +9,8 @@
     "etch",
     "tsv_process_sequence"
   ],
-  "last_completed_date": "2026-12-30",
-  "next_topic": "rf_impedance_matching",
+  "last_completed_date": "2026-12-31",
+  "next_topic": "ate_si_pi",
   "experiments": [
     {
       "id": "2026-11-16-rf-capacitor-step",
@@ -408,6 +408,17 @@
       "finished_at_utc": "2026-12-30T11:00:00.912103+00:00",
       "plan_sha256": "1a9299d7437835943e77ac0c1b07297e25f938d1348c8786344022173f962d3d",
       "changed_parameter": "TSV Cu fill cap 35 to 31 um; fixed aperture, liner, bond gap, zero alignment offset and 1 um grid"
+    },
+    {
+      "id": "2026-12-31-rf-bulk-length",
+      "date": "2026-12-31",
+      "topic": "rf_impedance_matching",
+      "status": "completed",
+      "path": "2026-12-31-rf-bulk-length/",
+      "execution_id": "316ec126ca6c49e0844e1adcc3a19a4f",
+      "finished_at_utc": "2026-12-31T11:06:21.114296+00:00",
+      "plan_sha256": "94fa05798670ae595134c0e375ff4bb036b28551a32396eedc4ee39b8a4aa2e3",
+      "changed_parameter": "Prescribed effective bulk length 30 to 60 mm; fixed manual matching, density, collision frequency, area and sheath geometry"
     }
   ]
 }

@@ -1,0 +1,38 @@
+{
+  "visual": "PASS",
+  "format": "PASS",
+  "images": [
+    {
+      "file": "01_frequency_response.png",
+      "pixels": [
+        2160,
+        1080
+      ],
+      "bytes": 180246,
+      "sha256": "0f329b6e2fe88fec93f009efd4013fbdb61a3a0b6e61565e8ea4e1e5227a8d69",
+      "blob": "2527c57daf1b98f3984efa2030a78473f4ac8c9c"
+    },
+    {
+      "file": "02_power_budget.png",
+      "pixels": [
+        2160,
+        1080
+      ],
+      "bytes": 90606,
+      "sha256": "773f19173f5be6f0a76522a87a73de6981bb5753f2fa4c5ffee1780b292e895f",
+      "blob": "614349cc787ea670cf2b7c7e244a3ec5512542ca"
+    },
+    {
+      "file": "03_equivalent_load.png",
+      "pixels": [
+        2160,
+        1080
+      ],
+      "bytes": 110511,
+      "sha256": "9ae8305bab610c2b0bcca49fab16dca115d47a24b2e037756264da176efa817e",
+      "blob": "5d905e7e36f6eae8b118357073a190ca43a8c06e"
+    }
+  ],
+  "timestamp_utc": "2026-12-31T11:08:04.635309+00:00",
+  "scope": "Reviewed figure axes, units, operating-point markers, estimates and phase/plasma labeling."
+}

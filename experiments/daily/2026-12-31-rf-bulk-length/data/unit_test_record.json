@@ -1,0 +1,18 @@
+{
+  "command": [
+    ".venv/Scripts/python.exe",
+    "-B",
+    "-m",
+    "unittest",
+    "-v",
+    "rf_lab.tests.test_model.RFTests.test_independent_nodal_solution",
+    "rf_lab.tests.test_model.RFTests.test_zero_power_and_fixed_load_scaling",
+    "rf_lab.tests.test_model.RFTests.test_passivity_power_balance_over_seeded_inputs"
+  ],
+  "status": "PASS",
+  "exit_code": 0,
+  "started_at_utc": "2026-12-31T11:06:20.404011+00:00",
+  "finished_at_utc": "2026-12-31T11:06:21.177316+00:00",
+  "stdout": "",
+  "stderr": "test_independent_nodal_solution (rf_lab.tests.test_model.RFTests.test_independent_nodal_solution) ... ok\ntest_zero_power_and_fixed_load_scaling (rf_lab.tests.test_model.RFTests.test_zero_power_and_fixed_load_scaling) ... ok\ntest_passivity_power_balance_over_seeded_inputs (rf_lab.tests.test_model.RFTests.test_passivity_power_balance_over_seeded_inputs) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.003s\n\nOK\n"
+}

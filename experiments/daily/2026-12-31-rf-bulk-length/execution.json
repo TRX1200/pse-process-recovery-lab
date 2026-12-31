@@ -1,0 +1,35 @@
+{
+  "execution_id": "316ec126ca6c49e0844e1adcc3a19a4f",
+  "server_job_id": null,
+  "id_kind": "Generated experiment ID; direct point() calls, not a server job ID",
+  "scheduled_at_kst": "2026-12-31T20:00:00+09:00",
+  "started_at_utc": "2026-12-31T11:06:20.948549+00:00",
+  "plan_sha256": "94fa05798670ae595134c0e375ff4bb036b28551a32396eedc4ee39b8a4aa2e3",
+  "versions": {
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "python": "3.12.2",
+    "platform": "Windows-11-10.0.22631-SP0"
+  },
+  "historical_results_reused": false,
+  "state": "COMPLETE",
+  "runs": {
+    "A": {
+      "started_at_utc": "2026-12-31T11:06:20.987564+00:00",
+      "finished_at_utc": "2026-12-31T11:06:21.032279+00:00",
+      "config_sha256": "b9e2fac4ac1f8c921baf5252e363c25a5035983a1a43b8e16b363f69fbe854d9",
+      "raw_sha256": "bd98dd70f0916fa6dbae5ae4d18a72930743ab9d6bbb2e49f89704e04bf5312a",
+      "frequency_points": 201,
+      "exact_replay": true
+    },
+    "B": {
+      "started_at_utc": "2026-12-31T11:06:21.035279+00:00",
+      "finished_at_utc": "2026-12-31T11:06:21.070281+00:00",
+      "config_sha256": "c95e9ca8ea9c70a7141f61c08b65434cb4cd8f960a4294e4ed484b27255391a2",
+      "raw_sha256": "4e13a0f710c704abf63caaee8edb5d01a1627be488f5d7e4f281fb2b5f2ecd22",
+      "frequency_points": 201,
+      "exact_replay": true
+    }
+  },
+  "finished_at_utc": "2026-12-31T11:06:21.114296+00:00"
+}
