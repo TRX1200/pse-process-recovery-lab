@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "reviewed_at_utc": "2027-01-01T11:07:39.022373+00:00",
+  "figures": [
+    {
+      "file": "01_eye_overlays.png",
+      "pixels": [
+        2160,
+        936
+      ],
+      "bytes": 405368,
+      "sha256": "a0ea50bdd5c7912dca188007fcd8d97811024e5f3472fda2cb7fd61a61c1c227",
+      "blob": "2918640b5350dfd52870c939fccbfe97e1b73add"
+    },
+    {
+      "file": "02_decision_margin.png",
+      "pixels": [
+        2160,
+        936
+      ],
+      "bytes": 152687,
+      "sha256": "4cbf766e7f9a34486aa0493db408ba433b92b59e6f9082b0de0425bc36aa6dcf",
+      "blob": "3009dd820d3ac9e466edf0393471e10610899f81"
+    }
+  ],
+  "review": "Reviewed both decoded figures for common axes, decision markers, units and text legibility."
+}

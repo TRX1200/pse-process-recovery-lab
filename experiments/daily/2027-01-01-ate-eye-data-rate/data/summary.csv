@@ -1,0 +1,3 @@
+case,rate_gbps,ui_ps,dt_ps,jitter_half_range_ps,rise_time_ui,actual_strobe_ui,actual_strobe_ps,threshold_v,alignment_ps,min_one_v,max_zero_v,central_opening_v,worst_threshold_margin_v,finite_pattern_mismatches,evaluated_bits,native_central_opening_v,native_mismatches,native_evaluated_bits
+A,8,125.0,1.953125,5.0,0.28,0.5,62.5,0.5,201.171875,0.9581529509069148,0.04184704911057308,0.9163059017963416,0.4581529508894269,0,235,0.9163059017963416,0,237
+B,16,62.5,0.9765625,2.5,0.56,0.5,31.25,0.5,200.1953125,0.8267520659780854,0.1732482659826108,0.6535037999954746,0.3267517340173892,0,235,0.6535037999954746,0,235

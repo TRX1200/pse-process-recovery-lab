@@ -1,0 +1,256 @@
+{
+  "schema_version": 1,
+  "label": "Personal learning simulation; AI agent executed; synthetic fixture independent of Fab Flow geometry",
+  "experiment_id": "0c3e8a39d0f0451aa192178333aaa760",
+  "id_kind": "Generated experiment ID from direct ATE function invocation",
+  "server_job_id": null,
+  "scheduled_at_kst": "2027-01-01T20:00:00+09:00",
+  "heartbeat_at_utc": "2027-01-01T11:03:37.746Z",
+  "prepared_at_utc": "2027-01-01T11:04:34.854048+00:00",
+  "started_at_utc": "2027-01-01T11:05:32.616114+00:00",
+  "finished_at_utc": "2027-01-01T11:05:32.930901+00:00",
+  "source": {
+    "local_git_head": "e285f328500c5bafcacad4a200cb6dc1b37256f9",
+    "remote_main_before": "e34da2cb4df39a59f93a13af93d8bca2bd29b447",
+    "sha256": {
+      "fab_lab/__init__.py": "6d0823cdd4978fdf111dc0c301211f213e130ef4fb08e60d9058f609e3f9d5f5",
+      "fab_lab/ate.py": "61d4bfc23b0c987c6096768f213bd54f5c3d7730cf3f6e9ca67ff6399f3c6cc2",
+      "rf_lab/__init__.py": "7e0d112be31bdb3657bbb6500b6a684f0bba438199b129cd53d6f5dd3ffc33c9",
+      "rf_lab/practice.py": "36c7c0a7a8deaa62b038e3f2fdacdc459dc27043c2b244b73b8645dde3a80b51",
+      "rf_lab/model.py": "cbaa7ff772eb444d7265ef98467f7a694a6cad07bf3e5146e1dce3dff0db79bd"
+    },
+    "authority": "Included exact local snapshot, independent of unrelated changes in the checkout"
+  },
+  "versions": {
+    "python": "3.12.2",
+    "platform": "Windows-11-10.0.22631-SP0",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1"
+  },
+  "plot_versions": {
+    "python": "3.12.16",
+    "numpy": "2.1.3",
+    "matplotlib": "3.11.0"
+  },
+  "numerics": {
+    "samples_per_ui": 64,
+    "bit_count": 256,
+    "initial_voltage_v": 0,
+    "source_thevenin_levels_v": [
+      0,
+      2
+    ],
+    "source_resistance_ohm": 50,
+    "line_lengths_mm": [
+      24,
+      8
+    ],
+    "line_impedances_ohm": [
+      50,
+      65
+    ],
+    "propagation_velocity_mm_per_ns": 160,
+    "spatial_mesh": "None: two lossless transmission-line delay queues",
+    "sampling": "Fixed 64 samples/UI; delays rounded to nearest sample",
+    "alignment": "Nominal launch clock plus quantized RX flight time; no CDR or strobe optimization",
+    "seed": 42,
+    "threshold_v": 0.5,
+    "unit_interval_ps": {
+      "A": 125,
+      "B": 62.5
+    },
+    "time_step_ps": {
+      "A": 1.953125,
+      "B": 0.9765625
+    },
+    "strobe_quantization": "round(requested UI * 64) / 64",
+    "domain": "DQ0_RX two ideal delay lines",
+    "jitter_note": "Uniform boundary shift ±0.04 UI at both rates; physical half-range ±5 ps at 8 Gb/s and ±2.5 ps at 16 Gb/s.",
+    "boundary_conditions": "50 ohm source and load; lossless board and package, finite junction reflection"
+  },
+  "run_command": ".venv/Scripts/python.exe -B exports/daily/2027-01-01-ate-eye-data-rate/run_experiment.py",
+  "replay_commands": [
+    "python run_experiment.py --out replay",
+    "python plot_results.py --data-dir replay"
+  ],
+  "runs": {
+    "A": {
+      "started_at_utc": "2027-01-01T11:05:32.707205+00:00",
+      "finished_at_utc": "2027-01-01T11:05:32.729256+00:00",
+      "capture_model": "ate-two-line-pdn-v1",
+      "config_sha256": "5c1f665fb44390c5857d4835b1ca7394654bbafab96c2e0cc5ef8d6489e3d405"
+    },
+    "B": {
+      "started_at_utc": "2027-01-01T11:05:32.753877+00:00",
+      "finished_at_utc": "2027-01-01T11:05:32.770876+00:00",
+      "capture_model": "ate-two-line-pdn-v1",
+      "config_sha256": "314c48d479788916306bdee52f66a7fc35b56e993189020b1dafea41ad1c040a"
+    }
+  },
+  "historical_results_reused": false,
+  "optimization_performed": false,
+  "validation": {
+    "pinned_model_environment": "PASS",
+    "source_snapshot_hashes": "PASS",
+    "only_data_rate_changed": "PASS",
+    "common_seed_pattern_and_UI_jitter": "PASS",
+    "unchanged_decision_configuration": "PASS",
+    "A_time_grid": "PASS",
+    "A_fixture": "PASS",
+    "B_time_grid": "PASS",
+    "B_fixture": "PASS",
+    "shared_bits_have_both_levels": "PASS",
+    "fixed_edge_seconds_and_changed_UI": "PASS",
+    "A_frozen_input_file": "PASS",
+    "A_exact_replay": "PASS",
+    "A_normalized_input": "PASS",
+    "A_axis_and_finite": "PASS",
+    "A_native_readback": "PASS",
+    "A_common_index_selection": "PASS",
+    "A_independent_shared_margin": "PASS",
+    "A_matched_line_known_gain_delay": "PASS",
+    "B_frozen_input_file": "PASS",
+    "B_exact_replay": "PASS",
+    "B_normalized_input": "PASS",
+    "B_axis_and_finite": "PASS",
+    "B_native_readback": "PASS",
+    "B_common_index_selection": "PASS",
+    "B_independent_shared_margin": "PASS",
+    "B_matched_line_known_gain_delay": "PASS",
+    "shared_UI_axis": "PASS",
+    "raw_capture_roundtrip": "PASS",
+    "seed_ensemble": "NOT_RUN",
+    "sampling_convergence": "NOT_RUN",
+    "physical_measurement": "NOT_RUN",
+    "statistical_ber": "NOT_ESTIMATED",
+    "channel_frequency_loss": "NOT_MODELED"
+  },
+  "artifacts": {
+    "README.md": {
+      "bytes": 4238,
+      "sha256": "2341139e06419dcb83fc8fa04dd44f8b1fc3d6dc4bfa0ef2d3b3e00b915a94ea",
+      "blob": "7fb3b533afb53e3649d03011bd665337fbec00cd"
+    },
+    "plan.json": {
+      "bytes": 4607,
+      "sha256": "8b01a4c08dd4f41db4791b0f235a3342fa109bab689ccabfb41a142cc9bc15b4",
+      "blob": "8e2050eeb10c0d4e40f4bd6dd20c33b1a6cec860"
+    },
+    "execution.json": {
+      "bytes": 1260,
+      "sha256": "20a1d6785bcc717df5a1aa0a6a9884f5e62348b8cef3afae8c3e454c25ee0501",
+      "blob": "de417f3d402c2cee8cfcd543538a7d430219dda3"
+    },
+    "requirements.txt": {
+      "bytes": 27,
+      "sha256": "6e69ffe6f7841e5d8aea3f05a4bf77c60055d3b0717fcccbb31fd19647e07b7b",
+      "blob": "2bddfe3ff312386b120c0e2aeffcb15532e343a0"
+    },
+    "run_experiment.py": {
+      "bytes": 10324,
+      "sha256": "6324a1b2f5cf17740c88005e24fbaca29fc506242efc3b5cc51852b69a6cc0d0",
+      "blob": "e91109c12b7728e6393ee0219d027b5943a916bc"
+    },
+    "plot_results.py": {
+      "bytes": 5584,
+      "sha256": "7305150d22db753082706608ae655ac5604a00f32057b1414570d4fabddc1907",
+      "blob": "b17c991d7f4377054084e729dab27740eb449d69"
+    },
+    "inputs/A.json": {
+      "bytes": 207,
+      "sha256": "d3da2312a6b09bd1924cbd1be4aaa478a6de65c99c71906f73540b30c0cafa6a",
+      "blob": "9e915edae79f729683452a19d57df19c5d1ecd4f"
+    },
+    "inputs/B.json": {
+      "bytes": 208,
+      "sha256": "fd2a57eed6fe240222c1fedb495bbb46dc5d11aee285bb3ead3f9ef3211bcd2b",
+      "blob": "d7bd193680286de4bef9367056909763ba24b902"
+    },
+    "data/captures.json.gz": {
+      "bytes": 286508,
+      "sha256": "31feaff88748dec73cb6a72cd696becc4cb71562c66ff2719646f362761e4c2f",
+      "blob": "f93d7647b72e3f2f74e4da44eff7a38cf8efe102"
+    },
+    "data/stimulus.json": {
+      "bytes": 30875,
+      "sha256": "3e26334b760200ed362810e80b414611b3c43169899b8dc3ce445257c23265e2",
+      "blob": "f83018451077135c6cc816398382eb0dc4c93d73"
+    },
+    "data/summary.json": {
+      "bytes": 1239,
+      "sha256": "b5317f0bb707c7fd427f286d63a4e1f9492f7f30787cdbbf282e5c9bd1ff1619",
+      "blob": "6d714198b40dfcd8906c8a85b66c46d7b7d089f3"
+    },
+    "data/summary.csv": {
+      "bytes": 615,
+      "sha256": "7861ebdb0fa46c765df7ec4b8897ba417c7da5f48d17583da61f2a74b3255ed9",
+      "blob": "6bec225486928629aef1b77468273da9c04dc277"
+    },
+    "data/decision_samples.csv": {
+      "bytes": 25380,
+      "sha256": "e21d320038d5cdeed98066b6552ac750cd676607fdd4854e9a1ae4e0a2c59d0d",
+      "blob": "4a95a463b8434ca4a9844d8576694f6be45955ae"
+    },
+    "data/phase_margin.csv": {
+      "bytes": 10335,
+      "sha256": "1ff7e7a21d59d8fcb05544b746ab01454d05ed0ca2dda056525a5bcdaae0603b",
+      "blob": "0a29ae1a6e4573acd571d65bc49502aa55086469"
+    },
+    "data/validation.json": {
+      "bytes": 1197,
+      "sha256": "87eda3204491e83702823409921cf03a166f91a4803f1fd0eb7de1965d9d08a6",
+      "blob": "6cb3494fc485beab1d66564071c1eab70237437e"
+    },
+    "data/unit_test_record.json": {
+      "bytes": 791,
+      "sha256": "9218dd73490e4203fb950e3a82fa9014634f4a79ede6889ce1c049898ff72659",
+      "blob": "5d1bf8568095cb860798792fbc3a8cc80e66a4d4"
+    },
+    "figures/figure_metadata.json": {
+      "bytes": 676,
+      "sha256": "f8e2499ebb42f894a654503b0b230e29072926e08430cecc1ba906a0a4b8b8c5",
+      "blob": "a430bf30e06d1b2cbf3afa863be17461e851eb5c"
+    },
+    "figures/image_audit.json": {
+      "bytes": 743,
+      "sha256": "145eae8dbc765995603eb38cf0e37b4bbd60ce9eb1ddacac3160d7d25c350780",
+      "blob": "0c31eec38665f28d8b769b45a47540051160b325"
+    },
+    "figures/01_eye_overlays.png": {
+      "bytes": 405368,
+      "sha256": "a0ea50bdd5c7912dca188007fcd8d97811024e5f3472fda2cb7fd61a61c1c227",
+      "blob": "2918640b5350dfd52870c939fccbfe97e1b73add"
+    },
+    "figures/02_decision_margin.png": {
+      "bytes": 152687,
+      "sha256": "4cbf766e7f9a34486aa0493db408ba433b92b59e6f9082b0de0425bc36aa6dcf",
+      "blob": "3009dd820d3ac9e466edf0393471e10610899f81"
+    },
+    "source_snapshot/fab_lab/__init__.py": {
+      "bytes": 72,
+      "sha256": "6d0823cdd4978fdf111dc0c301211f213e130ef4fb08e60d9058f609e3f9d5f5",
+      "blob": "790b4fd918ff85c6c68d8e79567dd352f814d612"
+    },
+    "source_snapshot/fab_lab/ate.py": {
+      "bytes": 5450,
+      "sha256": "61d4bfc23b0c987c6096768f213bd54f5c3d7730cf3f6e9ca67ff6399f3c6cc2",
+      "blob": "dc78875fee1daa43060bdd0dff61e542efbc6156"
+    },
+    "source_snapshot/rf_lab/__init__.py": {
+      "bytes": 96,
+      "sha256": "7e0d112be31bdb3657bbb6500b6a684f0bba438199b129cd53d6f5dd3ffc33c9",
+      "blob": "d72b459211de3a01dceffe1d222e44e3035304a2"
+    },
+    "source_snapshot/rf_lab/practice.py": {
+      "bytes": 3696,
+      "sha256": "36c7c0a7a8deaa62b038e3f2fdacdc459dc27043c2b244b73b8645dde3a80b51",
+      "blob": "c29271928d9162f779cbac491196e3b17b92e9c3"
+    },
+    "source_snapshot/rf_lab/model.py": {
+      "bytes": 10964,
+      "sha256": "cbaa7ff772eb444d7265ef98467f7a694a6cad07bf3e5146e1dce3dff0db79bd",
+      "blob": "c42dd9ecfb68aaf4705cfbaca42cf037cf01a959"
+    }
+  },
+  "unpublished_native_artifacts": {}
+}

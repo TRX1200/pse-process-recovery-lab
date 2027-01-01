@@ -9,8 +9,8 @@
     "etch",
     "tsv_process_sequence"
   ],
-  "last_completed_date": "2026-12-31",
-  "next_topic": "ate_si_pi",
+  "last_completed_date": "2027-01-01",
+  "next_topic": "gaa_free_process",
   "experiments": [
     {
       "id": "2026-11-16-rf-capacitor-step",
@@ -419,6 +419,17 @@
       "finished_at_utc": "2026-12-31T11:06:21.114296+00:00",
       "plan_sha256": "94fa05798670ae595134c0e375ff4bb036b28551a32396eedc4ee39b8a4aa2e3",
       "changed_parameter": "Prescribed effective bulk length 30 to 60 mm; fixed manual matching, density, collision frequency, area and sheath geometry"
+    },
+    {
+      "id": "2027-01-01-ate-eye-data-rate",
+      "date": "2027-01-01",
+      "topic": "ate_si_pi",
+      "status": "completed",
+      "path": "2027-01-01-ate-eye-data-rate/",
+      "execution_id": "0c3e8a39d0f0451aa192178333aaa760",
+      "finished_at_utc": "2027-01-01T11:05:32.930901+00:00",
+      "plan_sha256": "8b01a4c08dd4f41db4791b0f235a3342fa109bab689ccabfb41a142cc9bc15b4",
+      "changed_parameter": "ATE eye data rate 8 to 16 Gb/s at fixed 35 ps rise time, 0.04 UI jitter, seed, channel and receiver threshold/strobe"
     }
   ]
 }
